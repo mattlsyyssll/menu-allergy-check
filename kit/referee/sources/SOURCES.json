@@ -1,0 +1,17 @@
+{
+ "note": "Public pages and PDFs that restaurant chains publish for their own dishes. Fetched with curl (no login, no form). The files themselves are not copied into this repository; the SHA-256 lets anyone check that a fresh download is the same file. Retrieved 2026-11-25 20:34 to 20:45 local time (2026-11-26 03:34 to 03:45 UTC).",
+ "sources": [
+  {"chart": "zizzi-uk", "chain": "Zizzi (UK, Italian)", "language": "en", "url": "https://www.zizzi.co.uk/allergens", "kind": "web page whose HTML carries the full menu with each dish's allergen list", "document_date": "live page, retrieved 2026-11-26 UTC", "file": "zizzi.html", "sha256": "fff8279bf9ab2fe830160eb2f38997c1e25318fb011d9f01cd17b1012f84d99b", "bytes": 1928652, "marks_used": "allergens listed for the dish (EU 14); 'may contain' is not given"},
+  {"chart": "kura-sushi-zh-hant", "chain": "Kura Sushi (Japan, conveyor sushi), Traditional Chinese chart", "language": "zh-Hant", "url": "https://www.kurasushi.co.jp/trans/common/pdf/kura_allergen_zhb.pdf", "kind": "PDF tick table", "document_date": "as of 2026-11-20 (printed on the chart; PDF created 2026-11-18)", "file": "kura_zhb.pdf", "sha256": "197609469361712982e06b64b4bfcd435ff4da7e394b0720facd5d0f248a4c12", "bytes": 3745447, "marks_used": "solid circle = contains; triangle = same production line (not counted); page 5 (sauces, condiments, add-ons) left out"},
+  {"chart": "mos-burger-jp", "chain": "MOS Burger (Japan), bilingual Japanese and English chart", "language": "ja", "url": "https://www.mos.jp/menu/pdf/allergy.pdf", "kind": "PDF tick table", "document_date": "updated 2026-11-11 (printed on the chart)", "file": "mosjp.pdf", "sha256": "5262b424d8ec031183461b035a8ca648727aa5c051cf817fc63ed2f4d61c1002", "bytes": 851226, "marks_used": "solid circle = used as an ingredient; shared fryer, utensil and factory marks not counted"},
+  {"chart": "mos-burger-tw-2016", "chain": "MOS Burger (Taiwan), Traditional Chinese chart", "language": "zh-Hant", "url": "https://www.mos.com.tw/upload/webpage/20160729_181924_072.pdf", "kind": "PDF tick table", "document_date": "PDF created 2016-07-29 (old: menu may have changed)", "file": "mostw.pdf", "sha256": "05f6d5e748d5b98b27d2164ea4bbddbddd734df1aa49a6c5bb61deb0536b8749", "bytes": 449350, "marks_used": "solid circle = ingredient; triangle marks (shared oil, utensils) not counted"},
+  {"chart": "wahaca-uk (WITHHELD, no key)", "chain": "Wahaca (UK, Mexican)", "language": "en", "url": "https://www.wahaca.co.uk/wp-content/uploads/2026/05/FOH-allergy-guides-Summer-menu-2026-V2-Spring-specials.pdf", "kind": "PDF dot grid", "document_date": "PDF created 2026-06-10", "file": "wahaca.pdf", "sha256": "8e8fe320acac5beb13068abdcf400132edee28b0016d5a7118511fff35807f91", "bytes": 502830, "marks_used": "none: rows without a dish number and wrapped names could not be matched to their dots reliably, so no key was written (tools/build_charts.py still holds the attempt)"}
+ ],
+ "tried_and_not_usable": [
+  "Yoshinoya Japan PDF (https://www.yoshinoya.com/allergy/): size rows sit between dish names, so one dish cannot be tied to its marks without guessing",
+  "Wagamama UK PDF: allergens are drawn dots, not text",
+  "Macao (Spain) PDF: allergens are icons, not text",
+  "Panda Express, Taco Bell, McDonald's, KFC, Pizza Hut, Wagamama web pages: blocked (403) or not found from this shell",
+  "Chipotle allergen page: ingredient-level grid, no peanut, tree nut, sesame, fish or shellfish in any item"
+ ]
+}

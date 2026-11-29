@@ -1,0 +1,9509 @@
+{
+ "lists": {
+  "A": [
+   "peanut"
+  ],
+  "B": [
+   "tree_nut",
+   "sesame"
+  ],
+  "C": [
+   "milk",
+   "egg",
+   "wheat",
+   "soy"
+  ],
+  "D": [
+   "fish",
+   "crustacean",
+   "mollusc"
+  ]
+ },
+ "charts": {
+  "kura-sushi-zh-hant": {
+   "language": "zh-Hant",
+   "cuisine": "Japanese (conveyor sushi chain, Chinese-language chart)",
+   "cats_full": [
+    "peanut",
+    "milk",
+    "egg",
+    "wheat",
+    "soy",
+    "sesame",
+    "crustacean"
+   ],
+   "cats_positive_only": [
+    "tree_nut",
+    "fish",
+    "mollusc"
+   ],
+   "dishes": 351
+  },
+  "mos-burger-jp": {
+   "language": "ja",
+   "cuisine": "American-style burgers (Japanese chain, bilingual chart)",
+   "cats_full": [
+    "peanut",
+    "tree_nut",
+    "milk",
+    "egg",
+    "wheat",
+    "soy",
+    "sesame",
+    "crustacean"
+   ],
+   "cats_positive_only": [
+    "fish",
+    "mollusc"
+   ],
+   "dishes": 102
+  },
+  "mos-burger-tw-2016": {
+   "language": "zh-Hant",
+   "cuisine": "American-style burgers (Taiwan chain, 2016 chart)",
+   "cats_full": [
+    "peanut",
+    "tree_nut",
+    "milk",
+    "egg",
+    "wheat",
+    "soy",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "cats_positive_only": [],
+   "dishes": 98
+  },
+  "zizzi-uk": {
+   "language": "en",
+   "cuisine": "Italian (UK chain)",
+   "cats_full": [
+    "peanut",
+    "tree_nut",
+    "milk",
+    "egg",
+    "wheat",
+    "soy",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "cats_positive_only": [],
+   "dishes": 110
+  }
+ },
+ "dishes": [
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "紅蝦（一貫）",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "鮮蝦"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "赤貝",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "竹莢魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "竹莢魚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "入味半熟蛋",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "星鰻",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炙烤起司鮮蝦",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "美乃滋焗烤風炙烤鮮蝦",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炙烤鮮蝦美乃滋焗烤風（一貫）",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炙烤嚴選鮪魚大肚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炙烤起司鮭魚",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炙烤起司鮭魚（一貫）",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炙烤起司雞肉",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炙烤起司豬五花",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炙烤起司豬五花（一貫）",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炙烤河豚（一貫）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "甜蝦",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "鮮蝦"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮟鱇魚肝",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "魷魚",
+   "cats": [
+    "mollusc"
+   ],
+   "detail": [
+    "魷魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-01",
+   "chart": "kura-sushi-zh-hant",
+   "name": "魷魚秋葵",
+   "cats": [
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "魷魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "魷魚天婦羅握壽司",
+   "cats": [
+    "egg",
+    "milk",
+    "mollusc",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "魷魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮭魚卵",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮭魚卵",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "活締星鰻（一貫）",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "活締巴沙魚",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "稻荷壽司",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "肥美伊比利亞豬肉",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鰻魚",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鰻魚雞蛋",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "海膽海鮮軍艦",
+   "cats": [
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "魷魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "美味醬汁牛五花",
+   "cats": [
+    "banana",
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "香蕉",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "美味醬汁鮭魚",
+   "cats": [
+    "fish",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮭魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "美味醬汁鮪魚軍艦",
+   "cats": [
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮮蝦",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "鮮蝦"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "酪梨鮮蝦",
+   "cats": [
+    "crustacean",
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "天婦羅蝦手卷（一貫）",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮮蝦天婦羅握壽司",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮮蝦天婦羅握壽司（一貫）",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮮蝦美乃滋",
+   "cats": [
+    "crustacean",
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "魚鰭邊肉（鰈魚）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-02",
+   "chart": "kura-sushi-zh-hant",
+   "name": "魚鰭邊肉（鰈魚）（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "大片肥美活締鯖魚（一貫）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "大片小鰤魚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "大片柚子鹽鮭魚（一貫）",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "青紫蘇魚鰭邊肉（鰈魚）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "青紫蘇魚鰭邊肉（鰈魚）（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "青紫蘇生章魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "青紫蘇生章魚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "青紫蘇松魷",
+   "cats": [
+    "mollusc"
+   ],
+   "detail": [
+    "魷魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "大份貝柱",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "洋蔥鮭魚",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "海膽海鮮軍艦（一貫）",
+   "cats": [
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "魷魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "海鮮細卷",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆",
+    "芝麻",
+    "鮑魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "生拌海鮮",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "mollusc",
+    "peach",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "魷魚",
+    "鯖魚",
+    "大豆",
+    "桃",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鯡魚卵美乃滋",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "蟹黃",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "蟹"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "蟹黃（一貫）",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "蟹"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "生拌蟹肉",
+   "cats": [
+    "crustacean",
+    "egg",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "蟹",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "乾瓢卷",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "黃瓜卷",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-03",
+   "chart": "kura-sushi-zh-hant",
+   "name": "究極醃漬長鰭鮪魚",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "嚴選鮪魚大肚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "玉米",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "究極美味蟹味棒",
+   "cats": [
+    "crustacean",
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "蟹",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "究極美味蟹味棒天婦羅",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "日本國產醬油醃漬螢火魷",
+   "cats": [
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "魷魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮭魚",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮭魚酪梨起司",
+   "cats": [
+    "fish",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "乳成分",
+    "鮭魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮭魚、鮮蝦",
+   "cats": [
+    "crustacean",
+    "fish"
+   ],
+   "detail": [
+    "鮮蝦",
+    "鮭魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮭魚、熟成長鰭鮪魚",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮭魚、玉子燒",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鯖魚紫蘇昆布卷",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "沙拉",
+   "cats": [
+    "crustacean",
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "蟹",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "海鮮沙拉",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "熟成炙烤鮪魚中肚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "熟成鮪魚中肚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "熟成醃漬鮪魚",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "熟成長鰭鮪魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "熟成鮪魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "漬物壽司卷",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-04",
+   "chart": "kura-sushi-zh-hant",
+   "name": "玉子燒",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鱈魚白子柚醋凍軍艦",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鱈魚子美乃滋軍艦",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "韓式醃鱈魚內臟",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "超熟成鰈魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "超熟成長鰭鮪魚（一貫）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "超熟成真河豚（一貫）",
+   "cats": [
+    "fish",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "醃漬魚鰭邊肉軍艦",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮪魚沙拉",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "蛾螺",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鐵火卷",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮭魚肚",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮭魚肚肉（一貫）",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "美味茄子",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "納豆",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "納豆壽司卷一條",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "生鮮蝦",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "鮮蝦"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "生鮭魚（一貫）",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "生鮭魚軍艦",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "生章魚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-05",
+   "chart": "kura-sushi-zh-hant",
+   "name": "蔥花鮪魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "蔥花鮪魚泥軍艦",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "蔥花鮪魚鐵火卷",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "濃郁切達起司天婦羅握壽司",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "濃醇切達起司天婦羅握壽司（一貫）",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "小鰤魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "漢堡排",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "長鰭鮪魚肚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "豬五花",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "帆立貝（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "微辣山葵口味帆立貝裙",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "真沙丁魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮪魚醃黃蘿蔔軍艦",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮪魚醃黃蘿蔔手卷（一貫）",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮪魚酪梨起司",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮪魚肉膾",
+   "cats": [
+    "egg",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "真章魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "真章魚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "松魷",
+   "cats": [
+    "mollusc"
+   ],
+   "detail": [
+    "魷魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "滿滿的宮崎牛肉",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-06",
+   "chart": "kura-sushi-zh-hant",
+   "name": "明太子小黃瓜昆布卷",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "明太子貝柱",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "香烤魚腹",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "烤魚腹（一貫）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "柚子鹽炙烤鰹魚",
+   "cats": [
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "乳成分",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "蛤蜊佐醬",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "星鰻黃瓜卷",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炙烤鮭魚味噌奶油起司",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炙烤天然鰤魚柚子味噌",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炙烤生鮭魚（一貫）",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炙烤鮪魚中肚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "活締大鮮蝦（一貫）",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "鮮蝦"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "活締真鯛川燙",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鰻魚（一貫）",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鰻魚黃瓜卷",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【愛媛縣產】活締鰤平魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "洋蔥鮮蝦芝麻醬",
+   "cats": [
+    "crustacean",
+    "egg",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "洋蔥豬五花芝麻醬",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "海水泡製純鮭魚卵（一貫）",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚卵"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【鹿兒島縣產】活締海鱺",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-07",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【鹿兒島縣產】醃漬活締海鱺",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "韓式醬蟹",
+   "cats": [
+    "crustacean",
+    "fish",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮮蝦",
+    "蟹",
+    "鯖魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "寒鰤魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "肥美寒鰤魚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "生拌牛肉",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮮蝦黑天婦羅",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "嚴選蟹肉軍艦（一貫）",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "蟹"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "黃金天婦羅花卷",
+   "cats": [
+    "crustacean",
+    "egg",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "日本國產牛羅西尼風黑松露醬（一貫）",
+   "cats": [
+    "egg",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "魷魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "日本國產天然黑鮪魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "極品鮪魚大肚拼盤",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "幼鰶",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炙烤鮭魚鮮蝦美乃滋（一貫）",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "鮭魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鹽味蔥花鮭魚軍艦",
+   "cats": [
+    "fish",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮭魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮭魚附醋漬洋葱",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "熟成炙烤鮪魚中肚（二貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "熟成鮪魚中肚（二貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "熟成醃漬小鰤魚",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "熟成真鯛",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "香辣爆米花蝦球卷",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-08",
+   "chart": "kura-sushi-zh-hant",
+   "name": "奢華蟹肉拼盤",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "蟹"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【仙台名產】烤牛舌（一貫）",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鯛魚明太子",
+   "cats": [
+    "crustacean",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮮蝦",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "雞排塔塔醬",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "美麗海袖烏賊",
+   "cats": [
+    "mollusc"
+   ],
+   "detail": [
+    "魷魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "超熟成紅蝦（一貫）",
+   "cats": [
+    "crustacean",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮮蝦",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "超熟成金眼鯛（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "超熟成虎河豚（一貫）",
+   "cats": [
+    "fish",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "醃漬寒鰤魚",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "醃漬生鮭魚（一貫）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "天然牛尾魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鹽麴醃漬天然鰤魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "咎人的塔塔醬鮮蝦咖哩",
+   "cats": [
+    "banana",
+    "crustacean",
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "大豆",
+    "香蕉"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "超大楚蟹（一貫）",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "蟹"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "入口即化星鰻天婦羅（一貫）",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮪魚肚肉鐵火卷",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "長崎和牛握壽司（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【日系秘魯菜】塔塔醬壽司卷",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【日系秘魯菜】塞維切壽司卷",
+   "cats": [
+    "crustacean",
+    "egg",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "濃厚海膽（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-09",
+   "chart": "kura-sushi-zh-hant",
+   "name": "回鍋肉握壽司（一貫）",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【北海道產】炙烤秋刀魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【北海道產】秋刀魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "楚蟹（一貫）",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "蟹"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮪魚柚子墨西哥辣椒",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "真鯛天婦羅握壽司（一貫）",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "大猿猴蟹二種拼盤",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "蟹"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "藍鰭鮪魚大肚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "藍鰭鮪魚中肚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "紋甲花枝腳軍艦",
+   "cats": [
+    "mollusc"
+   ],
+   "detail": [
+    "魷魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "Ritotetsu的油淋雞壽司",
+   "cats": [
+    "peanut",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "花生",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "含石蓴赤味噌湯",
+   "cats": [
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "含石蓴味噌湯",
+   "cats": [
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炸章魚燒",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炸章魚燒（醬料）",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "蛤蜊赤味噌湯",
+   "cats": [
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "蛤蜊味噌湯",
+   "cats": [
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炸魷魚軟骨",
+   "cats": [
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "魷魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "伊比利亞豬可樂餅",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鰻魚蓋飯（壽司飯）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-10",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鰻魚蓋飯（白飯）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炸蝦天婦羅烏龍麵",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮮蝦與當季食材之天婦羅蓋飯（壽司飯）",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮮蝦與當季食材之天婦羅蓋飯（白飯）",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "刺身五種拼盤",
+   "cats": [
+    "fish",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "魷魚",
+    "鮭魚卵",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "香橙雞",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "奶油蟹肉可樂餅",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "蟹殼焗烤蟹肉",
+   "cats": [
+    "crustacean",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "乳成分",
+    "蟹"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "蟹肉鮮蝦的奶油拌麵",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炸雞塊甜辣醬",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "油淋雞醬炸雞塊",
+   "cats": [
+    "egg",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "豆皮烏龍麵",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "牛骨拉麵",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "魚介肉膾",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "mollusc",
+    "peach",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆",
+    "桃",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "藏高湯十足的日式煎蛋捲",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【藏生魚片系列】鮭魚（不加壽司飯）",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【藏生魚片系列】熟成鮪魚（不加壽司飯）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【藏生魚片系列】柚子鹽鰹魚半敲燒（不加壽司飯）",
+   "cats": [
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "乳成分",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "藏薯條",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "藏薯條大份",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-11",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炸小蝦",
+   "cats": [
+    "crustacean",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "芝麻香擔擔麵",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "鯖魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮭魚條",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【讚岐】釜揚烏龍麵",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【讚岐】特製雞蛋醬油烏龍麵",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "純紅味噌湯",
+   "cats": [
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "時令海鮮丼飯",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鮭魚卵",
+    "鮭魚",
+    "鯖魚",
+    "大豆",
+    "芝麻",
+    "鮑魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "純味噌湯",
+   "cats": [
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "壽司店的炸壽司飯丸咖哩烏龍麵",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "壽司店的炸壽司飯丸咖哩烏龍麵（甜味）",
+   "cats": [
+    "banana",
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆",
+    "香蕉"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【世界美食】丹麥開放式三明治",
+   "cats": [
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "乳成分",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【世界美食】Doubles餡餅",
+   "cats": [
+    "banana",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆",
+    "香蕉"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "白帶魚骨仙貝",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炸天然魚肉塊",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "天然魚赤味噌湯",
+   "cats": [
+    "fish",
+    "mollusc",
+    "soy"
+   ],
+   "detail": [
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "天然魚味噌湯",
+   "cats": [
+    "fish",
+    "mollusc",
+    "soy"
+   ],
+   "detail": [
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "天然高湯烏龍麵",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "特等鰻魚蓋飯（壽司飯）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "特等鰻魚蓋飯（白飯）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "特製咖哩口味可樂餅",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-12",
+   "chart": "kura-sushi-zh-hant",
+   "name": "特製茶碗蒸",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "七種魚介醬油拉麵",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "七種魚介醬油拉麵（不加溏心滷蛋）",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "七種魚介濃厚味噌拉麵",
+   "cats": [
+    "egg",
+    "fish",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鯖魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "七種魚介濃厚味噌拉麵（不加溏心滷蛋）",
+   "cats": [
+    "egg",
+    "fish",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鯖魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炸軟骨",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "燉煮叉燒肉可樂餅",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮭魚",
+    "鯖魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "薯餅",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "Bikkurapon!嚴選6貫組合",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "魷魚",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "搖搖藏薯條（法式高湯口味）",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【北海道名產】濃醇味噌奶油玉米粒拉麵",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "日式龍田炸鮪魚",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "松茸羹茶碗蒸",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "小塊炸雞塊",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "迷你披薩包子",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "乳成分"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "柚子白菜",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【午餐】鰻魚蓋飯",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【午餐】鰻魚蓋飯套餐附石蓴赤味噌湯／石蓴味噌湯",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【午餐】鰻魚蓋飯套餐附特製茶碗蒸",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【午餐】天婦羅蓋飯",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-13",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【午餐】天婦羅蓋飯附石蓴赤味噌湯／石蓴味噌湯",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【午餐】天婦羅蓋飯附特製茶碗蒸",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "秸稈烤鰹魚半敲燒",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "竹莢魚天婦羅拼盤",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "魷魚天婦羅",
+   "cats": [
+    "egg",
+    "milk",
+    "mollusc",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "魷魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮮蝦天婦羅",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮮蝦與當季食材天婦羅拼盤",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "魷魚",
+    "鮭魚"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炸洋蔥圈",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "玉米炸什錦",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【健康迷你杯裝】多彩蔬菜的西式泡菜",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【健康迷你杯裝】鮮蝦花椰菜沙拉",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【健康迷你杯裝】沖繩水雲",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【健康迷你杯裝】海藻沙拉",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【健康迷你杯裝】金平牛蒡",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【健康迷你杯裝】黑豆豆漿布丁",
+   "cats": [
+    "sesame",
+    "soy"
+   ],
+   "detail": [
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【健康迷你杯裝】蔬菜包鮭魚",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【健康迷你杯裝】蔬菜包鮪魚",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【健康迷你杯裝】醋漬紫高麗菜",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【健康迷你杯裝】溫和的番茄",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【健康迷你杯裝】【使用山形產香草雞】雞肉沙拉",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-14",
+   "chart": "kura-sushi-zh-hant",
+   "name": "炸鯛魚燒",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "蘋果培根起司鬆餅",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "閃電泡芙",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "卡斯提拉",
+   "cats": [
+    "egg",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "切塊鳳梨",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "焦糖蘋果丹麥酥",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "完熟愛文芒果",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "令人感動的布丁",
+   "cats": [
+    "egg",
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "蛋",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "京都風蕨餅",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "巨峰葡萄雪酪",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【瓜地馬拉產】咖啡凍",
+   "cats": [
+    "egg",
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "蛋",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "藏糰子番薯口味",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "藏糰子日式醬油糰子",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "椰子巧克力蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "古墳燒（紅豆粒餡）",
+   "cats": [
+    "egg",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "鮮榨蒙布朗（栗子）",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【餐後甜點】2種原創餅乾",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【餐後甜點】巧克力（80％）",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【世界美食】Aho甜點",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "拔絲地瓜條",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-15",
+   "chart": "kura-sushi-zh-hant",
+   "name": "起司蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "巧克力冰淇淋",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "巧克力蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "濃醇香草冰淇淋",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳成分"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "粉彩起司蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "冰涼水果拼盤",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "布丁蛋塔",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "Q彈妖怪果凍",
+   "cats": [
+    "milk",
+    "sesame",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【獻禮】Happy！起司蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【獻禮】Happy！巧克力蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【獻禮】Happy！布丁",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【獻禮】Happy！千層蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "甜品胃小份聖代三種莓果",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "甜品胃小份焙茶聖代",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "莓果巧克力冰淇淋",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "柿餅磅蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "芒果杏仁豆腐",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳成分"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "蜜薯焦糖燉蛋聖代",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "Milky千層蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "千層蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-16",
+   "chart": "kura-sushi-zh-hant",
+   "name": "夢之綿綿雪花冰豐潤草莓",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳成分"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "夢之綿綿雪花冰豐潤草莓（不加煉乳）",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳成分"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "夢之蔬菜綿綿雪花冰草莓＆番茄",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "夢之蔬菜綿綿雪花冰柳橙＆胡蘿蔔",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "夢之蔬菜綿綿雪花冰綠果昔",
+   "cats": [
+    "banana",
+    "milk"
+   ],
+   "detail": [
+    "乳成分",
+    "香蕉"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "由良早生蜜柑",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "西洋梨義式奶酪",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "香醇牛奶冰淇淋",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "蛋",
+    "乳成分"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "皇家巧克力霜淇淋",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "宇治抹茶綠茶",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "央堂的水蜜桃芒果冰沙",
+   "cats": [
+    "egg",
+    "milk",
+    "peach",
+    "soy"
+   ],
+   "detail": [
+    "蛋",
+    "乳成分",
+    "大豆",
+    "桃"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "甜橙",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "越乃雪椿無添藏秋季限定",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "SUPERDRY（生啤）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "獺祭純米大吟釀45",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "Dry低酒精α",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "DryPremium(中瓶）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "乳酸菌水",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "低酒精梅酒",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "High-Ball",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-17",
+   "chart": "kura-sushi-zh-hant",
+   "name": "瓶裝啤酒",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-18",
+   "chart": "kura-sushi-zh-hant",
+   "name": "葡萄蘇打",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-18",
+   "chart": "kura-sushi-zh-hant",
+   "name": "極品冰咖啡",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-18",
+   "chart": "kura-sushi-zh-hant",
+   "name": "極品冰拿鐵",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳成分"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-18",
+   "chart": "kura-sushi-zh-hant",
+   "name": "極品熱咖啡",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-18",
+   "chart": "kura-sushi-zh-hant",
+   "name": "極品熱拿鐵",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳成分"
+   ]
+  },
+  {
+   "menu": "kura-sushi-zh-hant-18",
+   "chart": "kura-sushi-zh-hant",
+   "name": "Maruefu啤酒",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-18",
+   "chart": "kura-sushi-zh-hant",
+   "name": "【無添】可樂",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-18",
+   "chart": "kura-sushi-zh-hant",
+   "name": "哈密瓜蘇打",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-18",
+   "chart": "kura-sushi-zh-hant",
+   "name": "有機葡萄酒",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-18",
+   "chart": "kura-sushi-zh-hant",
+   "name": "蘋果",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "kura-sushi-zh-hant-18",
+   "chart": "kura-sushi-zh-hant",
+   "name": "冷酒(無添藏)",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "冬の白いモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Winter White MOS Burger"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "ダブル冬の白いモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Winter White MOS Burger Double Patty"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "モスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "MOS Burger"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "テリヤキバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Teriyaki Burger"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "テリヤキチキンバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "鶏肉",
+    "りんご"
+   ],
+   "english": "Teriyaki Chicken Burger"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "モスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "MOS Cheese Burger"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "モス野菜バーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "MOS Yasai Burger"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "ロースカツバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Pork Cutlet Burger"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "フィッシュバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Fish Burger"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "チキンバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Chicken Burger"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "ハンバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Hamburger"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "チーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Cheeseburger"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "ダブルモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "MOS Burger Double Patty"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "ダブルモスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "MOS Cheese Burger Double Patty"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "ダブルテリヤキバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Teriyaki Burger Double Patty"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "ダブルモス野菜バーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "MOS Yasai Burger Double Patty"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "ダブルハンバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Hamburger Double Patty"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "ダブルチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Cheeseburger Double Patty"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "スパイシーモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Spicy MOS Burger"
+  },
+  {
+   "menu": "mos-burger-jp-01",
+   "chart": "mos-burger-jp",
+   "name": "スパイシーモスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Spicy MOS Cheese Burger"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "スパイシーダブルモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Spicy MOS Burger Double Patty"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "スパイシーダブルモスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Spicy MOS Cheese Burger Double Patty"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "プラントベースタルタルソース(国産バジル）",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ],
+   "english": "Add-on sauce"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "モスの菜摘モス野菜",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "NATSUMI MOS Yasai Burger"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "モスの菜摘テリヤキチキン",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "小麦",
+    "大豆",
+    "鶏肉",
+    "りんご"
+   ],
+   "english": "NATSUMI Teriyaki Chicken Burger"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "モスの菜摘フィッシュ",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "りんご"
+   ],
+   "english": "NATSUMI Fish Burger"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "モスの菜摘ロースカツ",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "NATSUMI Pork Cutlet Burger"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "モスの菜摘チキン",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "NATSUMI Chicken Burger"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "ソイモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Soy Patty MOS Burger"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "ソイスパイシーモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Soy Patty Spicy MOS Burger"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "ソイモスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Soy Patty MOS Cheese Burger"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "ソイスパイシーモスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Soy Patty Spicy MOS Cheese Burger"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "ソイテリヤキバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Soy Patty Teriyaki Burger"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "ソイモス野菜バーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Soy Patty MOS Yasai Burger"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "モスライスバーガー焼肉",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "牛肉",
+    "大豆"
+   ],
+   "english": "MOS Rice Burger Yakiniku"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "ホットドッグ",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Hot Dog"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "チリドッグ",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Chili Dog"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "スパイシーチリドッグ",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Spicy Chili Dog"
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "香る醤油のローストチキン ～鹿児島県産 若鶏～",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "鶏肉"
+   ]
+  },
+  {
+   "menu": "mos-burger-jp-02",
+   "chart": "mos-burger-jp",
+   "name": "フレンチフライポテト",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ],
+   "english": "French Fries"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "オニオンフライ",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "大豆"
+   ],
+   "english": "Onion Rings"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "オニポテ",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "大豆"
+   ],
+   "english": "Onion Potato"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "こだわりサラダ（ドレッシング含まず）",
+   "cats": [],
+   "detail": [],
+   "english": "Mixed Salad（No Dressing)"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "和風ドレッシング<減塩タイプ>",
+   "cats": [
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "ごま",
+    "大豆",
+    "鶏肉",
+    "豚肉"
+   ],
+   "english": "Low Salt Japanese Dressing"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "チキンナゲット（５コ入り）",
+   "cats": [
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "さば",
+    "大豆",
+    "鶏肉"
+   ],
+   "english": "Chicken Nuggets (5pcs)"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "モスチキン",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "大豆",
+    "鶏肉"
+   ],
+   "english": "MOS Chicken"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "冷凍モスチキン",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "大豆",
+    "鶏肉"
+   ],
+   "english": "Frozen MOS Chicken"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "チリディップソース",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Chili Dip"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "カップハラペーニョ",
+   "cats": [],
+   "detail": [],
+   "english": "Jalapeño Cup"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "バーベキューソース",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆",
+    "鶏肉",
+    "りんご",
+    "ゼラチン"
+   ],
+   "english": "BBQ Sauce"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "マスタードソース",
+   "cats": [
+    "egg",
+    "soy"
+   ],
+   "detail": [
+    "卵",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Mustard Sauce"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "バラエティパックＡ",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "大豆"
+   ],
+   "english": "New Variety Pack A"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "バラエティパックＢ （ソース含まず）",
+   "cats": [
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "さば",
+    "大豆",
+    "鶏肉"
+   ],
+   "english": "New Variety Pack B（No Sauce）"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "アイスコーヒー",
+   "cats": [],
+   "detail": [],
+   "english": "Iced Coffee"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "アイスティー キャンディ茶葉",
+   "cats": [],
+   "detail": [],
+   "english": "Iced Tea"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "ペプシコーラ",
+   "cats": [],
+   "detail": [],
+   "english": "PEPSI"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "クラフトジンジャーエール",
+   "cats": [],
+   "detail": [],
+   "english": "Craft Ginger Ale"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "メロンソーダ（無果汁）",
+   "cats": [],
+   "detail": [],
+   "english": "Melon Soda"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "アイスウーロン茶",
+   "cats": [],
+   "detail": [],
+   "english": "Iced Oolong Tea"
+  },
+  {
+   "menu": "mos-burger-jp-03",
+   "chart": "mos-burger-jp",
+   "name": "柚子とはっさくのジンジャーエール",
+   "cats": [],
+   "detail": [],
+   "english": "Yuzu & Hassaku Ginger Ale"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "まぜるシェイク 出雲の抹茶",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳"
+   ],
+   "english": "Mix Shake Izumo Matcha"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "まぜるシェイク ティラミス",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "卵",
+    "乳"
+   ],
+   "english": "Mix Shake Tiramisu"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "モスシェイク バニラ",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳"
+   ],
+   "english": "MOS Shake Vanilla"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "モスシェイク コーヒー",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳"
+   ],
+   "english": "MOS Shake Coffee"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "りんごジュース（１２５ｍｌ紙パック）",
+   "cats": [],
+   "detail": [
+    "りんご"
+   ],
+   "english": "Apple Juice(125ml pack)"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "モスシュガー",
+   "cats": [],
+   "detail": [],
+   "english": "Sugar"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "ガムシロップ",
+   "cats": [],
+   "detail": [],
+   "english": "Corn Syrup"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "コーヒーフレッシュ",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳",
+    "大豆"
+   ],
+   "english": "Coffee Cream"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "コーンスープ 北海道産コーン使用",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "鶏肉"
+   ],
+   "english": "Corn Soup"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "クラムチャウダー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "鶏肉",
+    "豚肉"
+   ],
+   "english": "Clam Chowder"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "メープルシロップ",
+   "cats": [],
+   "detail": [],
+   "english": "Maple syrup"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "＜冷凍＞ふんわりスフレパンケーキ",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆"
+   ],
+   "english": "〈Frozen〉The Fluffy Soufflé Pancake"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "バスクチーズケーキ",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆"
+   ],
+   "english": "Basque Cheesecake"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "＜冷凍＞バスクチーズケーキ",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆"
+   ],
+   "english": "〈Frozen〉Basque Cheesecake"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "おしるこ（粒あん）",
+   "cats": [],
+   "detail": [],
+   "english": "Sweet Red-bean Soup (coarse red-bean paste)"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "ポークサンド<米粉>",
+   "cats": [],
+   "detail": [
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Pork Burger <Rice Flour>"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "トマトケチャップ減塩タイプ",
+   "cats": [],
+   "detail": [
+    "りんご"
+   ],
+   "english": "Low Salt Tomato Ketchup"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "ポークロール<米粉>",
+   "cats": [],
+   "detail": [
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Pork Hot Dog <Rice Flour>"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "ワイワイテリヤキバーガーセット（バーガー単品）",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Y-Y Teriyakiburger Set"
+  },
+  {
+   "menu": "mos-burger-jp-04",
+   "chart": "mos-burger-jp",
+   "name": "ワイワイバーガーセット（バーガー単品）",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Y-Y Hamburger"
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "ワイワイチーズバーガーセット（バーガー単品）",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Y-Y Cheeseburger"
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "ワイワイナゲットセット（ナゲット単品）",
+   "cats": [
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "さば",
+    "大豆",
+    "鶏肉"
+   ],
+   "english": "Y-Y Nugget"
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "朝の野菜バーガー ～オーロラソース～",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Morning Yasai Burger ～Aurora Sauce～"
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "朝のホットドッグ",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Morning Hot Dog"
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "トースト",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "大豆"
+   ],
+   "english": "Toast"
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "トースト（バター含まず）",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "大豆"
+   ],
+   "english": "Toast (No butter)"
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "ポーションバター",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳"
+   ],
+   "english": "butter"
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "朝モスプレート",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Morning MOS Plate"
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "朝モスプレート （バター含まず）",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Morning MOS Plate(No butter)"
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "ストロベリージャム",
+   "cats": [],
+   "detail": [],
+   "english": "Strawberry Jam"
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "トリプルモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "MOS Burger Triple Patty"
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "トリプルモスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "MOS Cheese Burger Triple Patty"
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "オニオンフライデーパック",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "とびきり 大盛りトマト モス野菜チーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご",
+    "ゼラチン"
+   ]
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "金沢カレーカツバーガー",
+   "cats": [
+    "banana",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "バナナ",
+    "豚肉",
+    "りんご"
+   ]
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "金沢カレーメンチカツバーガー",
+   "cats": [
+    "banana",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "バナナ",
+    "豚肉",
+    "りんご"
+   ]
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "朝のチーズオムトースト～テリヤキソース～",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "豚肉",
+    "りんご",
+    "ゼラチン"
+   ]
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "モスライスバーガー〈のり弁〉～白身魚フライときんぴら～",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "りんご"
+   ]
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "モスライスバーガー〈のり弁〉～鶏唐揚げ～",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "ごま",
+    "大豆",
+    "鶏肉",
+    "りんご"
+   ]
+  },
+  {
+   "menu": "mos-burger-jp-05",
+   "chart": "mos-burger-jp",
+   "name": "黒アヒージョチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "豚肉"
+   ]
+  },
+  {
+   "menu": "mos-burger-jp-06",
+   "chart": "mos-burger-jp",
+   "name": "ぜいたくモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ]
+  },
+  {
+   "menu": "mos-burger-jp-06",
+   "chart": "mos-burger-jp",
+   "name": "ぜいたくモスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "元氣和牛珍珠堡",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "含麩質穀類",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "厚切培根和牛堡",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "坦都里烤雞堡",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "坦都里烤雞珍珠堡",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "牛奶",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "海洋珍珠堡",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "mollusc",
+    "soy",
+    "tree_nut",
+    "wheat"
+   ],
+   "detail": [
+    "蝦",
+    "牛奶",
+    "蛋",
+    "頭足類",
+    "螺貝類",
+    "堅果",
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "燒肉珍珠堡",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆",
+    "酒類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "薑燒珍珠堡",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆",
+    "酒類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "杏鮑菇珍珠堡",
+   "cats": [
+    "soy",
+    "tree_nut"
+   ],
+   "detail": [
+    "堅果",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "黃金炸蝦堡",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蝦",
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "摘鮮綠黃金炸蝦堡",
+   "cats": [
+    "crustacean",
+    "egg"
+   ],
+   "detail": [
+    "蝦",
+    "蛋",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "摩斯漢堡",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "摩斯吉士漢堡",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "摩斯鱈魚堡",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "魚",
+    "含麩質穀類",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "蜜汁烤雞堡",
+   "cats": [
+    "egg",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "螺貝類",
+    "含麩質穀類",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "咕咕雞堡",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "辣吉利熱狗堡",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "摩斯熱狗堡",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "火腿歐姆蛋堡",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "培根雞蛋堡",
+   "cats": [
+    "egg",
+    "milk",
+    "peanut",
+    "wheat"
+   ],
+   "detail": [
+    "花生",
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-01",
+   "chart": "mos-burger-tw-2016",
+   "name": "蕃茄吉士蛋堡",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "黃金塔塔鱈魚堡",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "魚",
+    "含麩質穀類",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "元氣牛肉蛋堡",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "魚",
+    "含麩質穀類",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "蜜汁牛肉堡",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "大豆",
+    "酒類",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "雞肉三明治",
+   "cats": [
+    "egg",
+    "milk",
+    "peanut",
+    "wheat"
+   ],
+   "detail": [
+    "花生",
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "香米蝦三明治",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "蝦",
+    "牛奶",
+    "蛋",
+    "魚",
+    "含麩質穀類",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "火腿蛋三明治",
+   "cats": [
+    "egg",
+    "milk",
+    "peanut",
+    "wheat"
+   ],
+   "detail": [
+    "花生",
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "豬排三明治",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "北海道可樂餅",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "和風炸雞",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "含麩質穀類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "摩斯雞塊",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "法蘭克熱狗",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "薯條",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "黃金地瓜薯",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "義式迷迭香雞腿塊",
+   "cats": [
+    "egg",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "抹茶紅豆派",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "芝麻地瓜可樂餅",
+   "cats": [
+    "milk",
+    "soy",
+    "tree_nut",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "堅果",
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "帶骨香腸",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "方塊薯餅",
+   "cats": [
+    "egg"
+   ],
+   "detail": [
+    "蛋"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "蝴蝶蝦方塊薯組",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "蝦",
+    "蛋",
+    "魚",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-02",
+   "chart": "mos-burger-tw-2016",
+   "name": "煙燻牛肉總匯沙拉",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "牛奶",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "夏威夷鮮蔬沙拉",
+   "cats": [
+    "crustacean",
+    "egg"
+   ],
+   "detail": [
+    "蝦",
+    "蛋"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "雞肉總匯沙拉",
+   "cats": [
+    "egg"
+   ],
+   "detail": [
+    "蛋"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "玉米濃湯",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "鮮菇濃湯",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "可樂",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "雪碧",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "紅茶",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "咖啡",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "可可亞",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "柚子熱茶",
+   "cats": [],
+   "detail": [
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "玄米煎茶",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "蘋果熱茶",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "台灣煎茶",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "摩斯鮮乳",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "新鮮柳丁汁",
+   "cats": [],
+   "detail": [
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "摩斯柑橘綜合果汁",
+   "cats": [],
+   "detail": [
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "摩斯蘋果汁",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "摩斯純淨天然水",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "百香果優酪氣泡飲",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-03",
+   "chart": "mos-burger-tw-2016",
+   "name": "綜合莓優酪氣泡飲",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "百香果檸檬蒟蒻冰茶",
+   "cats": [],
+   "detail": [
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "綜合莓檸檬蒟蒻冰茶",
+   "cats": [],
+   "detail": [
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "摩斯咖啡",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "拿鐵",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "卡布奇諾",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "摩斯奶茶",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "紅茶歐蕾咖啡",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "冰抹茶拿鐵咖啡",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "熱抹茶卡布奇諾",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "熱摩卡卡布奇諾",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "葡萄蒟蒻",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "檸檬蒟蒻",
+   "cats": [],
+   "detail": [
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "百香果蒟蒻",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "摩斯提拉米蘇",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "酒類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "抹茶慕斯",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "酒類",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "牛肉咖哩",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "芒果",
+    "牛奶"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "雞肉咖哩",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "芒果",
+    "牛奶"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "豬肉咖哩",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "芒果",
+    "牛奶"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "濾泡式咖啡-中南美",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-04",
+   "chart": "mos-burger-tw-2016",
+   "name": "濾泡式咖啡-非洲",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "雞蓉玉米粥",
+   "cats": [
+    "egg"
+   ],
+   "detail": [
+    "蛋"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "千島醬",
+   "cats": [
+    "egg",
+    "soy"
+   ],
+   "detail": [
+    "蛋",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "和風醬",
+   "cats": [
+    "soy",
+    "tree_nut"
+   ],
+   "detail": [
+    "堅果",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "蕃茄醬包",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "酸甜醬",
+   "cats": [
+    "tree_nut"
+   ],
+   "detail": [
+    "堅果"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "胡椒鹽",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "海苔椒鹽灑粉",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "魚"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "義式迷迭香灑粉",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "摩斯糖條",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "奶精球",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "果糖球",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "韓式辣味噌珍珠堡(牛肉)",
+   "cats": [
+    "crustacean",
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "蝦",
+    "魚",
+    "大豆",
+    "酒類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "韓式辣味噌珍珠堡(豚肉)",
+   "cats": [
+    "crustacean",
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "蝦",
+    "魚",
+    "大豆",
+    "酒類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "蜜桃冰茶",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "蜜桃氣泡飲",
+   "cats": [],
+   "detail": [
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "多蜜和牛珍珠堡",
+   "cats": [
+    "egg",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "螺貝類",
+    "含麩質穀類",
+    "大豆",
+    "酒類",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "日式多蜜和牛堡",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "大豆",
+    "酒類",
+    "柑橘類"
+   ]
+  },
+  {
+   "menu": "mos-burger-tw-2016-05",
+   "chart": "mos-burger-tw-2016",
+   "name": "辣吉利和牛堡",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Pasta Crisps",
+   "cats": [
+    "celery"
+   ],
+   "detail": [
+    "celery",
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Olive Bowl",
+   "cats": [],
+   "detail": [
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Dough Crusts",
+   "cats": [
+    "egg",
+    "mustard",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "mustard"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Aperol Spritz",
+   "cats": [
+    "sulphites"
+   ],
+   "detail": [
+    "sulphites"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Pig in Blanket Bombe",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Black Truffle Arancini",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Garlic Bread",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Chorizo & Mozzarella Bombe",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Garlic & Mozzarella Bombe",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Garlic Bread with Mozzarella",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Garlic Bread with Mozzarella & Caramelised Onions",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Cheesy Chilli Garlic Bread",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Burrata Caprese",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "La Bomba Meatballs",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Aubergine Fritti",
+   "cats": [
+    "celery"
+   ],
+   "detail": [
+    "celery",
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Bruschetta Classica",
+   "cats": [
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "sulphites"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Mushroom Brindisi",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "King Prawn Spiedini",
+   "cats": [
+    "celery",
+    "crustacean"
+   ],
+   "detail": [
+    "celery",
+    "crustaceans",
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Calamari Small",
+   "cats": [
+    "egg",
+    "mollusc",
+    "mustard"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "molluscs",
+    "mustard"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-01",
+   "chart": "zizzi-uk",
+   "name": "Calamari Large",
+   "cats": [
+    "egg",
+    "mollusc",
+    "mustard"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "molluscs",
+    "mustard"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Chilli Calamari - Small",
+   "cats": [
+    "egg",
+    "mollusc",
+    "mustard"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "molluscs",
+    "mustard"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Chilli Calamari - Large",
+   "cats": [
+    "egg",
+    "mollusc",
+    "mustard"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "molluscs",
+    "mustard"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Fonduta Formaggi",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Mozzarella Arancini",
+   "cats": [
+    "celery",
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "celery",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Pollo Fritti",
+   "cats": [
+    "egg",
+    "milk",
+    "mustard",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_barley",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "mustard"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Pollo Fritti Double Portion",
+   "cats": [
+    "egg",
+    "milk",
+    "mustard",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_barley",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "mustard"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Chicken Spiedini with Calabrese Dip",
+   "cats": [
+    "celery"
+   ],
+   "detail": [
+    "celery",
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Chicken Spiedini with Chilli Mayo",
+   "cats": [
+    "egg",
+    "mustard"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "mustard"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Chicken Spiedini with Garlic Aioli",
+   "cats": [
+    "egg",
+    "mustard"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "mustard"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Chicken Spiedini with Fiery La Bomba",
+   "cats": [],
+   "detail": [
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Chicken Spiedini with Crispy Chilli Oil",
+   "cats": [],
+   "detail": [
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Chicken Spiedini with Genovese Pesto",
+   "cats": [],
+   "detail": [
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Chicken Spiedini with Pesto Mayo",
+   "cats": [
+    "egg",
+    "mustard"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "mustard"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Chicken Spiedini with Hot Honey",
+   "cats": [],
+   "detail": [
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Fonduta Board",
+   "cats": [
+    "celery",
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "celery",
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Favourites Board",
+   "cats": [
+    "celery",
+    "egg",
+    "milk",
+    "mollusc",
+    "mustard",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "celery",
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "molluscs",
+    "mustard",
+    "sulphites"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Grande Antipasto",
+   "cats": [
+    "egg",
+    "milk",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "sulphites"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Venison Pepperoni",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Pepperoni Campagna",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-02",
+   "chart": "zizzi-uk",
+   "name": "Chicken & Fiery Roquito",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Margherita",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Vegan Margherita",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Carne Sofia",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Piccante",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Sticky Pig",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Pinoli",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Pepperoni Premio",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Truffle Salami",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Primavera",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Aubergine Parmigiana",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Calzone Carne Piccante",
+   "cats": [
+    "celery",
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "celery",
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Calzone Pollo Spinaci",
+   "cats": [
+    "celery",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "celery",
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Classic Margherita",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Classic Vegan Margherita Pizza",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Classico Pepperoni Campagna",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Classic Pinoli",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Pollo & Pesto",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Lobster & Five Cheese Casareccia",
+   "cats": [
+    "celery",
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "celery",
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "crustaceans",
+    "egg",
+    "fish",
+    "garlic",
+    "milk",
+    "sulphites"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Truffle Carbonara",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-03",
+   "chart": "zizzi-uk",
+   "name": "Truffle Carbonara Sharepan",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Meatballs Alla Vodka",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Seafood Vongole",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "mollusc",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "crustaceans",
+    "egg",
+    "garlic",
+    "milk",
+    "molluscs",
+    "sulphites"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Chianti Beef Ragu",
+   "cats": [
+    "egg",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "sulphites"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Chilli King Prawn",
+   "cats": [
+    "celery",
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "celery",
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "crustaceans",
+    "egg",
+    "fish",
+    "garlic",
+    "milk",
+    "sulphites"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Vegan Pomodoro",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Pollo Piccante",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Vegan Lentil Ragu",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Ravioli Di Capra",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Bolognese Classico",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Pesto Rosso",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Pomodoro",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Chorizo Carbonara",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Six Layer Lasagne",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "All Out Lasagne",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Vegan Rainbow Lasagne",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Pollo Della Casa",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Vegan Baked Gnocchi",
+   "cats": [
+    "celery",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "celery",
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "sulphites"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Cranberry & Prosciutto Roast Chicken with Gnocchi",
+   "cats": [
+    "egg",
+    "milk",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "sulphites"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Cranberry & Prosciutto Roast Chicken with potatoes",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-04",
+   "chart": "zizzi-uk",
+   "name": "Funghi Risotto",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Hot Honey Glazed Duck",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Pollo Calabrese",
+   "cats": [
+    "celery",
+    "milk"
+   ],
+   "detail": [
+    "celery",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Butter Bean Stufato",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Mediterranean Sea Bass",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "fish"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Pollo Milanese",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Salmon & Pesto Risotto",
+   "cats": [
+    "fish",
+    "milk"
+   ],
+   "detail": [
+    "fish",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Butter Bean Salad",
+   "cats": [
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "sulphites"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Chicken Caesar Salad",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Salmon & Tomato Caesar Salad",
+   "cats": [
+    "egg",
+    "fish",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "fish",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Sticky Pigs in Blankets",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Chips",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Sweet Potato Fries",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Loaded Bolognese Chips",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Mixed Leaf Salad",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Fresca Greens",
+   "cats": [],
+   "detail": [
+    "garlic"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Courgetti Fritti",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Pistachio Christmas Tree",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "tree_nut",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "milk",
+    "soya",
+    "tree_nut_species_pistachios"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Gooey Chocolate Chip Cookie  Dough",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Tiramisu",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "milk",
+    "soya",
+    "sulphites"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-05",
+   "chart": "zizzi-uk",
+   "name": "Raspberry Collins Cheesecake",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "zizzi-uk-06",
+   "chart": "zizzi-uk",
+   "name": "Chocolate Caramello Sundae",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-06",
+   "chart": "zizzi-uk",
+   "name": "Salted Caramel Chocolate Brownie",
+   "cats": [
+    "egg",
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "egg",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-06",
+   "chart": "zizzi-uk",
+   "name": "Honeycomb Cheesecake",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-06",
+   "chart": "zizzi-uk",
+   "name": "Limoncello Basque",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "milk"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-06",
+   "chart": "zizzi-uk",
+   "name": "Candy Floss Dolce",
+   "cats": [
+    "egg",
+    "milk",
+    "sulphites"
+   ],
+   "detail": [
+    "egg",
+    "milk",
+    "sulphites"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-06",
+   "chart": "zizzi-uk",
+   "name": "Fudge Cake",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "soya"
+   ]
+  },
+  {
+   "menu": "zizzi-uk-06",
+   "chart": "zizzi-uk",
+   "name": "Gelato & Sorbet (3 scoops)",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "zizzi-uk-06",
+   "chart": "zizzi-uk",
+   "name": "Kids Sweet Potato Fries",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "zizzi-uk-06",
+   "chart": "zizzi-uk",
+   "name": "Kids Chips",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "menu": "zizzi-uk-06",
+   "chart": "zizzi-uk",
+   "name": "Kids Green Beans",
+   "cats": [],
+   "detail": []
+  }
+ ]
+}

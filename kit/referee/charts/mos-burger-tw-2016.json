@@ -1,0 +1,1035 @@
+{
+ "chart": "mos-burger-tw-2016",
+ "language": "zh-Hant",
+ "cuisine": "American-style burgers (Taiwan chain, 2016 chart)",
+ "dishes": [
+  {
+   "name": "元氣和牛珍珠堡",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "含麩質穀類",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "厚切培根和牛堡",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "name": "坦都里烤雞堡",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "name": "坦都里烤雞珍珠堡",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "牛奶",
+    "大豆"
+   ]
+  },
+  {
+   "name": "海洋珍珠堡",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "mollusc",
+    "soy",
+    "tree_nut",
+    "wheat"
+   ],
+   "detail": [
+    "蝦",
+    "牛奶",
+    "蛋",
+    "頭足類",
+    "螺貝類",
+    "堅果",
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "name": "燒肉珍珠堡",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆",
+    "酒類"
+   ]
+  },
+  {
+   "name": "薑燒珍珠堡",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆",
+    "酒類"
+   ]
+  },
+  {
+   "name": "杏鮑菇珍珠堡",
+   "cats": [
+    "soy",
+    "tree_nut"
+   ],
+   "detail": [
+    "堅果",
+    "大豆"
+   ]
+  },
+  {
+   "name": "黃金炸蝦堡",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蝦",
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "摘鮮綠黃金炸蝦堡",
+   "cats": [
+    "crustacean",
+    "egg"
+   ],
+   "detail": [
+    "蝦",
+    "蛋",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "摩斯漢堡",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "摩斯吉士漢堡",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "摩斯鱈魚堡",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "魚",
+    "含麩質穀類",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "蜜汁烤雞堡",
+   "cats": [
+    "egg",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "螺貝類",
+    "含麩質穀類",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "咕咕雞堡",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "辣吉利熱狗堡",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "name": "摩斯熱狗堡",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "name": "火腿歐姆蛋堡",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "name": "培根雞蛋堡",
+   "cats": [
+    "egg",
+    "milk",
+    "peanut",
+    "wheat"
+   ],
+   "detail": [
+    "花生",
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "蕃茄吉士蛋堡",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "name": "黃金塔塔鱈魚堡",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "魚",
+    "含麩質穀類",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "元氣牛肉蛋堡",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "魚",
+    "含麩質穀類",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "蜜汁牛肉堡",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "大豆",
+    "酒類",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "雞肉三明治",
+   "cats": [
+    "egg",
+    "milk",
+    "peanut",
+    "wheat"
+   ],
+   "detail": [
+    "花生",
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "香米蝦三明治",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "蝦",
+    "牛奶",
+    "蛋",
+    "魚",
+    "含麩質穀類",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "火腿蛋三明治",
+   "cats": [
+    "egg",
+    "milk",
+    "peanut",
+    "wheat"
+   ],
+   "detail": [
+    "花生",
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "豬排三明治",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "name": "北海道可樂餅",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "name": "和風炸雞",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "含麩質穀類"
+   ]
+  },
+  {
+   "name": "摩斯雞塊",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "name": "法蘭克熱狗",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "薯條",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "黃金地瓜薯",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "name": "義式迷迭香雞腿塊",
+   "cats": [
+    "egg",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "name": "抹茶紅豆派",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "name": "芝麻地瓜可樂餅",
+   "cats": [
+    "milk",
+    "soy",
+    "tree_nut",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "堅果",
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "name": "帶骨香腸",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "含麩質穀類",
+    "大豆"
+   ]
+  },
+  {
+   "name": "方塊薯餅",
+   "cats": [
+    "egg"
+   ],
+   "detail": [
+    "蛋"
+   ]
+  },
+  {
+   "name": "蝴蝶蝦方塊薯組",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "蝦",
+    "蛋",
+    "魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "煙燻牛肉總匯沙拉",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "牛奶",
+    "大豆",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "夏威夷鮮蔬沙拉",
+   "cats": [
+    "crustacean",
+    "egg"
+   ],
+   "detail": [
+    "蝦",
+    "蛋"
+   ]
+  },
+  {
+   "name": "雞肉總匯沙拉",
+   "cats": [
+    "egg"
+   ],
+   "detail": [
+    "蛋"
+   ]
+  },
+  {
+   "name": "玉米濃湯",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "name": "鮮菇濃湯",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "含麩質穀類"
+   ]
+  },
+  {
+   "name": "可樂",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "雪碧",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "紅茶",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "咖啡",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "可可亞",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "name": "柚子熱茶",
+   "cats": [],
+   "detail": [
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "玄米煎茶",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "蘋果熱茶",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "台灣煎茶",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "摩斯鮮乳",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "name": "新鮮柳丁汁",
+   "cats": [],
+   "detail": [
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "摩斯柑橘綜合果汁",
+   "cats": [],
+   "detail": [
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "摩斯蘋果汁",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "摩斯純淨天然水",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "百香果優酪氣泡飲",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "綜合莓優酪氣泡飲",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "百香果檸檬蒟蒻冰茶",
+   "cats": [],
+   "detail": [
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "綜合莓檸檬蒟蒻冰茶",
+   "cats": [],
+   "detail": [
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "摩斯咖啡",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "拿鐵",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "name": "卡布奇諾",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "name": "摩斯奶茶",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "name": "紅茶歐蕾咖啡",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "name": "冰抹茶拿鐵咖啡",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "name": "熱抹茶卡布奇諾",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "name": "熱摩卡卡布奇諾",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "牛奶"
+   ]
+  },
+  {
+   "name": "葡萄蒟蒻",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "檸檬蒟蒻",
+   "cats": [],
+   "detail": [
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "百香果蒟蒻",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "摩斯提拉米蘇",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "酒類"
+   ]
+  },
+  {
+   "name": "抹茶慕斯",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "酒類",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "牛肉咖哩",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "芒果",
+    "牛奶"
+   ]
+  },
+  {
+   "name": "雞肉咖哩",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "芒果",
+    "牛奶"
+   ]
+  },
+  {
+   "name": "豬肉咖哩",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "芒果",
+    "牛奶"
+   ]
+  },
+  {
+   "name": "濾泡式咖啡-中南美",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "濾泡式咖啡-非洲",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "雞蓉玉米粥",
+   "cats": [
+    "egg"
+   ],
+   "detail": [
+    "蛋"
+   ]
+  },
+  {
+   "name": "千島醬",
+   "cats": [
+    "egg",
+    "soy"
+   ],
+   "detail": [
+    "蛋",
+    "大豆"
+   ]
+  },
+  {
+   "name": "和風醬",
+   "cats": [
+    "soy",
+    "tree_nut"
+   ],
+   "detail": [
+    "堅果",
+    "大豆"
+   ]
+  },
+  {
+   "name": "蕃茄醬包",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "酸甜醬",
+   "cats": [
+    "tree_nut"
+   ],
+   "detail": [
+    "堅果"
+   ]
+  },
+  {
+   "name": "胡椒鹽",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "海苔椒鹽灑粉",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "魚"
+   ]
+  },
+  {
+   "name": "義式迷迭香灑粉",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "摩斯糖條",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "奶精球",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "果糖球",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "韓式辣味噌珍珠堡(牛肉)",
+   "cats": [
+    "crustacean",
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "蝦",
+    "魚",
+    "大豆",
+    "酒類"
+   ]
+  },
+  {
+   "name": "韓式辣味噌珍珠堡(豚肉)",
+   "cats": [
+    "crustacean",
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "蝦",
+    "魚",
+    "大豆",
+    "酒類"
+   ]
+  },
+  {
+   "name": "蜜桃冰茶",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "蜜桃氣泡飲",
+   "cats": [],
+   "detail": [
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "多蜜和牛珍珠堡",
+   "cats": [
+    "egg",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "螺貝類",
+    "含麩質穀類",
+    "大豆",
+    "酒類",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "日式多蜜和牛堡",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "大豆",
+    "酒類",
+    "柑橘類"
+   ]
+  },
+  {
+   "name": "辣吉利和牛堡",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "牛奶",
+    "蛋",
+    "含麩質穀類",
+    "大豆"
+   ]
+  }
+ ],
+ "cats_full": [
+  "peanut",
+  "tree_nut",
+  "milk",
+  "egg",
+  "wheat",
+  "soy",
+  "fish",
+  "crustacean",
+  "mollusc"
+ ],
+ "cats_positive_only": []
+}

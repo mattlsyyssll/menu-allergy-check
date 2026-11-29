@@ -1,0 +1,789 @@
+{
+ "Q01": {
+  "id": "Q01",
+  "form": "desktop",
+  "dishesReturned": 35,
+  "externalRequestsTried": 0,
+  "locateMs": 30618,
+  "cropNote": "35 of 35 dishes found on your photo, on this device. Open \"See it on your photo\" on a dish to check the read. The photo and the crops are never sent.",
+  "rows": [
+   {
+    "name": "CRACKLING PIG STICKS",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "CRACKLING PIG STICKS 6 GF PADRONPEPPERS7VGGF Honey,Rosemary",
+    "file": "crops/Q01-0.jpg"
+   },
+   {
+    "name": "PADRON PEPPERS",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "CRACKLING PIG STICKS 6 GF PADRONPEPPERS7VGGF Honey,Rosemary",
+    "file": "crops/Q01-1.jpg"
+   },
+   {
+    "name": "SICILIAN OLIVES",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "SICILIAN OLIVES5VG GF PIGS IN BLANKETS8",
+    "file": "crops/Q01-2.jpg"
+   },
+   {
+    "name": "PIGS IN BLANKETS",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "SICILIAN OLIVES5VG GF PIGS IN BLANKETS8",
+    "file": "crops/Q01-3.jpg"
+   },
+   {
+    "name": "ROASTED HARISSA AUBERGINE",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "ROASTED HARISSA AUBERGINE 8.5 VG GF Charred Lime & Homemade Sweet Chilli Sauce",
+    "file": "crops/Q01-4.jpg"
+   },
+   {
+    "name": "CRISPY SQUID & PRAWNS",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "CRISPY SQUID &PRAWNS 11",
+    "file": "crops/Q01-5.jpg"
+   },
+   {
+    "name": "HOUSE BAKED BREAD",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "HOUSE BAKED BREAD 7VG Pear &Apple Chutney",
+    "file": "crops/Q01-6.jpg"
+   },
+   {
+    "name": "CAMEMBERT & SAGE CROQUETTES",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "CAMEMBERT &SAGECROQUETTES9V",
+    "file": "crops/Q01-7.jpg"
+   },
+   {
+    "name": "THE GREYHOUND SCOTCH EGG",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "THE GREYHOUND SCOTCH EGG9",
+    "file": "crops/Q01-8.jpg"
+   },
+   {
+    "name": "CHICKEN & MUSHROOM ARANCINI",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "CHICKEN & MUSHROOM ARANCINI9",
+    "file": "crops/Q01-9.jpg"
+   },
+   {
+    "name": "THE FARMHOUSE",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "THE FARMHOUSE 33",
+    "file": "crops/Q01-10.jpg"
+   },
+   {
+    "name": "FISHERMAN'S BOARD",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "FISHERMAN'S BOARD 36",
+    "file": "crops/Q01-11.jpg"
+   },
+   {
+    "name": "CORNISH FISH & CHIPS",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "CORNISH FISH & CHIPS 20 CHICKEN SCHNITZEL21",
+    "file": "crops/Q01-12.jpg"
+   },
+   {
+    "name": "CHICKEN SCHNITZEL",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "CORNISH FISH & CHIPS 20 CHICKEN SCHNITZEL21",
+    "file": "crops/Q01-13.jpg"
+   },
+   {
+    "name": "SIRLOIN STEAK 10oz",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "SIRLOIN STEAK 10oz34",
+    "file": "crops/Q01-14.jpg"
+   },
+   {
+    "name": "PAN FRIED SEABASS",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "Koffmann's Hand Cut Chips,Vine Tomatoes, PAN FRIED SEABASS 24",
+    "file": "crops/Q01-15.jpg"
+   },
+   {
+    "name": "WAGYU BEEF BURGER",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "WAGYU BEEF BURGER 19",
+    "file": "crops/Q01-16.jpg"
+   },
+   {
+    "name": "CONISBEE BUTCHER LAMB & MINT SAUSAGES",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "Green Peppercorn Mayo,Tomato,Lettuce,Onion Rings CONISBEE BUTCHER LAMB & MINT SAUSAGES 21",
+    "file": "crops/Q01-17.jpg"
+   },
+   {
+    "name": "THE GREYHOUND VEGAN BURGER",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "THEGREYHOUND VEGAN BURGER 17VG TAGLIATELLE CARBONARA 21V",
+    "file": "crops/Q01-18.jpg"
+   },
+   {
+    "name": "TAGLIATELLE CARBONARA",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "THEGREYHOUND VEGAN BURGER 17VG TAGLIATELLE CARBONARA 21V",
+    "file": "crops/Q01-19.jpg"
+   },
+   {
+    "name": "MIXED LEAF SALAD",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "MIXEDLEAFSALAD5VGGF CHILLI&GARLICGREEN BEANS5VG",
+    "file": "crops/Q01-20.jpg"
+   },
+   {
+    "name": "CHILLI & GARLIC GREEN BEANS",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "MIXEDLEAFSALAD5VGGF CHILLI&GARLICGREEN BEANS5VG",
+    "file": "crops/Q01-21.jpg"
+   },
+   {
+    "name": "TENDER STEM BROCOLLI",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "TENDERSTEMBROCOLLI6VGF SMOKED GARLICMASH 5V",
+    "file": "crops/Q01-22.jpg"
+   },
+   {
+    "name": "SMOKED GARLIC MASH",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "TENDERSTEMBROCOLLI6VGF SMOKED GARLICMASH 5V",
+    "file": "crops/Q01-23.jpg"
+   },
+   {
+    "name": "TOMATO & RED ONION SALAD",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "TOMATO&REDONIONSALAD6VGGF SKINNYFRIES5VG",
+    "file": "crops/Q01-24.jpg"
+   },
+   {
+    "name": "SKINNY FRIES",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "Onion Rings&Skinny Fries",
+    "file": "crops/Q01-25.jpg"
+   },
+   {
+    "name": "ONION RINGS",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "Green Peppercorn Mayo,Tomato,Lettuce,Onion Rings CONISBEE BUTCHER LAMB & MINT SAUSAGES 21",
+    "file": "crops/Q01-26.jpg"
+   },
+   {
+    "name": "KOFFMANN'S HAND CUT CHIPS",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "Koffmann's Hand Cut Chips,Vine Tomatoes, PAN FRIED SEABASS 24",
+    "file": "crops/Q01-27.jpg"
+   },
+   {
+    "name": "BAKED VANILA CHEESECAKE",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "BAKED VANILA CHEESECAKE BISCOFF DOUGHNUTS",
+    "file": "crops/Q01-28.jpg"
+   },
+   {
+    "name": "BISCOFF DOUGHNUTS",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "BAKED VANILA CHEESECAKE BISCOFF DOUGHNUTS",
+    "file": "crops/Q01-29.jpg"
+   },
+   {
+    "name": "STICKY TOFFEE PUDDING",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "STICKYTOFFEE PUDDING CHOCOLATE BROWNIE",
+    "file": "crops/Q01-30.jpg"
+   },
+   {
+    "name": "CHOCOLATE BROWNIE",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "STICKYTOFFEE PUDDING CHOCOLATE BROWNIE",
+    "file": "crops/Q01-31.jpg"
+   },
+   {
+    "name": "APPLE & CRUMBLE RHUBARB",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "APPLE &CRUMBLE RHUBARB",
+    "file": "crops/Q01-32.jpg"
+   },
+   {
+    "name": "TRIO OF DOUGHNUTS TO SHARE",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "TRIO OF DOUGHNUTS TO SHARE 16",
+    "file": "crops/Q01-33.jpg"
+   },
+   {
+    "name": "THE GREYHOUND CHEESE SLATE",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "THE GREYHOUND CHEESE SLATE 14",
+    "file": "crops/Q01-34.jpg"
+   }
+  ],
+  "found": 35,
+  "noOverflow": true,
+  "externalHosts": []
+ },
+ "Q04": {
+  "id": "Q04",
+  "form": "desktop",
+  "dishesReturned": 48,
+  "externalRequestsTried": 0,
+  "locateMs": 28654,
+  "cropNote": "34 of 48 dishes found on your photo, on this device. Open \"See it on your photo\" on a dish to check the read. The photo and the crops are never sent.",
+  "rows": [
+   {
+    "name": "單拼小鍋米線",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "單拼小锅米線One dish HK$41 單拼捞米線Onedish",
+    "file": "crops/Q04-0.jpg"
+   },
+   {
+    "name": "雙拼小鍋米線",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "雙拼小锅米線Twodishes HKS47 雙拼捞米線Two dishes HKS49",
+    "file": "crops/Q04-1.jpg"
+   },
+   {
+    "name": "三拼小鍋米線",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "三拼小锅米線Three dishes HK$53 三拼捞米線Three dishes HKS55",
+    "file": "crops/Q04-2.jpg"
+   },
+   {
+    "name": "四拼小鍋米線",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "四拼小锅米線Fourdishes HK$59 四拼捞米線Fourdishes HKS61",
+    "file": "crops/Q04-3.jpg"
+   },
+   {
+    "name": "單拼撈米線",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "單拼小锅米線One dish HK$41 單拼捞米線Onedish",
+    "file": "crops/Q04-4.jpg"
+   },
+   {
+    "name": "雙拼撈米線",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "雙拼小锅米線Twodishes HKS47 雙拼捞米線Two dishes HKS49",
+    "file": "crops/Q04-5.jpg"
+   },
+   {
+    "name": "三拼撈米線",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "三拼小锅米線Three dishes HK$53 三拼捞米線Three dishes HKS55",
+    "file": "crops/Q04-6.jpg"
+   },
+   {
+    "name": "四拼撈米線",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "四拼小锅米線Fourdishes HK$59 四拼捞米線Fourdishes HKS61",
+    "file": "crops/Q04-7.jpg"
+   },
+   {
+    "name": "牛展",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "牛展 Fried 鱼卷 無踢骨 尤鱼 金奖腩肉",
+    "file": "crops/Q04-8.jpg"
+   },
+   {
+    "name": "魚腐",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "鱼腐",
+    "file": "crops/Q04-9.jpg"
+   },
+   {
+    "name": "海鮮魚卷",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "無錫骨",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "尤魚",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "牛展 Fried 鱼卷 無踢骨 尤鱼 金奖腩肉",
+    "file": "crops/Q04-12.jpg"
+   },
+   {
+    "name": "金獎腩肉",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "豬頸肉",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "肥牛",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "頭肉 肥牛 Minced Fish Sea Urchin Fried Taiwanese",
+    "file": "crops/Q04-15.jpg"
+   },
+   {
+    "name": "魚蛋",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "鱼蛋 海脆丸 生斤",
+    "file": "crops/Q04-16.jpg"
+   },
+   {
+    "name": "海膽丸",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "生斤",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "鱼蛋 海脆丸 生斤",
+    "file": "crops/Q04-18.jpg"
+   },
+   {
+    "name": "臺灣貢丸",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "+$3 +5 臺灣貢丸",
+    "file": "crops/Q04-19.jpg"
+   },
+   {
+    "name": "香甜蘿蔔",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "炸醬",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "香甜 炸酱 鱼皮胶 墨鱼丸",
+    "file": "crops/Q04-21.jpg"
+   },
+   {
+    "name": "魚皮餃",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "墨魚丸",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "香甜 炸酱 鱼皮胶 墨鱼丸",
+    "file": "crops/Q04-23.jpg"
+   },
+   {
+    "name": "腐竹",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "8 腐竹 +$3",
+    "file": "crops/Q04-24.jpg"
+   },
+   {
+    "name": "牛肝菌",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "Fish Cuttlefish Bean Curd 牛肝菌",
+    "file": "crops/Q04-25.jpg"
+   },
+   {
+    "name": "鴨腎",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "鸭肾 Pork 肚 雞中 Pig Skins 子丸",
+    "file": "crops/Q04-26.jpg"
+   },
+   {
+    "name": "豬潤",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "猪润 睹皮",
+    "file": "crops/Q04-27.jpg"
+   },
+   {
+    "name": "豬肚",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "雞中翼",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "豬皮",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "猪潤 猪皮",
+    "file": "crops/Q04-30.jpg"
+   },
+   {
+    "name": "蟹粉蟹子丸",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "油菜",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "油菜 芝士腸 秀珍菇 黑木耳",
+    "file": "crops/Q04-32.jpg"
+   },
+   {
+    "name": "豬紅",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "猪红 冬菇 Black Fungus/",
+    "file": "crops/Q04-33.jpg"
+   },
+   {
+    "name": "芝士腸",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "油菜 芝士腸 秀珍菇 黑木耳",
+    "file": "crops/Q04-34.jpg"
+   },
+   {
+    "name": "冬菇",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "猪红 冬菇 Black Fungus/",
+    "file": "crops/Q04-35.jpg"
+   },
+   {
+    "name": "秀珍菇",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "油菜 芝士腸 秀珍菇 黑木耳",
+    "file": "crops/Q04-36.jpg"
+   },
+   {
+    "name": "黑木耳",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "油菜 芝士腸 秀珍菇 黑木耳",
+    "file": "crops/Q04-37.jpg"
+   },
+   {
+    "name": "豬大腸",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "紫菜",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "大腸 紫菜 Salt Brown Enokitake Fried Bean",
+    "file": "crops/Q04-39.jpg"
+   },
+   {
+    "name": "滷水蛋",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "+52 卤水蛋 金菇",
+    "file": "crops/Q04-40.jpg"
+   },
+   {
+    "name": "金菇",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "+52 卤水蛋 金菇",
+    "file": "crops/Q04-41.jpg"
+   },
+   {
+    "name": "豆卜",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "海鮮",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "+2 海鲜 +52 +53 +$2",
+    "file": "crops/Q04-43.jpg"
+   },
+   {
+    "name": "魚卷",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "牛展 Fried 鱼卷 無踢骨 尤鱼 金奖腩肉",
+    "file": "crops/Q04-44.jpg"
+   },
+   {
+    "name": "鷄中翼",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "平珍菇",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "鹵水蛋",
+    "mark": "Ask the kitchen",
+    "found": true,
+    "note": "",
+    "text": "+52 卤水蛋 金菇",
+    "file": "crops/Q04-47.jpg"
+   }
+  ],
+  "found": 34,
+  "noOverflow": true,
+  "externalHosts": []
+ },
+ "Q07": {
+  "id": "Q07",
+  "form": "desktop",
+  "dishesReturned": 14,
+  "externalRequestsTried": 0,
+  "locateMs": 9929,
+  "cropNote": "0 of 14 dishes found on your photo, on this device. Open \"See it on your photo\" on a dish to check the read. The photo and the crops are never sent.",
+  "rows": [
+   {
+    "name": "生マグロ刺",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "天然ぶり刺",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "ヤリイカ刺",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "活姫アワビ",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "赤身刺",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "イクラ醤油漬",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "ヤリイカバター",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "サバー夜干し",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "脂イワシ丸干し",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "胡麻マグロ",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "胡麻ぶり",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "博多がめ煮",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "活姫アワビ(2ｺ)",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   },
+   {
+    "name": "脂イワシ丸干し(2本)",
+    "mark": "Ask the kitchen",
+    "found": false,
+    "note": "See it on your photo: Not found in the text this device read; check the menu yourself.",
+    "text": ""
+   }
+  ],
+  "found": 0,
+  "noOverflow": true,
+  "externalHosts": []
+ }
+}

@@ -1,0 +1,1551 @@
+{
+ "chart": "mos-burger-jp",
+ "language": "ja",
+ "cuisine": "American-style burgers (Japanese chain, bilingual chart)",
+ "dishes": [
+  {
+   "name": "冬の白いモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Winter White MOS Burger"
+  },
+  {
+   "name": "ダブル冬の白いモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Winter White MOS Burger Double Patty"
+  },
+  {
+   "name": "モスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "MOS Burger"
+  },
+  {
+   "name": "テリヤキバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Teriyaki Burger"
+  },
+  {
+   "name": "テリヤキチキンバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "鶏肉",
+    "りんご"
+   ],
+   "english": "Teriyaki Chicken Burger"
+  },
+  {
+   "name": "モスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "MOS Cheese Burger"
+  },
+  {
+   "name": "モス野菜バーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "MOS Yasai Burger"
+  },
+  {
+   "name": "ロースカツバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Pork Cutlet Burger"
+  },
+  {
+   "name": "フィッシュバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Fish Burger"
+  },
+  {
+   "name": "チキンバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Chicken Burger"
+  },
+  {
+   "name": "ハンバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Hamburger"
+  },
+  {
+   "name": "チーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Cheeseburger"
+  },
+  {
+   "name": "ダブルモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "MOS Burger Double Patty"
+  },
+  {
+   "name": "ダブルモスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "MOS Cheese Burger Double Patty"
+  },
+  {
+   "name": "ダブルテリヤキバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Teriyaki Burger Double Patty"
+  },
+  {
+   "name": "ダブルモス野菜バーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "MOS Yasai Burger Double Patty"
+  },
+  {
+   "name": "ダブルハンバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Hamburger Double Patty"
+  },
+  {
+   "name": "ダブルチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Cheeseburger Double Patty"
+  },
+  {
+   "name": "スパイシーモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Spicy MOS Burger"
+  },
+  {
+   "name": "スパイシーモスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Spicy MOS Cheese Burger"
+  },
+  {
+   "name": "スパイシーダブルモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Spicy MOS Burger Double Patty"
+  },
+  {
+   "name": "スパイシーダブルモスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Spicy MOS Cheese Burger Double Patty"
+  },
+  {
+   "name": "プラントベースタルタルソース(国産バジル）",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ],
+   "english": "Add-on sauce"
+  },
+  {
+   "name": "モスの菜摘モス野菜",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "NATSUMI MOS Yasai Burger"
+  },
+  {
+   "name": "モスの菜摘テリヤキチキン",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "小麦",
+    "大豆",
+    "鶏肉",
+    "りんご"
+   ],
+   "english": "NATSUMI Teriyaki Chicken Burger"
+  },
+  {
+   "name": "モスの菜摘フィッシュ",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "りんご"
+   ],
+   "english": "NATSUMI Fish Burger"
+  },
+  {
+   "name": "モスの菜摘ロースカツ",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "NATSUMI Pork Cutlet Burger"
+  },
+  {
+   "name": "モスの菜摘チキン",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "NATSUMI Chicken Burger"
+  },
+  {
+   "name": "ソイモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Soy Patty MOS Burger"
+  },
+  {
+   "name": "ソイスパイシーモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Soy Patty Spicy MOS Burger"
+  },
+  {
+   "name": "ソイモスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Soy Patty MOS Cheese Burger"
+  },
+  {
+   "name": "ソイスパイシーモスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Soy Patty Spicy MOS Cheese Burger"
+  },
+  {
+   "name": "ソイテリヤキバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Soy Patty Teriyaki Burger"
+  },
+  {
+   "name": "ソイモス野菜バーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Soy Patty MOS Yasai Burger"
+  },
+  {
+   "name": "モスライスバーガー焼肉",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "牛肉",
+    "大豆"
+   ],
+   "english": "MOS Rice Burger Yakiniku"
+  },
+  {
+   "name": "ホットドッグ",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Hot Dog"
+  },
+  {
+   "name": "チリドッグ",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Chili Dog"
+  },
+  {
+   "name": "スパイシーチリドッグ",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Spicy Chili Dog"
+  },
+  {
+   "name": "香る醤油のローストチキン ～鹿児島県産 若鶏～",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "鶏肉"
+   ]
+  },
+  {
+   "name": "フレンチフライポテト",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ],
+   "english": "French Fries"
+  },
+  {
+   "name": "オニオンフライ",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "大豆"
+   ],
+   "english": "Onion Rings"
+  },
+  {
+   "name": "オニポテ",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "大豆"
+   ],
+   "english": "Onion Potato"
+  },
+  {
+   "name": "こだわりサラダ（ドレッシング含まず）",
+   "cats": [],
+   "detail": [],
+   "english": "Mixed Salad（No Dressing)"
+  },
+  {
+   "name": "和風ドレッシング<減塩タイプ>",
+   "cats": [
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "ごま",
+    "大豆",
+    "鶏肉",
+    "豚肉"
+   ],
+   "english": "Low Salt Japanese Dressing"
+  },
+  {
+   "name": "チキンナゲット（５コ入り）",
+   "cats": [
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "さば",
+    "大豆",
+    "鶏肉"
+   ],
+   "english": "Chicken Nuggets (5pcs)"
+  },
+  {
+   "name": "モスチキン",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "大豆",
+    "鶏肉"
+   ],
+   "english": "MOS Chicken"
+  },
+  {
+   "name": "冷凍モスチキン",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "大豆",
+    "鶏肉"
+   ],
+   "english": "Frozen MOS Chicken"
+  },
+  {
+   "name": "チリディップソース",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Chili Dip"
+  },
+  {
+   "name": "カップハラペーニョ",
+   "cats": [],
+   "detail": [],
+   "english": "Jalapeño Cup"
+  },
+  {
+   "name": "バーベキューソース",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆",
+    "鶏肉",
+    "りんご",
+    "ゼラチン"
+   ],
+   "english": "BBQ Sauce"
+  },
+  {
+   "name": "マスタードソース",
+   "cats": [
+    "egg",
+    "soy"
+   ],
+   "detail": [
+    "卵",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Mustard Sauce"
+  },
+  {
+   "name": "バラエティパックＡ",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "大豆"
+   ],
+   "english": "New Variety Pack A"
+  },
+  {
+   "name": "バラエティパックＢ （ソース含まず）",
+   "cats": [
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "さば",
+    "大豆",
+    "鶏肉"
+   ],
+   "english": "New Variety Pack B（No Sauce）"
+  },
+  {
+   "name": "アイスコーヒー",
+   "cats": [],
+   "detail": [],
+   "english": "Iced Coffee"
+  },
+  {
+   "name": "アイスティー キャンディ茶葉",
+   "cats": [],
+   "detail": [],
+   "english": "Iced Tea"
+  },
+  {
+   "name": "ペプシコーラ",
+   "cats": [],
+   "detail": [],
+   "english": "PEPSI"
+  },
+  {
+   "name": "クラフトジンジャーエール",
+   "cats": [],
+   "detail": [],
+   "english": "Craft Ginger Ale"
+  },
+  {
+   "name": "メロンソーダ（無果汁）",
+   "cats": [],
+   "detail": [],
+   "english": "Melon Soda"
+  },
+  {
+   "name": "アイスウーロン茶",
+   "cats": [],
+   "detail": [],
+   "english": "Iced Oolong Tea"
+  },
+  {
+   "name": "柚子とはっさくのジンジャーエール",
+   "cats": [],
+   "detail": [],
+   "english": "Yuzu & Hassaku Ginger Ale"
+  },
+  {
+   "name": "まぜるシェイク 出雲の抹茶",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳"
+   ],
+   "english": "Mix Shake Izumo Matcha"
+  },
+  {
+   "name": "まぜるシェイク ティラミス",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "卵",
+    "乳"
+   ],
+   "english": "Mix Shake Tiramisu"
+  },
+  {
+   "name": "モスシェイク バニラ",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳"
+   ],
+   "english": "MOS Shake Vanilla"
+  },
+  {
+   "name": "モスシェイク コーヒー",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳"
+   ],
+   "english": "MOS Shake Coffee"
+  },
+  {
+   "name": "りんごジュース（１２５ｍｌ紙パック）",
+   "cats": [],
+   "detail": [
+    "りんご"
+   ],
+   "english": "Apple Juice(125ml pack)"
+  },
+  {
+   "name": "モスシュガー",
+   "cats": [],
+   "detail": [],
+   "english": "Sugar"
+  },
+  {
+   "name": "ガムシロップ",
+   "cats": [],
+   "detail": [],
+   "english": "Corn Syrup"
+  },
+  {
+   "name": "コーヒーフレッシュ",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳",
+    "大豆"
+   ],
+   "english": "Coffee Cream"
+  },
+  {
+   "name": "コーンスープ 北海道産コーン使用",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "鶏肉"
+   ],
+   "english": "Corn Soup"
+  },
+  {
+   "name": "クラムチャウダー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "鶏肉",
+    "豚肉"
+   ],
+   "english": "Clam Chowder"
+  },
+  {
+   "name": "メープルシロップ",
+   "cats": [],
+   "detail": [],
+   "english": "Maple syrup"
+  },
+  {
+   "name": "＜冷凍＞ふんわりスフレパンケーキ",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆"
+   ],
+   "english": "〈Frozen〉The Fluffy Soufflé Pancake"
+  },
+  {
+   "name": "バスクチーズケーキ",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆"
+   ],
+   "english": "Basque Cheesecake"
+  },
+  {
+   "name": "＜冷凍＞バスクチーズケーキ",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆"
+   ],
+   "english": "〈Frozen〉Basque Cheesecake"
+  },
+  {
+   "name": "おしるこ（粒あん）",
+   "cats": [],
+   "detail": [],
+   "english": "Sweet Red-bean Soup (coarse red-bean paste)"
+  },
+  {
+   "name": "ポークサンド<米粉>",
+   "cats": [],
+   "detail": [
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Pork Burger <Rice Flour>"
+  },
+  {
+   "name": "トマトケチャップ減塩タイプ",
+   "cats": [],
+   "detail": [
+    "りんご"
+   ],
+   "english": "Low Salt Tomato Ketchup"
+  },
+  {
+   "name": "ポークロール<米粉>",
+   "cats": [],
+   "detail": [
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Pork Hot Dog <Rice Flour>"
+  },
+  {
+   "name": "ワイワイテリヤキバーガーセット（バーガー単品）",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Y-Y Teriyakiburger Set"
+  },
+  {
+   "name": "ワイワイバーガーセット（バーガー単品）",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Y-Y Hamburger"
+  },
+  {
+   "name": "ワイワイチーズバーガーセット（バーガー単品）",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Y-Y Cheeseburger"
+  },
+  {
+   "name": "ワイワイナゲットセット（ナゲット単品）",
+   "cats": [
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "さば",
+    "大豆",
+    "鶏肉"
+   ],
+   "english": "Y-Y Nugget"
+  },
+  {
+   "name": "朝の野菜バーガー ～オーロラソース～",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "りんご"
+   ],
+   "english": "Morning Yasai Burger ～Aurora Sauce～"
+  },
+  {
+   "name": "朝のホットドッグ",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Morning Hot Dog"
+  },
+  {
+   "name": "トースト",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "大豆"
+   ],
+   "english": "Toast"
+  },
+  {
+   "name": "トースト（バター含まず）",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "大豆"
+   ],
+   "english": "Toast (No butter)"
+  },
+  {
+   "name": "ポーションバター",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳"
+   ],
+   "english": "butter"
+  },
+  {
+   "name": "朝モスプレート",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Morning MOS Plate"
+  },
+  {
+   "name": "朝モスプレート （バター含まず）",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "Morning MOS Plate(No butter)"
+  },
+  {
+   "name": "ストロベリージャム",
+   "cats": [],
+   "detail": [],
+   "english": "Strawberry Jam"
+  },
+  {
+   "name": "トリプルモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "MOS Burger Triple Patty"
+  },
+  {
+   "name": "トリプルモスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ],
+   "english": "MOS Cheese Burger Triple Patty"
+  },
+  {
+   "name": "オニオンフライデーパック",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麦",
+    "大豆"
+   ]
+  },
+  {
+   "name": "とびきり 大盛りトマト モス野菜チーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご",
+    "ゼラチン"
+   ]
+  },
+  {
+   "name": "金沢カレーカツバーガー",
+   "cats": [
+    "banana",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "バナナ",
+    "豚肉",
+    "りんご"
+   ]
+  },
+  {
+   "name": "金沢カレーメンチカツバーガー",
+   "cats": [
+    "banana",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "バナナ",
+    "豚肉",
+    "りんご"
+   ]
+  },
+  {
+   "name": "朝のチーズオムトースト～テリヤキソース～",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "豚肉",
+    "りんご",
+    "ゼラチン"
+   ]
+  },
+  {
+   "name": "モスライスバーガー〈のり弁〉～白身魚フライときんぴら～",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "大豆",
+    "りんご"
+   ]
+  },
+  {
+   "name": "モスライスバーガー〈のり弁〉～鶏唐揚げ～",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "ごま",
+    "大豆",
+    "鶏肉",
+    "りんご"
+   ]
+  },
+  {
+   "name": "黒アヒージョチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "豚肉"
+   ]
+  },
+  {
+   "name": "ぜいたくモスバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ]
+  },
+  {
+   "name": "ぜいたくモスチーズバーガー",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "卵",
+    "乳",
+    "小麦",
+    "牛肉",
+    "大豆",
+    "鶏肉",
+    "豚肉",
+    "りんご"
+   ]
+  }
+ ],
+ "cats_full": [
+  "peanut",
+  "tree_nut",
+  "milk",
+  "egg",
+  "wheat",
+  "soy",
+  "sesame",
+  "crustacean"
+ ],
+ "cats_positive_only": [
+  "fish",
+  "mollusc"
+ ]
+}

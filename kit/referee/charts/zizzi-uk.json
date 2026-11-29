@@ -1,0 +1,1551 @@
+{
+ "chart": "zizzi-uk",
+ "language": "en",
+ "cuisine": "Italian (UK chain)",
+ "dishes": [
+  {
+   "name": "Pasta Crisps",
+   "section": "Starters > Aperitivo",
+   "cats": [
+    "celery"
+   ],
+   "detail": [
+    "celery",
+    "garlic"
+   ]
+  },
+  {
+   "name": "Olive Bowl",
+   "section": "Starters > Aperitivo",
+   "cats": [],
+   "detail": [
+    "garlic"
+   ]
+  },
+  {
+   "name": "Dough Crusts",
+   "section": "Starters > Aperitivo",
+   "cats": [
+    "egg",
+    "mustard",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "mustard"
+   ]
+  },
+  {
+   "name": "Aperol Spritz",
+   "section": "Starters > Aperitivo",
+   "cats": [
+    "sulphites"
+   ],
+   "detail": [
+    "sulphites"
+   ]
+  },
+  {
+   "name": "Pig in Blanket Bombe",
+   "section": "Starters > Starters",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Black Truffle Arancini",
+   "section": "Starters > Starters",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Garlic Bread",
+   "section": "Starters > Starters",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic"
+   ]
+  },
+  {
+   "name": "Chorizo & Mozzarella Bombe",
+   "section": "Starters > Starters",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Garlic & Mozzarella Bombe",
+   "section": "Starters > Starters",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Garlic Bread with Mozzarella",
+   "section": "Starters > Starters",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Garlic Bread with Mozzarella & Caramelised Onions",
+   "section": "Starters > Starters",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Cheesy Chilli Garlic Bread",
+   "section": "Starters > Starters",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Burrata Caprese",
+   "section": "Starters > Starters",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "La Bomba Meatballs",
+   "section": "Starters > Starters",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Aubergine Fritti",
+   "section": "Starters > Starters",
+   "cats": [
+    "celery"
+   ],
+   "detail": [
+    "celery",
+    "garlic"
+   ]
+  },
+  {
+   "name": "Bruschetta Classica",
+   "section": "Starters > Starters",
+   "cats": [
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "sulphites"
+   ]
+  },
+  {
+   "name": "Mushroom Brindisi",
+   "section": "Starters > Starters",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "King Prawn Spiedini",
+   "section": "Starters > Starters",
+   "cats": [
+    "celery",
+    "crustacean"
+   ],
+   "detail": [
+    "celery",
+    "crustaceans",
+    "garlic"
+   ]
+  },
+  {
+   "name": "Calamari Small",
+   "section": "Starters > Starters",
+   "cats": [
+    "egg",
+    "mollusc",
+    "mustard"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "molluscs",
+    "mustard"
+   ]
+  },
+  {
+   "name": "Calamari Large",
+   "section": "Starters > Starters",
+   "cats": [
+    "egg",
+    "mollusc",
+    "mustard"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "molluscs",
+    "mustard"
+   ]
+  },
+  {
+   "name": "Chilli Calamari - Small",
+   "section": "Starters > Starters",
+   "cats": [
+    "egg",
+    "mollusc",
+    "mustard"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "molluscs",
+    "mustard"
+   ]
+  },
+  {
+   "name": "Chilli Calamari - Large",
+   "section": "Starters > Starters",
+   "cats": [
+    "egg",
+    "mollusc",
+    "mustard"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "molluscs",
+    "mustard"
+   ]
+  },
+  {
+   "name": "Fonduta Formaggi",
+   "section": "Starters > Starters",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Mozzarella Arancini",
+   "section": "Starters > Starters",
+   "cats": [
+    "celery",
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "celery",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Pollo Fritti",
+   "section": "Starters > Starters",
+   "cats": [
+    "egg",
+    "milk",
+    "mustard",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_barley",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "mustard"
+   ]
+  },
+  {
+   "name": "Pollo Fritti Double Portion",
+   "section": "Starters > Starters",
+   "cats": [
+    "egg",
+    "milk",
+    "mustard",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_barley",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "mustard"
+   ]
+  },
+  {
+   "name": "Chicken Spiedini with Calabrese Dip",
+   "section": "Starters > Starters",
+   "cats": [
+    "celery"
+   ],
+   "detail": [
+    "celery",
+    "garlic"
+   ]
+  },
+  {
+   "name": "Chicken Spiedini with Chilli Mayo",
+   "section": "Starters > Starters",
+   "cats": [
+    "egg",
+    "mustard"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "mustard"
+   ]
+  },
+  {
+   "name": "Chicken Spiedini with Garlic Aioli",
+   "section": "Starters > Starters",
+   "cats": [
+    "egg",
+    "mustard"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "mustard"
+   ]
+  },
+  {
+   "name": "Chicken Spiedini with Fiery La Bomba",
+   "section": "Starters > Starters",
+   "cats": [],
+   "detail": [
+    "garlic"
+   ]
+  },
+  {
+   "name": "Chicken Spiedini with Crispy Chilli Oil",
+   "section": "Starters > Starters",
+   "cats": [],
+   "detail": [
+    "garlic"
+   ]
+  },
+  {
+   "name": "Chicken Spiedini with Genovese Pesto",
+   "section": "Starters > Starters",
+   "cats": [],
+   "detail": [
+    "garlic"
+   ]
+  },
+  {
+   "name": "Chicken Spiedini with Pesto Mayo",
+   "section": "Starters > Starters",
+   "cats": [
+    "egg",
+    "mustard"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "mustard"
+   ]
+  },
+  {
+   "name": "Chicken Spiedini with Hot Honey",
+   "section": "Starters > Starters",
+   "cats": [],
+   "detail": [
+    "garlic"
+   ]
+  },
+  {
+   "name": "Fonduta Board",
+   "section": "Starters > To Share",
+   "cats": [
+    "celery",
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "celery",
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Favourites Board",
+   "section": "Starters > To Share",
+   "cats": [
+    "celery",
+    "egg",
+    "milk",
+    "mollusc",
+    "mustard",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "celery",
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "molluscs",
+    "mustard",
+    "sulphites"
+   ]
+  },
+  {
+   "name": "Grande Antipasto",
+   "section": "Starters > To Share",
+   "cats": [
+    "egg",
+    "milk",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "sulphites"
+   ]
+  },
+  {
+   "name": "Venison Pepperoni",
+   "section": "The Rustica > The Rustica",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Pepperoni Campagna",
+   "section": "The Rustica > The Rustica",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Chicken & Fiery Roquito",
+   "section": "The Rustica > The Rustica",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Margherita",
+   "section": "The Rustica > The Rustica",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "milk"
+   ]
+  },
+  {
+   "name": "Vegan Margherita",
+   "section": "The Rustica > The Rustica",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat"
+   ]
+  },
+  {
+   "name": "Carne Sofia",
+   "section": "The Rustica > The Rustica",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Piccante",
+   "section": "The Rustica > The Rustica",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Sticky Pig",
+   "section": "The Rustica > The Rustica",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "name": "Pinoli",
+   "section": "The Rustica > The Rustica",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Pepperoni Premio",
+   "section": "The Rustica > The Rustica",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Truffle Salami",
+   "section": "The Rustica > The Rustica",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "name": "Primavera",
+   "section": "The Rustica > The Rustica",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Aubergine Parmigiana",
+   "section": "The Rustica > The Rustica",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic"
+   ]
+  },
+  {
+   "name": "Calzone Carne Piccante",
+   "section": "Pizza > Calzone",
+   "cats": [
+    "celery",
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "celery",
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Calzone Pollo Spinaci",
+   "section": "Pizza > Calzone",
+   "cats": [
+    "celery",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "celery",
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "name": "Classic Margherita",
+   "section": "Pizza > Classico",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "milk"
+   ]
+  },
+  {
+   "name": "Classic Vegan Margherita Pizza",
+   "section": "Pizza > Classico",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat"
+   ]
+  },
+  {
+   "name": "Classico Pepperoni Campagna",
+   "section": "Pizza > Classico",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Classic Pinoli",
+   "section": "Pizza > Classico",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Pollo & Pesto",
+   "section": "Pizza > Fresca",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Lobster & Five Cheese Casareccia",
+   "section": "Superiore Pasta > Superiore Pasta",
+   "cats": [
+    "celery",
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "celery",
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "crustaceans",
+    "egg",
+    "fish",
+    "garlic",
+    "milk",
+    "sulphites"
+   ]
+  },
+  {
+   "name": "Truffle Carbonara",
+   "section": "Superiore Pasta > Superiore Pasta",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Truffle Carbonara Sharepan",
+   "section": "Superiore Pasta > Superiore Pasta",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Meatballs Alla Vodka",
+   "section": "Superiore Pasta > Superiore Pasta",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Seafood Vongole",
+   "section": "Superiore Pasta > Superiore Pasta",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "mollusc",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "crustaceans",
+    "egg",
+    "garlic",
+    "milk",
+    "molluscs",
+    "sulphites"
+   ]
+  },
+  {
+   "name": "Chianti Beef Ragu",
+   "section": "Superiore Pasta > Superiore Pasta",
+   "cats": [
+    "egg",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "sulphites"
+   ]
+  },
+  {
+   "name": "Chilli King Prawn",
+   "section": "Superiore Pasta > Superiore Pasta",
+   "cats": [
+    "celery",
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "celery",
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "crustaceans",
+    "egg",
+    "fish",
+    "garlic",
+    "milk",
+    "sulphites"
+   ]
+  },
+  {
+   "name": "Vegan Pomodoro",
+   "section": "Pasta > Classico",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat"
+   ]
+  },
+  {
+   "name": "Pollo Piccante",
+   "section": "Pasta > Classico",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Vegan Lentil Ragu",
+   "section": "Pasta > Classico",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic"
+   ]
+  },
+  {
+   "name": "Ravioli Di Capra",
+   "section": "Pasta > Classico",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Bolognese Classico",
+   "section": "Pasta > Classico",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic"
+   ]
+  },
+  {
+   "name": "Pesto Rosso",
+   "section": "Pasta > Classico",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Pomodoro",
+   "section": "Pasta > Classico",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "milk"
+   ]
+  },
+  {
+   "name": "Chorizo Carbonara",
+   "section": "Pasta > Classico",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Six Layer Lasagne",
+   "section": "Pasta > Al Forno",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "name": "All Out Lasagne",
+   "section": "Pasta > Al Forno",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "name": "Vegan Rainbow Lasagne",
+   "section": "Pasta > Al Forno",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic"
+   ]
+  },
+  {
+   "name": "Pollo Della Casa",
+   "section": "Pasta > Al Forno",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Vegan Baked Gnocchi",
+   "section": "Pasta > Al Forno",
+   "cats": [
+    "celery",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "celery",
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "sulphites"
+   ]
+  },
+  {
+   "name": "Cranberry & Prosciutto Roast Chicken with Gnocchi",
+   "section": "Signature Dishes & Salads > SIGNATURE DISHES",
+   "cats": [
+    "egg",
+    "milk",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "sulphites"
+   ]
+  },
+  {
+   "name": "Cranberry & Prosciutto Roast Chicken with potatoes",
+   "section": "Signature Dishes & Salads > SIGNATURE DISHES",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Funghi Risotto",
+   "section": "Signature Dishes & Salads > SIGNATURE DISHES",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Hot Honey Glazed Duck",
+   "section": "Signature Dishes & Salads > SIGNATURE DISHES",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Pollo Calabrese",
+   "section": "Signature Dishes & Salads > SIGNATURE DISHES",
+   "cats": [
+    "celery",
+    "milk"
+   ],
+   "detail": [
+    "celery",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Butter Bean Stufato",
+   "section": "Signature Dishes & Salads > SIGNATURE DISHES",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic"
+   ]
+  },
+  {
+   "name": "Mediterranean Sea Bass",
+   "section": "Signature Dishes & Salads > SIGNATURE DISHES",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "fish"
+   ]
+  },
+  {
+   "name": "Pollo Milanese",
+   "section": "Signature Dishes & Salads > SIGNATURE DISHES",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "name": "Salmon & Pesto Risotto",
+   "section": "Signature Dishes & Salads > SIGNATURE DISHES",
+   "cats": [
+    "fish",
+    "milk"
+   ],
+   "detail": [
+    "fish",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Butter Bean Salad",
+   "section": "Signature Dishes & Salads > Salads",
+   "cats": [
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "garlic",
+    "sulphites"
+   ]
+  },
+  {
+   "name": "Chicken Caesar Salad",
+   "section": "Signature Dishes & Salads > Salads",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Salmon & Tomato Caesar Salad",
+   "section": "Signature Dishes & Salads > Salads",
+   "cats": [
+    "egg",
+    "fish",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "fish",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Sticky Pigs in Blankets",
+   "section": "On The Side > On The Side",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Chips",
+   "section": "On The Side > On The Side",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "Sweet Potato Fries",
+   "section": "On The Side > On The Side",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "Loaded Bolognese Chips",
+   "section": "On The Side > On The Side",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Mixed Leaf Salad",
+   "section": "On The Side > On The Side",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "garlic",
+    "milk"
+   ]
+  },
+  {
+   "name": "Fresca Greens",
+   "section": "On The Side > On The Side",
+   "cats": [],
+   "detail": [
+    "garlic"
+   ]
+  },
+  {
+   "name": "Courgetti Fritti",
+   "section": "On The Side > On The Side",
+   "cats": [
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat"
+   ]
+  },
+  {
+   "name": "Pistachio Christmas Tree",
+   "section": "Desserts > Desserts",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "tree_nut",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "milk",
+    "soya",
+    "tree_nut_species_pistachios"
+   ]
+  },
+  {
+   "name": "Gooey Chocolate Chip Cookie  Dough",
+   "section": "Desserts > Desserts",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "name": "Tiramisu",
+   "section": "Desserts > Desserts",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "sulphites",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "milk",
+    "soya",
+    "sulphites"
+   ]
+  },
+  {
+   "name": "Raspberry Collins Cheesecake",
+   "section": "Desserts > Desserts",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "Chocolate Caramello Sundae",
+   "section": "Desserts > Desserts",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "egg",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "name": "Salted Caramel Chocolate Brownie",
+   "section": "Desserts > Desserts",
+   "cats": [
+    "egg",
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "egg",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "name": "Honeycomb Cheesecake",
+   "section": "Desserts > Desserts",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "milk",
+    "soya"
+   ]
+  },
+  {
+   "name": "Limoncello Basque",
+   "section": "Desserts > Desserts",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "egg",
+    "milk"
+   ]
+  },
+  {
+   "name": "Candy Floss Dolce",
+   "section": "Desserts > Desserts",
+   "cats": [
+    "egg",
+    "milk",
+    "sulphites"
+   ],
+   "detail": [
+    "egg",
+    "milk",
+    "sulphites"
+   ]
+  },
+  {
+   "name": "Fudge Cake",
+   "section": "Desserts > Desserts",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "cereals_containing_gluten",
+    "cereals_containing_gluten_species_wheat",
+    "soya"
+   ]
+  },
+  {
+   "name": "Gelato & Sorbet (3 scoops)",
+   "section": "Desserts > Desserts",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "Kids Sweet Potato Fries",
+   "section": "Bambini > Sides",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "Kids Chips",
+   "section": "Bambini > Sides",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "Kids Green Beans",
+   "section": "Bambini > Sides",
+   "cats": [],
+   "detail": []
+  }
+ ],
+ "cats_full": [
+  "peanut",
+  "tree_nut",
+  "milk",
+  "egg",
+  "wheat",
+  "soy",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame"
+ ],
+ "cats_positive_only": []
+}

@@ -1,0 +1,4142 @@
+{
+ "chart": "kura-sushi-zh-hant",
+ "language": "zh-Hant",
+ "cuisine": "Japanese (conveyor sushi chain, Chinese-language chart)",
+ "dishes": [
+  {
+   "name": "紅蝦（一貫）",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "鮮蝦"
+   ]
+  },
+  {
+   "name": "赤貝",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "竹莢魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "竹莢魚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "入味半熟蛋",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "星鰻",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炙烤起司鮮蝦",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "name": "美乃滋焗烤風炙烤鮮蝦",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炙烤鮮蝦美乃滋焗烤風（一貫）",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炙烤嚴選鮪魚大肚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "炙烤起司鮭魚",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炙烤起司鮭魚（一貫）",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炙烤起司雞肉",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炙烤起司豬五花",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "炙烤起司豬五花（一貫）",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "炙烤河豚（一貫）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "甜蝦",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "鮮蝦"
+   ]
+  },
+  {
+   "name": "鮟鱇魚肝",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "魷魚",
+   "cats": [
+    "mollusc"
+   ],
+   "detail": [
+    "魷魚"
+   ]
+  },
+  {
+   "name": "魷魚秋葵",
+   "cats": [
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "魷魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "魷魚天婦羅握壽司",
+   "cats": [
+    "egg",
+    "milk",
+    "mollusc",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "魷魚"
+   ]
+  },
+  {
+   "name": "鮭魚卵",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮭魚卵",
+    "大豆"
+   ]
+  },
+  {
+   "name": "活締星鰻（一貫）",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "活締巴沙魚",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "稻荷壽司",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "肥美伊比利亞豬肉",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鰻魚",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鰻魚雞蛋",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "海膽海鮮軍艦",
+   "cats": [
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "魷魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "美味醬汁牛五花",
+   "cats": [
+    "banana",
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "香蕉",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "美味醬汁鮭魚",
+   "cats": [
+    "fish",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮭魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "美味醬汁鮪魚軍艦",
+   "cats": [
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "鮮蝦",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "鮮蝦"
+   ]
+  },
+  {
+   "name": "酪梨鮮蝦",
+   "cats": [
+    "crustacean",
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "name": "天婦羅蝦手卷（一貫）",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鮮蝦天婦羅握壽司",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦"
+   ]
+  },
+  {
+   "name": "鮮蝦天婦羅握壽司（一貫）",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦"
+   ]
+  },
+  {
+   "name": "鮮蝦美乃滋",
+   "cats": [
+    "crustacean",
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "name": "魚鰭邊肉（鰈魚）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "魚鰭邊肉（鰈魚）（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "大片肥美活締鯖魚（一貫）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "大片小鰤魚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "大片柚子鹽鮭魚（一貫）",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "name": "青紫蘇魚鰭邊肉（鰈魚）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "青紫蘇魚鰭邊肉（鰈魚）（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "青紫蘇生章魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "青紫蘇生章魚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "青紫蘇松魷",
+   "cats": [
+    "mollusc"
+   ],
+   "detail": [
+    "魷魚"
+   ]
+  },
+  {
+   "name": "大份貝柱",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "洋蔥鮭魚",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "海膽海鮮軍艦（一貫）",
+   "cats": [
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "魷魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "海鮮細卷",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆",
+    "芝麻",
+    "鮑魚"
+   ]
+  },
+  {
+   "name": "生拌海鮮",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "mollusc",
+    "peach",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "魷魚",
+    "鯖魚",
+    "大豆",
+    "桃",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "鯡魚卵美乃滋",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "蟹黃",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "蟹"
+   ]
+  },
+  {
+   "name": "蟹黃（一貫）",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "蟹"
+   ]
+  },
+  {
+   "name": "生拌蟹肉",
+   "cats": [
+    "crustacean",
+    "egg",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "蟹",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "乾瓢卷",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "黃瓜卷",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "究極醃漬長鰭鮪魚",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "嚴選鮪魚大肚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "玉米",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "究極美味蟹味棒",
+   "cats": [
+    "crustacean",
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "蟹",
+    "大豆"
+   ]
+  },
+  {
+   "name": "究極美味蟹味棒天婦羅",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "大豆"
+   ]
+  },
+  {
+   "name": "日本國產醬油醃漬螢火魷",
+   "cats": [
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "魷魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鮭魚",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "name": "鮭魚酪梨起司",
+   "cats": [
+    "fish",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "乳成分",
+    "鮭魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "鮭魚、鮮蝦",
+   "cats": [
+    "crustacean",
+    "fish"
+   ],
+   "detail": [
+    "鮮蝦",
+    "鮭魚"
+   ]
+  },
+  {
+   "name": "鮭魚、熟成長鰭鮪魚",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "name": "鮭魚、玉子燒",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鯖魚紫蘇昆布卷",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "沙拉",
+   "cats": [
+    "crustacean",
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "蟹",
+    "大豆"
+   ]
+  },
+  {
+   "name": "海鮮沙拉",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "熟成炙烤鮪魚中肚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "熟成鮪魚中肚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "熟成醃漬鮪魚",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "熟成長鰭鮪魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "熟成鮪魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "漬物壽司卷",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "玉子燒",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鱈魚白子柚醋凍軍艦",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鱈魚子美乃滋軍艦",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "韓式醃鱈魚內臟",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "超熟成鰈魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "超熟成長鰭鮪魚（一貫）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "超熟成真河豚（一貫）",
+   "cats": [
+    "fish",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "醃漬魚鰭邊肉軍艦",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鮪魚沙拉",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "蛾螺",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "鐵火卷",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "鮭魚肚",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "name": "鮭魚肚肉（一貫）",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "name": "美味茄子",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "納豆",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ]
+  },
+  {
+   "name": "納豆壽司卷一條",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ]
+  },
+  {
+   "name": "生鮮蝦",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "鮮蝦"
+   ]
+  },
+  {
+   "name": "生鮭魚（一貫）",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "name": "生鮭魚軍艦",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "name": "生章魚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "蔥花鮪魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "蔥花鮪魚泥軍艦",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "蔥花鮪魚鐵火卷",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "濃郁切達起司天婦羅握壽司",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "濃醇切達起司天婦羅握壽司（一貫）",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "小鰤魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "漢堡排",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "長鰭鮪魚肚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "豬五花",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "帆立貝（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "微辣山葵口味帆立貝裙",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "真沙丁魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "鮪魚醃黃蘿蔔軍艦",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鮪魚醃黃蘿蔔手卷（一貫）",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鮪魚酪梨起司",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鮪魚肉膾",
+   "cats": [
+    "egg",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "真章魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "真章魚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "松魷",
+   "cats": [
+    "mollusc"
+   ],
+   "detail": [
+    "魷魚"
+   ]
+  },
+  {
+   "name": "滿滿的宮崎牛肉",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "明太子小黃瓜昆布卷",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "明太子貝柱",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "香烤魚腹",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "烤魚腹（一貫）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "柚子鹽炙烤鰹魚",
+   "cats": [
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "乳成分",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "蛤蜊佐醬",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "星鰻黃瓜卷",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炙烤鮭魚味噌奶油起司",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炙烤天然鰤魚柚子味噌",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炙烤生鮭魚（一貫）",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "name": "炙烤鮪魚中肚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "活締大鮮蝦（一貫）",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "鮮蝦"
+   ]
+  },
+  {
+   "name": "活締真鯛川燙",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "鰻魚（一貫）",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鰻魚黃瓜卷",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【愛媛縣產】活締鰤平魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "洋蔥鮮蝦芝麻醬",
+   "cats": [
+    "crustacean",
+    "egg",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "洋蔥豬五花芝麻醬",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "海水泡製純鮭魚卵（一貫）",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚卵"
+   ]
+  },
+  {
+   "name": "【鹿兒島縣產】活締海鱺",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "【鹿兒島縣產】醃漬活締海鱺",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "韓式醬蟹",
+   "cats": [
+    "crustacean",
+    "fish",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮮蝦",
+    "蟹",
+    "鯖魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "寒鰤魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "肥美寒鰤魚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "生拌牛肉",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "鮮蝦黑天婦羅",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "name": "嚴選蟹肉軍艦（一貫）",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "蟹"
+   ]
+  },
+  {
+   "name": "黃金天婦羅花卷",
+   "cats": [
+    "crustacean",
+    "egg",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "日本國產牛羅西尼風黑松露醬（一貫）",
+   "cats": [
+    "egg",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "魷魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "日本國產天然黑鮪魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "極品鮪魚大肚拼盤",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "幼鰶",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "炙烤鮭魚鮮蝦美乃滋（一貫）",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "鮭魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "鹽味蔥花鮭魚軍艦",
+   "cats": [
+    "fish",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮭魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "鮭魚附醋漬洋葱",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "name": "熟成炙烤鮪魚中肚（二貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "熟成鮪魚中肚（二貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "熟成醃漬小鰤魚",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "熟成真鯛",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "香辣爆米花蝦球卷",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "奢華蟹肉拼盤",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "蟹"
+   ]
+  },
+  {
+   "name": "【仙台名產】烤牛舌（一貫）",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鯛魚明太子",
+   "cats": [
+    "crustacean",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮮蝦",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "雞排塔塔醬",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "美麗海袖烏賊",
+   "cats": [
+    "mollusc"
+   ],
+   "detail": [
+    "魷魚"
+   ]
+  },
+  {
+   "name": "超熟成紅蝦（一貫）",
+   "cats": [
+    "crustacean",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮮蝦",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "超熟成金眼鯛（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "超熟成虎河豚（一貫）",
+   "cats": [
+    "fish",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "醃漬寒鰤魚",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "醃漬生鮭魚（一貫）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "天然牛尾魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "鹽麴醃漬天然鰤魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "咎人的塔塔醬鮮蝦咖哩",
+   "cats": [
+    "banana",
+    "crustacean",
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "大豆",
+    "香蕉"
+   ]
+  },
+  {
+   "name": "超大楚蟹（一貫）",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "蟹"
+   ]
+  },
+  {
+   "name": "入口即化星鰻天婦羅（一貫）",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鮪魚肚肉鐵火卷",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "長崎和牛握壽司（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "【日系秘魯菜】塔塔醬壽司卷",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【日系秘魯菜】塞維切壽司卷",
+   "cats": [
+    "crustacean",
+    "egg",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "濃厚海膽（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "回鍋肉握壽司（一貫）",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "【北海道產】炙烤秋刀魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "【北海道產】秋刀魚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "楚蟹（一貫）",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "蟹"
+   ]
+  },
+  {
+   "name": "鮪魚柚子墨西哥辣椒",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "真鯛天婦羅握壽司（一貫）",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分"
+   ]
+  },
+  {
+   "name": "大猿猴蟹二種拼盤",
+   "cats": [
+    "crustacean"
+   ],
+   "detail": [
+    "蟹"
+   ]
+  },
+  {
+   "name": "藍鰭鮪魚大肚（一貫）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "藍鰭鮪魚中肚",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "紋甲花枝腳軍艦",
+   "cats": [
+    "mollusc"
+   ],
+   "detail": [
+    "魷魚"
+   ]
+  },
+  {
+   "name": "Ritotetsu的油淋雞壽司",
+   "cats": [
+    "peanut",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "花生",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "含石蓴赤味噌湯",
+   "cats": [
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "含石蓴味噌湯",
+   "cats": [
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炸章魚燒",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炸章魚燒（醬料）",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "蛤蜊赤味噌湯",
+   "cats": [
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "蛤蜊味噌湯",
+   "cats": [
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炸魷魚軟骨",
+   "cats": [
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "魷魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "伊比利亞豬可樂餅",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鰻魚蓋飯（壽司飯）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鰻魚蓋飯（白飯）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炸蝦天婦羅烏龍麵",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鮮蝦與當季食材之天婦羅蓋飯（壽司飯）",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "鮮蝦與當季食材之天婦羅蓋飯（白飯）",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "刺身五種拼盤",
+   "cats": [
+    "fish",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "魷魚",
+    "鮭魚卵",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "香橙雞",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "奶油蟹肉可樂餅",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "大豆"
+   ]
+  },
+  {
+   "name": "蟹殼焗烤蟹肉",
+   "cats": [
+    "crustacean",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "乳成分",
+    "蟹"
+   ]
+  },
+  {
+   "name": "蟹肉鮮蝦的奶油拌麵",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炸雞塊甜辣醬",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "油淋雞醬炸雞塊",
+   "cats": [
+    "egg",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "豆皮烏龍麵",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "牛骨拉麵",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "魚介肉膾",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "mollusc",
+    "peach",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆",
+    "桃",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "藏高湯十足的日式煎蛋捲",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【藏生魚片系列】鮭魚（不加壽司飯）",
+   "cats": [
+    "fish"
+   ],
+   "detail": [
+    "鮭魚"
+   ]
+  },
+  {
+   "name": "【藏生魚片系列】熟成鮪魚（不加壽司飯）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "【藏生魚片系列】柚子鹽鰹魚半敲燒（不加壽司飯）",
+   "cats": [
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "乳成分",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "藏薯條",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "藏薯條大份",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炸小蝦",
+   "cats": [
+    "crustacean",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "name": "芝麻香擔擔麵",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "鯖魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "鮭魚條",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【讚岐】釜揚烏龍麵",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【讚岐】特製雞蛋醬油烏龍麵",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "純紅味噌湯",
+   "cats": [
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "時令海鮮丼飯",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鮭魚卵",
+    "鮭魚",
+    "鯖魚",
+    "大豆",
+    "芝麻",
+    "鮑魚"
+   ]
+  },
+  {
+   "name": "純味噌湯",
+   "cats": [
+    "fish",
+    "soy"
+   ],
+   "detail": [
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "壽司店的炸壽司飯丸咖哩烏龍麵",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆"
+   ]
+  },
+  {
+   "name": "壽司店的炸壽司飯丸咖哩烏龍麵（甜味）",
+   "cats": [
+    "banana",
+    "crustacean",
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "大豆",
+    "香蕉"
+   ]
+  },
+  {
+   "name": "【世界美食】丹麥開放式三明治",
+   "cats": [
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "乳成分",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【世界美食】Doubles餡餅",
+   "cats": [
+    "banana",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆",
+    "香蕉"
+   ]
+  },
+  {
+   "name": "白帶魚骨仙貝",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "炸天然魚肉塊",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "天然魚赤味噌湯",
+   "cats": [
+    "fish",
+    "mollusc",
+    "soy"
+   ],
+   "detail": [
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "天然魚味噌湯",
+   "cats": [
+    "fish",
+    "mollusc",
+    "soy"
+   ],
+   "detail": [
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "天然高湯烏龍麵",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "特等鰻魚蓋飯（壽司飯）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "特等鰻魚蓋飯（白飯）",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "特製咖哩口味可樂餅",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "特製茶碗蒸",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "七種魚介醬油拉麵",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "七種魚介醬油拉麵（不加溏心滷蛋）",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "七種魚介濃厚味噌拉麵",
+   "cats": [
+    "egg",
+    "fish",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鯖魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "七種魚介濃厚味噌拉麵（不加溏心滷蛋）",
+   "cats": [
+    "egg",
+    "fish",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鯖魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "炸軟骨",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "燉煮叉燒肉可樂餅",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮭魚",
+    "鯖魚",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "薯餅",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "Bikkurapon!嚴選6貫組合",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "魷魚",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "搖搖藏薯條（法式高湯口味）",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【北海道名產】濃醇味噌奶油玉米粒拉麵",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "日式龍田炸鮪魚",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "松茸羹茶碗蒸",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "小塊炸雞塊",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "迷你披薩包子",
+   "cats": [
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "乳成分"
+   ]
+  },
+  {
+   "name": "柚子白菜",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "【午餐】鰻魚蓋飯",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【午餐】鰻魚蓋飯套餐附石蓴赤味噌湯／石蓴味噌湯",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【午餐】鰻魚蓋飯套餐附特製茶碗蒸",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【午餐】天婦羅蓋飯",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【午餐】天婦羅蓋飯附石蓴赤味噌湯／石蓴味噌湯",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【午餐】天婦羅蓋飯附特製茶碗蒸",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "蟹",
+    "魷魚",
+    "鮭魚",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "秸稈烤鰹魚半敲燒",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "竹莢魚天婦羅拼盤",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分"
+   ]
+  },
+  {
+   "name": "魷魚天婦羅",
+   "cats": [
+    "egg",
+    "milk",
+    "mollusc",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "魷魚"
+   ]
+  },
+  {
+   "name": "鮮蝦天婦羅",
+   "cats": [
+    "crustacean",
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦"
+   ]
+  },
+  {
+   "name": "鮮蝦與當季食材天婦羅拼盤",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "milk",
+    "mollusc",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鮮蝦",
+    "魷魚",
+    "鮭魚"
+   ]
+  },
+  {
+   "name": "炸洋蔥圈",
+   "cats": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分"
+   ]
+  },
+  {
+   "name": "玉米炸什錦",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【健康迷你杯裝】多彩蔬菜的西式泡菜",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "【健康迷你杯裝】鮮蝦花椰菜沙拉",
+   "cats": [
+    "crustacean",
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮮蝦",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【健康迷你杯裝】沖繩水雲",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【健康迷你杯裝】海藻沙拉",
+   "cats": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【健康迷你杯裝】金平牛蒡",
+   "cats": [
+    "egg",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "【健康迷你杯裝】黑豆豆漿布丁",
+   "cats": [
+    "sesame",
+    "soy"
+   ],
+   "detail": [
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "【健康迷你杯裝】蔬菜包鮭魚",
+   "cats": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "鮭魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【健康迷你杯裝】蔬菜包鮪魚",
+   "cats": [
+    "egg",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【健康迷你杯裝】醋漬紫高麗菜",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "【健康迷你杯裝】溫和的番茄",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "【健康迷你杯裝】【使用山形產香草雞】雞肉沙拉",
+   "cats": [
+    "egg",
+    "fish",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "鯖魚",
+    "大豆"
+   ]
+  },
+  {
+   "name": "炸鯛魚燒",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "蘋果培根起司鬆餅",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "閃電泡芙",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "卡斯提拉",
+   "cats": [
+    "egg",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥"
+   ]
+  },
+  {
+   "name": "切塊鳳梨",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "焦糖蘋果丹麥酥",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "完熟愛文芒果",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "令人感動的布丁",
+   "cats": [
+    "egg",
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "蛋",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "京都風蕨餅",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ]
+  },
+  {
+   "name": "巨峰葡萄雪酪",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "【瓜地馬拉產】咖啡凍",
+   "cats": [
+    "egg",
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "蛋",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "藏糰子番薯口味",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "藏糰子日式醬油糰子",
+   "cats": [
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "大豆"
+   ]
+  },
+  {
+   "name": "椰子巧克力蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "古墳燒（紅豆粒餡）",
+   "cats": [
+    "egg",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥"
+   ]
+  },
+  {
+   "name": "鮮榨蒙布朗（栗子）",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【餐後甜點】2種原創餅乾",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【餐後甜點】巧克力（80％）",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【世界美食】Aho甜點",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ]
+  },
+  {
+   "name": "拔絲地瓜條",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ]
+  },
+  {
+   "name": "起司蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "巧克力冰淇淋",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "巧克力蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "濃醇香草冰淇淋",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳成分"
+   ]
+  },
+  {
+   "name": "粉彩起司蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "冰涼水果拼盤",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "布丁蛋塔",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "Q彈妖怪果凍",
+   "cats": [
+    "milk",
+    "sesame",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆",
+    "芝麻"
+   ]
+  },
+  {
+   "name": "【獻禮】Happy！起司蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【獻禮】Happy！巧克力蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【獻禮】Happy！布丁",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "【獻禮】Happy！千層蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "甜品胃小份聖代三種莓果",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "甜品胃小份焙茶聖代",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "莓果巧克力冰淇淋",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "柿餅磅蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "芒果杏仁豆腐",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳成分"
+   ]
+  },
+  {
+   "name": "蜜薯焦糖燉蛋聖代",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "Milky千層蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "千層蛋糕",
+   "cats": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "蛋",
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "夢之綿綿雪花冰豐潤草莓",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳成分"
+   ]
+  },
+  {
+   "name": "夢之綿綿雪花冰豐潤草莓（不加煉乳）",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳成分"
+   ]
+  },
+  {
+   "name": "夢之蔬菜綿綿雪花冰草莓＆番茄",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "夢之蔬菜綿綿雪花冰柳橙＆胡蘿蔔",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "夢之蔬菜綿綿雪花冰綠果昔",
+   "cats": [
+    "banana",
+    "milk"
+   ],
+   "detail": [
+    "乳成分",
+    "香蕉"
+   ]
+  },
+  {
+   "name": "由良早生蜜柑",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "西洋梨義式奶酪",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "香醇牛奶冰淇淋",
+   "cats": [
+    "egg",
+    "milk"
+   ],
+   "detail": [
+    "蛋",
+    "乳成分"
+   ]
+  },
+  {
+   "name": "皇家巧克力霜淇淋",
+   "cats": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "detail": [
+    "小麥",
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "宇治抹茶綠茶",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "央堂的水蜜桃芒果冰沙",
+   "cats": [
+    "egg",
+    "milk",
+    "peach",
+    "soy"
+   ],
+   "detail": [
+    "蛋",
+    "乳成分",
+    "大豆",
+    "桃"
+   ]
+  },
+  {
+   "name": "甜橙",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "越乃雪椿無添藏秋季限定",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "SUPERDRY（生啤）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "獺祭純米大吟釀45",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "Dry低酒精α",
+   "cats": [
+    "soy"
+   ],
+   "detail": [
+    "大豆"
+   ]
+  },
+  {
+   "name": "DryPremium(中瓶）",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "乳酸菌水",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "低酒精梅酒",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "High-Ball",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "瓶裝啤酒",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "葡萄蘇打",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "極品冰咖啡",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "極品冰拿鐵",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳成分"
+   ]
+  },
+  {
+   "name": "極品熱咖啡",
+   "cats": [
+    "milk",
+    "soy"
+   ],
+   "detail": [
+    "乳成分",
+    "大豆"
+   ]
+  },
+  {
+   "name": "極品熱拿鐵",
+   "cats": [
+    "milk"
+   ],
+   "detail": [
+    "乳成分"
+   ]
+  },
+  {
+   "name": "Maruefu啤酒",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "【無添】可樂",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "哈密瓜蘇打",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "有機葡萄酒",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "蘋果",
+   "cats": [],
+   "detail": []
+  },
+  {
+   "name": "冷酒(無添藏)",
+   "cats": [],
+   "detail": []
+  }
+ ],
+ "cats_full": [
+  "peanut",
+  "milk",
+  "egg",
+  "wheat",
+  "soy",
+  "sesame",
+  "crustacean"
+ ],
+ "cats_positive_only": [
+  "tree_nut",
+  "fish",
+  "mollusc"
+ ]
+}

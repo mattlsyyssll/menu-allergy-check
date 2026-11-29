@@ -1,0 +1,1141 @@
+{
+ "format": "real-photo-keys-v1",
+ "note": "Dish names read by a person from the photo. No allergen facts. uncertain=true: partly hidden, cut off or hard to read; counted separately.",
+ "menus": {
+  "R01": {
+   "language": "fr",
+   "photo": "chalkboard, one board, 4 dishes, handwriting",
+   "source": {
+    "title": "File:Le Canard pressé (restaurant) - menu de restaurant.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_Canard_pressé_(restaurant)_-_menu_de_restaurant.jpg",
+    "author": "Benoît Prieur",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2020-02-22 14:41:15",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Dorade royale meunière"
+    },
+    {
+     "name": "Brochettes d'onglet de bœuf"
+    },
+    {
+     "name": "Gambas flambées à l'anis"
+    },
+    {
+     "name": "Burger Steak 180gr, lard, reblochon, crème, tomate, poivre",
+     "uncertain": true
+    }
+   ]
+  },
+  "R02": {
+   "language": "fr",
+   "photo": "A-frame chalkboard, street, sun and shadow",
+   "source": {
+    "title": "File:Menu de restaurant à Pont-Saint-Esprit.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_de_restaurant_à_Pont-Saint-Esprit.JPG",
+    "author": "Benoît Prieur",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2017-06-04 14:50:06",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Assiette du Marseillais"
+    },
+    {
+     "name": "Carpaccio de bœuf, câpres, tomates confites, parmesan"
+    },
+    {
+     "name": "Tartare de bœuf, oignons, câpres, cornichons"
+    },
+    {
+     "name": "Gigot d'agneau grillé aux herbes de Provence"
+    },
+    {
+     "name": "Entrecôte grillée"
+    },
+    {
+     "name": "Hamburger classique"
+    },
+    {
+     "name": "Hamburger XXL"
+    },
+    {
+     "name": "Raviolis gratinés du Dauphiné"
+    },
+    {
+     "name": "Tagliatelles carbonara"
+    },
+    {
+     "name": "Tagliatelles aux cèpes"
+    },
+    {
+     "name": "Salade ardéchoise"
+    },
+    {
+     "name": "Salade César"
+    },
+    {
+     "name": "Seiches à la plancha"
+    },
+    {
+     "name": "Fish & chips"
+    }
+   ]
+  },
+  "R03": {
+   "language": "fr",
+   "photo": "two wall chalkboards photographed at an angle",
+   "source": {
+    "title": "File:Restaurant L'Escargot Rouge Menu et desserts.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_L'Escargot_Rouge_Menu_et_desserts.jpg",
+    "author": "Marianne Casamance",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2016-08-14 11:59:05",
+    "credit": "Own work (allegedly)"
+   },
+   "dishes": [
+    {
+     "name": "Salade de chèvre de Moydans en croûte d'amandes"
+    },
+    {
+     "name": "Taboulet de petits épeautres"
+    },
+    {
+     "name": "Tomates et mozzarella di buffala"
+    },
+    {
+     "name": "Lasagnes au four"
+    },
+    {
+     "name": "Nids d'hirondelle"
+    },
+    {
+     "name": "Nids verde"
+    },
+    {
+     "name": "Pâtes fraîches aux champignons et jambon cru",
+     "uncertain": true
+    },
+    {
+     "name": "Cannelloni"
+    },
+    {
+     "name": "Crème brûlée aux zestes d'agrumes"
+    },
+    {
+     "name": "Panna cotta à la vanille"
+    },
+    {
+     "name": "Mousse au chocolat"
+    },
+    {
+     "name": "Faisselle de brebis fermier"
+    },
+    {
+     "name": "Glaces artisanales"
+    }
+   ]
+  },
+  "R04": {
+   "language": "fr",
+   "photo": "large chalkboard, French with Vietnamese dish names, colour chalk",
+   "source": {
+    "title": "File:Menu du jour d'un restaurant asiatique lyonnais en 2017.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_du_jour_d'un_restaurant_asiatique_lyonnais_en_2017.jpg",
+    "author": "Benoît Prieur",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2017-05-30 12:34:21",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Nems porc ou poulet"
+    },
+    {
+     "name": "Beignets aux crevettes"
+    },
+    {
+     "name": "Salade Rizpai (porc et poulet)"
+    },
+    {
+     "name": "Bí cuôn (rouleaux frais au porc)"
+    },
+    {
+     "name": "Bò Bún"
+    },
+    {
+     "name": "Maxi Bò Bún"
+    },
+    {
+     "name": "Poulet croustillant"
+    },
+    {
+     "name": "Bún bí chay"
+    },
+    {
+     "name": "Bò kho (bœuf mijoté aux carottes et aux 5 épices)"
+    }
+   ]
+  },
+  "R05": {
+   "language": "es",
+   "photo": "laminated menu card photographed at a slant, page cut off at the left and bottom",
+   "source": {
+    "title": "File:Carta cevicheria chiclayo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Carta_cevicheria_chiclayo.jpg",
+    "author": "Francesc Genové",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "date": "2015-12-01 13:31",
+    "credit": "2015-12-01 13.31.52_flickr"
+   },
+   "dishes": [
+    {
+     "name": "Cebiche de conchas negras"
+    },
+    {
+     "name": "Cebiche de tollo"
+    },
+    {
+     "name": "Cebiche clásico (conchas negras y tollo)"
+    },
+    {
+     "name": "Cebiche mixto"
+    },
+    {
+     "name": "Chinguirito",
+     "uncertain": true
+    },
+    {
+     "name": "Sudado de conchas negras",
+     "uncertain": true
+    },
+    {
+     "name": "Sudado de pescado",
+     "uncertain": true
+    },
+    {
+     "name": "Sudado Mixto",
+     "uncertain": true
+    }
+   ]
+  },
+  "R06": {
+   "language": "es",
+   "photo": "printed board, Spanish left column and English right column, glare on the left",
+   "source": {
+    "title": "File:Carta kioskos de Luquillo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Carta_kioskos_de_Luquillo.jpg",
+    "author": "Xemenendura",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2012-07-24 13:44:05",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Mofongo con Carrucho y Ensalada",
+     "alt": "Mofongo with Conch & Salad"
+    },
+    {
+     "name": "Mofongo con Pulpo y Ensalada",
+     "alt": "Mofongo with Octopus & Salad"
+    },
+    {
+     "name": "Mofongo con Camarones y Ensalada",
+     "alt": "Mofongo with Shrimp & Salad"
+    },
+    {
+     "name": "Chuleta con Mofongo",
+     "alt": "Pork Chop with Mofongo"
+    },
+    {
+     "name": "Tostones con Carrucho y Ensalada",
+     "alt": "Tostones with Conch & Salad"
+    },
+    {
+     "name": "Tostones con Pulpo y Ensalada",
+     "alt": "Tostones with Octopus & Salad"
+    },
+    {
+     "name": "Tostones Rellenos",
+     "alt": "Stuffed Tostones"
+    },
+    {
+     "name": "Camarones Empanados y Tostones",
+     "alt": "Battered Shrimp & Tostones"
+    },
+    {
+     "name": "Arroz con Jueyes y Ensalada (Salmorejo)",
+     "alt": "Rice with Crabs & Salad (Stew)"
+    },
+    {
+     "name": "Arroz, Habichuela y Pechuga Empanada",
+     "alt": "Rice, Beans & Battered Chicken"
+    },
+    {
+     "name": "Arroz, Habichuela y Pollo",
+     "alt": "Rice, Beans & Chicken"
+    },
+    {
+     "name": "Arroz con Jueyes y Salmorejo",
+     "alt": "Rice with Crabs & Stew"
+    },
+    {
+     "name": "Guineo con Cuajo",
+     "alt": "Cuajo with Banana"
+    },
+    {
+     "name": "Arepas Rellenas de Pulpo, Carrucho ó Camarones",
+     "alt": "Stuffed Arepas with Octopus, Conch or Shrimp"
+    },
+    {
+     "name": "Paella Marinera"
+    },
+    {
+     "name": "Paella con Mariscos Xtra",
+     "alt": "Paella with Xtra Seafood"
+    },
+    {
+     "name": "Pescado Frito con Tostones ó Mofongo y Ensalada",
+     "alt": "Fried Fish with Tostones or Mofongo & Salad"
+    },
+    {
+     "name": "Sierra Frita con Tostones y Ensalada",
+     "alt": "Fried Sierra Fish with Tostones & Salad"
+    },
+    {
+     "name": "Chillo con Tostones o Mofongo",
+     "alt": "Chillo Fish with Tostones or Mofongo"
+    },
+    {
+     "name": "Taco (Pollo, Carne, Chapín, Jueyes, Camarones o Langosta)",
+     "alt": "Taco (Chicken, Beef, Cowfish, Crabmeat, Shrimp or Lobster)"
+    },
+    {
+     "name": "Papa Rellena de Carne",
+     "alt": "Stuffed Potato with Beef"
+    },
+    {
+     "name": "Piononos",
+     "alt": "Piononos"
+    },
+    {
+     "name": "Canoa Rellena de Carne",
+     "alt": "Stuffed Canoa with Beef"
+    },
+    {
+     "name": "Filete de Pescado en Salsa ó al Ajillo",
+     "alt": "Fish Fillet in Sauce or with Garlic"
+    },
+    {
+     "name": "Pechuga de Pollo al Ajillo",
+     "alt": "Chicken Breast with Garlic"
+    },
+    {
+     "name": "Churrasco Encebollado",
+     "alt": "Skirt Steak with Onions"
+    },
+    {
+     "name": "Pollo Asado",
+     "alt": "Roasted Chicken"
+    },
+    {
+     "name": "Costillas de Cerdo",
+     "alt": "Pork Ribs"
+    },
+    {
+     "name": "Pastelillos"
+    }
+   ]
+  },
+  "R07": {
+   "language": "en",
+   "photo": "wide shot of two ceiling-hung chalkboards behind a counter; text small and far away",
+   "source": {
+    "title": "File:Menu at the counter of The Lido Restaurant, Worthing 2026-08-28.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_at_the_counter_of_The_Lido_Restaurant,_Worthing_2026-08-28.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2026-08-28 13:01:38",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "2 Eggs on Toast"
+    },
+    {
+     "name": "Bacon Sandwich or Roll"
+    },
+    {
+     "name": "Sausage Sandwich or Roll"
+    },
+    {
+     "name": "2 Eggs & Bacon"
+    },
+    {
+     "name": "2 Eggs, Ham & Chips"
+    },
+    {
+     "name": "Portion of Chips"
+    },
+    {
+     "name": "Cheesy Chips"
+    },
+    {
+     "name": "Black Pudding"
+    },
+    {
+     "name": "Onion Rings"
+    },
+    {
+     "name": "Toasted Ciabatta with Cheese & Tomato",
+     "uncertain": true
+    },
+    {
+     "name": "Ham & Cheese",
+     "uncertain": true
+    },
+    {
+     "name": "Bacon, Lettuce & Tomato",
+     "uncertain": true
+    },
+    {
+     "name": "Chicken Nuggets & Chips",
+     "uncertain": true
+    },
+    {
+     "name": "Fish Fingers & Chips",
+     "uncertain": true
+    },
+    {
+     "name": "Sausage & Chips",
+     "uncertain": true
+    },
+    {
+     "name": "Fishcake, Chips & Beans",
+     "uncertain": true
+    },
+    {
+     "name": "All Day Breakfast"
+    },
+    {
+     "name": "Small Breakfast"
+    },
+    {
+     "name": "Battered Cod Fillets & Chips"
+    },
+    {
+     "name": "Scampi & Chips"
+    },
+    {
+     "name": "Breaded Seafood Platter & Chips"
+    },
+    {
+     "name": "Breaded Plaice & Chips"
+    },
+    {
+     "name": "Breaded Haddock & Chips"
+    },
+    {
+     "name": "2 Sausage & Chips"
+    },
+    {
+     "name": "Peas / Mushy Peas"
+    },
+    {
+     "name": "Baked Beans"
+    },
+    {
+     "name": "Bread & Butter"
+    },
+    {
+     "name": "Roll & Butter"
+    }
+   ]
+  },
+  "R08": {
+   "language": "en",
+   "photo": "printed menu page held in a hand, plastic sleeve, 4 set menus",
+   "source": {
+    "title": "File:Menu of Sawadee Thai Restaurant (p1) 2024-10-05.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_Sawadee_Thai_Restaurant_(p1)_2024-10-05.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2024-10-05 18:18:16",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Chicken Satay"
+    },
+    {
+     "name": "Thai Spring Rolls"
+    },
+    {
+     "name": "Chicken Masaman Curry"
+    },
+    {
+     "name": "Duck Ga-prao"
+    },
+    {
+     "name": "Vegetable Stir Fry"
+    },
+    {
+     "name": "Steamed Thai Jasmine Rice"
+    },
+    {
+     "name": "Mushroom Satay"
+    },
+    {
+     "name": "Red Curry Beancurd"
+    },
+    {
+     "name": "Tao-hu Khing"
+    },
+    {
+     "name": "Chicken Green Curry"
+    },
+    {
+     "name": "Pork Ga-prao"
+    },
+    {
+     "name": "Duck Masaman Curry"
+    },
+    {
+     "name": "Pork Gra-tiam"
+    },
+    {
+     "name": "Prawn Ga-prao"
+    }
+   ]
+  },
+  "R09": {
+   "language": "en",
+   "photo": "chalkboard with flowers hiding the start of the first lines",
+   "source": {
+    "title": "File:St. Ives restaurant menu - geograph.org.uk - 3137583.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Ives_restaurant_menu_-_geograph.org.uk_-_3137583.jpg",
+    "author": "Jonathan Billinger",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "date": "2012-09-12",
+    "credit": "Geograph Britain and Ireland"
+   },
+   "dishes": [
+    {
+     "name": "Lemon Sole grilled with Colcannon",
+     "uncertain": true
+    },
+    {
+     "name": "Cod or Hake with Romesco crust",
+     "uncertain": true
+    },
+    {
+     "name": "Crab Linguine",
+     "uncertain": true
+    },
+    {
+     "name": "Cornish Mackerel Fillets"
+    },
+    {
+     "name": "Ocean Grill Paella for Two"
+    },
+    {
+     "name": "Sweet Potato and Aubergine Curry"
+    },
+    {
+     "name": "Cornish 8oz Sirloin Steak"
+    }
+   ]
+  },
+  "R10": {
+   "language": "zh+en",
+   "photo": "large printed board, Chinese and English lines, photos, a statue hides the lower right",
+   "source": {
+    "title": "File:HK KCD 漆咸道北 Kln City Chatham Road North shop Thai cuisine restaurant menu July 2025 N13P.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_KCD_漆咸道北_Kln_City_Chatham_Road_North_shop_Thai_cuisine_restaurant_menu_July_2025_N13P.jpg",
+    "author": "DskoShieng KuaomeN",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2025-07-26 17:45:16",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Hainanese Chicken rice",
+     "alt": "海南雞飯"
+    },
+    {
+     "name": "Yellow Curry with rice (Porkchop, Beef Stew, Chicken)",
+     "alt": "黃咖哩豬扒/牛腩/雞扒飯"
+    },
+    {
+     "name": "Grilled pork neck with rice",
+     "alt": "豬頸肉飯"
+    },
+    {
+     "name": "Stir fried fat noodle with chicken",
+     "alt": "乾炒雞河"
+    },
+    {
+     "name": "Pad Thai w/ chicken",
+     "alt": "炒金邊粉"
+    },
+    {
+     "name": "Stir fried minced with chili basil rice",
+     "alt": "香草肉碎飯"
+    },
+    {
+     "name": "Thai fried rice with chicken",
+     "alt": "泰式炒飯"
+    },
+    {
+     "name": "Green curry with rice (Porkchop, Beef Stew, Chicken)",
+     "alt": "青咖哩豬扒/牛腩/雞扒飯"
+    },
+    {
+     "name": "Stew pork leg with rice",
+     "alt": "豬手飯"
+    },
+    {
+     "name": "Deep fried (Pork chop/Chicken) w/ rice",
+     "alt": "香茅豬扒/雞扒飯"
+    },
+    {
+     "name": "Thai Fried instant noodles with Pork Neck in Tum Yum Kun",
+     "alt": "冬蔭功豬頸肉炒公仔麵"
+    },
+    {
+     "name": "Grilled Eggplant",
+     "alt": "燒茄子"
+    },
+    {
+     "name": "Grilled Okra",
+     "alt": "燒秋葵"
+    },
+    {
+     "name": "Grilled Chives",
+     "alt": "燒韭菜"
+    },
+    {
+     "name": "Grilled Corn w/ Butter",
+     "alt": "燒牛油粟米"
+    },
+    {
+     "name": "Grilled Enoki Mushroom",
+     "alt": "燒金菇菜"
+    },
+    {
+     "name": "Grilled Shiitake Mushroom",
+     "alt": "燒香菇"
+    },
+    {
+     "name": "Burnt Potatoes",
+     "alt": "燒薯仔"
+    },
+    {
+     "name": "Grilled Sweet Potatoes",
+     "alt": "燒蕃薯"
+    },
+    {
+     "name": "Grilled Crispy Rice",
+     "alt": "燒米餅"
+    },
+    {
+     "name": "Grilled Scallops With Butter (2pcs)",
+     "alt": "燒牛油扇貝"
+    },
+    {
+     "name": "Grilled Taivagai Scallops (2pcs)",
+     "alt": "燒帶子"
+    },
+    {
+     "name": "Grilled Tiger Prawn (2pcs)",
+     "alt": "燒大蝦"
+    },
+    {
+     "name": "Grilled Oysters (2pcs)",
+     "alt": "燒生蠔"
+    },
+    {
+     "name": "Grilled Chicken Cartilage Joint",
+     "alt": "燒雞軟骨"
+    },
+    {
+     "name": "Grilled Chicken Wing Tip",
+     "alt": "燒雞翼尖"
+    },
+    {
+     "name": "Grilled Chicken/Pork/Beef/Pork Neck",
+     "alt": "串燒雞/豬/牛/豬頸肉"
+    },
+    {
+     "name": "Grilled Three Layers",
+     "alt": "燒豬腩肉"
+    },
+    {
+     "name": "Grilled Chicken Skin",
+     "alt": "燒雞皮"
+    },
+    {
+     "name": "Grilled Pork Balls/Beef Balls",
+     "alt": "燒豬肉丸/牛丸/魚蛋"
+    },
+    {
+     "name": "Grilled Squid Tentacles",
+     "alt": "燒魷魚鬚"
+    },
+    {
+     "name": "Grilled Fermented Pork",
+     "alt": "燒糯米腸",
+     "uncertain": true
+    },
+    {
+     "name": "Grilled Sweet Sausage",
+     "alt": "燒泰國臘腸",
+     "uncertain": true
+    },
+    {
+     "name": "Grilled Meat Roll",
+     "alt": "燒扎肉",
+     "uncertain": true
+    },
+    {
+     "name": "Grilled Cheese Sausage",
+     "alt": "燒芝士腸",
+     "uncertain": true
+    },
+    {
+     "name": "Fried Shrimp Chips",
+     "alt": "炸蝦片",
+     "uncertain": true
+    },
+    {
+     "name": "Grilled Chicken Gizzard",
+     "alt": "燒雞腎",
+     "uncertain": true
+    }
+   ]
+  },
+  "R11": {
+   "language": "fr+en",
+   "photo": "two scanned menu pages, French with English at the right edge (cut off on the left page)",
+   "source": {
+    "title": "File:Quebec pizzeria menu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Quebec_pizzeria_menu.jpg",
+    "author": "StevenBjerke97",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2022-01-17",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Viande fumée (sous-marin)"
+    },
+    {
+     "name": "Steak (sous-marin)"
+    },
+    {
+     "name": "Poulet Bacon (sous-marin)"
+    },
+    {
+     "name": "Pepperonata (sous-marin)"
+    },
+    {
+     "name": "Toute garnie (sous-marin)"
+    },
+    {
+     "name": "Végétariens (sous-marin)"
+    },
+    {
+     "name": "Saucisses italiennes (sous-marin)"
+    },
+    {
+     "name": "Combo sous-marin 7\" & frites"
+    },
+    {
+     "name": "Sauce tomates (pâtes)"
+    },
+    {
+     "name": "Sauce à la viande (pâtes)"
+    },
+    {
+     "name": "Boulettes (pâtes)"
+    },
+    {
+     "name": "Viande fumée (pâtes)"
+    },
+    {
+     "name": "Pepperoni (pâtes)"
+    },
+    {
+     "name": "Saucisse Italienne (pâtes)"
+    },
+    {
+     "name": "Spaghetti ou rigatoni gratiné"
+    },
+    {
+     "name": "Lasagne au four"
+    },
+    {
+     "name": "Spécial Roma gratiné"
+    },
+    {
+     "name": "Pain à l'ail"
+    },
+    {
+     "name": "Pain à l'ail gratiné"
+    },
+    {
+     "name": "Pizza-ghetti"
+    },
+    {
+     "name": "Pizza-César"
+    },
+    {
+     "name": "Spanokopita aux épinards"
+    },
+    {
+     "name": "Artichauts"
+    },
+    {
+     "name": "Feuilles de vigne"
+    },
+    {
+     "name": "Pikelia"
+    },
+    {
+     "name": "Olives Kalamata et fromage feta"
+    },
+    {
+     "name": "Tzatziki"
+    },
+    {
+     "name": "Pita Gyros (Bœuf)"
+    },
+    {
+     "name": "Pita Gyros (Poulet)"
+    },
+    {
+     "name": "Pita au porc souvlaki"
+    },
+    {
+     "name": "Pita au poulet souvlaki"
+    },
+    {
+     "name": "Pita végétarienne"
+    },
+    {
+     "name": "Assiette «Pita Spécial»"
+    },
+    {
+     "name": "Pita au choix avec poutine"
+    },
+    {
+     "name": "Souvlaki assiette de porc"
+    },
+    {
+     "name": "Souvlaki assiette de poulet"
+    },
+    {
+     "name": "Assiette filet de poulet"
+    },
+    {
+     "name": "Brochette de poulet"
+    },
+    {
+     "name": "Salade maison Grecque"
+    },
+    {
+     "name": "Salade Grecque"
+    },
+    {
+     "name": "Salade Grecque poulet grillé"
+    },
+    {
+     "name": "Salade du chef"
+    },
+    {
+     "name": "Salade du chef poulet grillé"
+    },
+    {
+     "name": "César"
+    },
+    {
+     "name": "César poulet grillé"
+    }
+   ]
+  },
+  "R12": {
+   "language": "it",
+   "photo": "wall chalkboard, handwriting, dialect names, a person visible at the right",
+   "source": {
+    "title": "File:Food menu in Trattoria di Angelo, Trieste.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Food_menu_in_Trattoria_di_Angelo,_Trieste.jpg",
+    "author": "Андрей Романенко",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2026-08-11 18:36:13",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Sardoni in saor"
+    },
+    {
+     "name": "Peoci del golfo in zuppa"
+    },
+    {
+     "name": "Antipasto di mare con pomodorini e basilico"
+    },
+    {
+     "name": "Minestra de bobici con/senza luganiga",
+     "uncertain": true
+    },
+    {
+     "name": "Spaghetti quadrati alla pescatora"
+    },
+    {
+     "name": "Spaghetti quadrati con le sepe"
+    },
+    {
+     "name": "Spaghetti con i peoci"
+    },
+    {
+     "name": "Spaghetti quadrati con scampi in busera"
+    },
+    {
+     "name": "Gnocchi con peperonata"
+    },
+    {
+     "name": "Gnocchi con arrosto di spalla di maiale"
+    },
+    {
+     "name": "Pasta fredda d'estate"
+    },
+    {
+     "name": "Melanzane alla parmigiana"
+    },
+    {
+     "name": "Sepe con polenta"
+    },
+    {
+     "name": "Fritto misto"
+    },
+    {
+     "name": "Sardoni fritti"
+    },
+    {
+     "name": "Sardoni impanai"
+    },
+    {
+     "name": "Calamari fritti"
+    },
+    {
+     "name": "Calamari ai ferri"
+    },
+    {
+     "name": "Spiedo di manzo alla griglia"
+    },
+    {
+     "name": "Bistecca di roast beef"
+    },
+    {
+     "name": "Scaloppine al vino"
+    },
+    {
+     "name": "Patate in tecia",
+     "uncertain": true
+    },
+    {
+     "name": "Patate prezzemolate"
+    },
+    {
+     "name": "Radicio fasoi ovo duro",
+     "uncertain": true
+    },
+    {
+     "name": "Insalatone"
+    }
+   ]
+  },
+  "R13": {
+   "language": "zh (Traditional, Hong Kong Cantonese)",
+   "photo": "two wall chalkboards, colour chalk handwriting, variant character 反 for 飯",
+   "source": {
+    "title": "File:噹噹茶餐廳2021年7月初的午餐餐牌.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:噹噹茶餐廳2021年7月初的午餐餐牌.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2021-07-05 14:28:55",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "椒鹽豬扒飯"
+    },
+    {
+     "name": "泰式炒飯"
+    },
+    {
+     "name": "星洲炒米"
+    },
+    {
+     "name": "菜遠排骨炒河"
+    },
+    {
+     "name": "紅燒豬軟骨飯"
+    },
+    {
+     "name": "紅酒燴牛肋飯"
+    },
+    {
+     "name": "黑椒牛仔粒飯"
+    },
+    {
+     "name": "涼瓜斑腩飯",
+     "uncertain": true
+    },
+    {
+     "name": "翠瓜雞柳飯"
+    },
+    {
+     "name": "涼瓜火腩飯"
+    }
+   ]
+  },
+  "R14": {
+   "language": "zh (Traditional, Taiwan)",
+   "photo": "printed paper menu on a dark counter next to chopsticks, two tables with prices",
+   "source": {
+    "title": "File:Menu of a Teppanyaki Restaurant in Taichung.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_a_Teppanyaki_Restaurant_in_Taichung.jpg",
+    "author": "Tbatb",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2020-06-19 19:17:07",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "牛肉"
+    },
+    {
+     "name": "羊肉"
+    },
+    {
+     "name": "豬肉"
+    },
+    {
+     "name": "雞肉"
+    },
+    {
+     "name": "菲力牛排"
+    },
+    {
+     "name": "美國無骨牛小排"
+    },
+    {
+     "name": "松阪豬排"
+    },
+    {
+     "name": "無骨雞腿排"
+    },
+    {
+     "name": "鮮蚵"
+    },
+    {
+     "name": "鮮蛤蠣"
+    },
+    {
+     "name": "花枝"
+    },
+    {
+     "name": "蟳肉",
+     "uncertain": true
+    },
+    {
+     "name": "蝦仁"
+    },
+    {
+     "name": "炒三鮮"
+    },
+    {
+     "name": "大蝦6隻"
+    },
+    {
+     "name": "香煎干貝5顆"
+    },
+    {
+     "name": "鱈魚"
+    },
+    {
+     "name": "檸檬鮭魚"
+    },
+    {
+     "name": "無刺沙巴魚"
+    },
+    {
+     "name": "無刺虱目魚肚"
+    },
+    {
+     "name": "鐵板豆腐"
+    },
+    {
+     "name": "香菇"
+    },
+    {
+     "name": "杏鮑菇"
+    },
+    {
+     "name": "現炒時蔬"
+    },
+    {
+     "name": "洋蔥炒蛋"
+    },
+    {
+     "name": "冰淇淋"
+    },
+    {
+     "name": "白飯"
+    },
+    {
+     "name": "荷包蛋"
+    },
+    {
+     "name": "蔥蛋/九層塔蛋/菜脯蛋"
+    },
+    {
+     "name": "單人A餐"
+    },
+    {
+     "name": "單人B餐"
+    },
+    {
+     "name": "單人C餐"
+    },
+    {
+     "name": "雙人海陸餐"
+    },
+    {
+     "name": "頂級雙人海陸餐"
+    },
+    {
+     "name": "頂級三人全餐"
+    }
+   ]
+  }
+ }
+}

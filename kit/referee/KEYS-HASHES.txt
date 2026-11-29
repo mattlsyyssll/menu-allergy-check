@@ -1,0 +1,10 @@
+Referee key written 2026-11-26 03:42:45 UTC. SHA-256 of each file, written before any scoring run.
+5f4b0619ef0689ba9d5de0368507cbb3e31498ec200b97c54f35ea25d7ea4e65  keys.json
+e83d0d7108938a3ca1d2c2bf62ce9d659881b88d2bb187c84bf65c412d247247  menus.json
+d9177182727576ef1bdb10c4833e5f98a5ddec7ac1578a286de4ea99ce111207  sources/SOURCES.json
+ba02b65718c7ef7750f78fc5d3769a93421bcf19dcfa343dafdf86633bdfe08e  charts/kura-sushi-zh-hant.json
+29fa3c9d15a1219bb4cabe98a664dd542f4f3e0b0bf730b234d2e3446742cb47  charts/mos-burger-jp.json
+2597a1832efdaead59299b700fc1ab15b843d0075b51c35493915a205cd70b71  charts/mos-burger-tw-2016.json
+885fc170ecd3cb4551039718eb3f5f8fd76ee348b169e742e2f0e0869bcd958c  charts/zizzi-uk.json
+79f5e93e86bc6e537c0c0c8c42e309f2df652c38ddb37843a57be3eb0a836ee5  tools/build_charts.py
+ce75ee516af45fa71f87808d96e609c25bff2ae41075972d98bbd35b72651fd1  tools/make_keys.py

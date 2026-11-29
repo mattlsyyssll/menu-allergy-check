@@ -1,0 +1,497 @@
+[
+ {
+  "n": 1,
+  "id": "Q01",
+  "i": 0,
+  "name": "CRACKLING PIG STICKS",
+  "text": "CRACKLING PIG STICKS 6 GF PADRONPEPPERS7VGGF Honey,Rosemary",
+  "file": "crops/Q01-0.jpg",
+  "sheet": 1
+ },
+ {
+  "n": 2,
+  "id": "Q01",
+  "i": 2,
+  "name": "SICILIAN OLIVES",
+  "text": "SICILIAN OLIVES5VG GF PIGS IN BLANKETS8",
+  "file": "crops/Q01-2.jpg",
+  "sheet": 1
+ },
+ {
+  "n": 3,
+  "id": "Q01",
+  "i": 3,
+  "name": "PIGS IN BLANKETS",
+  "text": "SICILIAN OLIVES5VG GF PIGS IN BLANKETS8",
+  "file": "crops/Q01-3.jpg",
+  "sheet": 1
+ },
+ {
+  "n": 4,
+  "id": "Q01",
+  "i": 4,
+  "name": "ROASTED HARISSA AUBERGINE",
+  "text": "ROASTED HARISSA AUBERGINE 8.5 VG GF Charred Lime & Homemade Sweet Chilli Sauce",
+  "file": "crops/Q01-4.jpg",
+  "sheet": 1
+ },
+ {
+  "n": 5,
+  "id": "Q01",
+  "i": 5,
+  "name": "CRISPY SQUID & PRAWNS",
+  "text": "CRISPY SQUID &PRAWNS 11",
+  "file": "crops/Q01-5.jpg",
+  "sheet": 1
+ },
+ {
+  "n": 6,
+  "id": "Q01",
+  "i": 6,
+  "name": "HOUSE BAKED BREAD",
+  "text": "HOUSE BAKED BREAD 7VG Pear &Apple Chutney",
+  "file": "crops/Q01-6.jpg",
+  "sheet": 1
+ },
+ {
+  "n": 7,
+  "id": "Q01",
+  "i": 7,
+  "name": "CAMEMBERT & SAGE CROQUETTES",
+  "text": "CAMEMBERT &SAGECROQUETTES9V",
+  "file": "crops/Q01-7.jpg",
+  "sheet": 1
+ },
+ {
+  "n": 8,
+  "id": "Q01",
+  "i": 8,
+  "name": "THE GREYHOUND SCOTCH EGG",
+  "text": "THE GREYHOUND SCOTCH EGG9",
+  "file": "crops/Q01-8.jpg",
+  "sheet": 1
+ },
+ {
+  "n": 9,
+  "id": "Q01",
+  "i": 9,
+  "name": "CHICKEN & MUSHROOM ARANCINI",
+  "text": "CHICKEN & MUSHROOM ARANCINI9",
+  "file": "crops/Q01-9.jpg",
+  "sheet": 1
+ },
+ {
+  "n": 10,
+  "id": "Q01",
+  "i": 10,
+  "name": "THE FARMHOUSE",
+  "text": "THE FARMHOUSE 33",
+  "file": "crops/Q01-10.jpg",
+  "sheet": 1
+ },
+ {
+  "n": 11,
+  "id": "Q01",
+  "i": 11,
+  "name": "FISHERMAN'S BOARD",
+  "text": "FISHERMAN'S BOARD 36",
+  "file": "crops/Q01-11.jpg",
+  "sheet": 2
+ },
+ {
+  "n": 12,
+  "id": "Q01",
+  "i": 12,
+  "name": "CORNISH FISH & CHIPS",
+  "text": "CORNISH FISH & CHIPS 20 CHICKEN SCHNITZEL21",
+  "file": "crops/Q01-12.jpg",
+  "sheet": 2
+ },
+ {
+  "n": 13,
+  "id": "Q01",
+  "i": 13,
+  "name": "CHICKEN SCHNITZEL",
+  "text": "CORNISH FISH & CHIPS 20 CHICKEN SCHNITZEL21",
+  "file": "crops/Q01-13.jpg",
+  "sheet": 2
+ },
+ {
+  "n": 14,
+  "id": "Q01",
+  "i": 14,
+  "name": "SIRLOIN STEAK 10oz",
+  "text": "SIRLOIN STEAK 10oz34",
+  "file": "crops/Q01-14.jpg",
+  "sheet": 2
+ },
+ {
+  "n": 15,
+  "id": "Q01",
+  "i": 15,
+  "name": "PAN FRIED SEABASS",
+  "text": "Koffmann's Hand Cut Chips,Vine Tomatoes, PAN FRIED SEABASS 24",
+  "file": "crops/Q01-15.jpg",
+  "sheet": 2
+ },
+ {
+  "n": 16,
+  "id": "Q01",
+  "i": 16,
+  "name": "WAGYU BEEF BURGER",
+  "text": "WAGYU BEEF BURGER 19",
+  "file": "crops/Q01-16.jpg",
+  "sheet": 2
+ },
+ {
+  "n": 17,
+  "id": "Q01",
+  "i": 17,
+  "name": "CONISBEE BUTCHER LAMB & MINT SAUSAGES",
+  "text": "Green Peppercorn Mayo,Tomato,Lettuce,Onion Rings CONISBEE BUTCHER LAMB & MINT SAUSAGES 21",
+  "file": "crops/Q01-17.jpg",
+  "sheet": 2
+ },
+ {
+  "n": 18,
+  "id": "Q01",
+  "i": 18,
+  "name": "THE GREYHOUND VEGAN BURGER",
+  "text": "THEGREYHOUND VEGAN BURGER 17VG TAGLIATELLE CARBONARA 21V",
+  "file": "crops/Q01-18.jpg",
+  "sheet": 2
+ },
+ {
+  "n": 19,
+  "id": "Q01",
+  "i": 19,
+  "name": "TAGLIATELLE CARBONARA",
+  "text": "THEGREYHOUND VEGAN BURGER 17VG TAGLIATELLE CARBONARA 21V",
+  "file": "crops/Q01-19.jpg",
+  "sheet": 2
+ },
+ {
+  "n": 20,
+  "id": "Q01",
+  "i": 20,
+  "name": "MIXED LEAF SALAD",
+  "text": "MIXEDLEAFSALAD5VGGF CHILLI&GARLICGREEN BEANS5VG",
+  "file": "crops/Q01-20.jpg",
+  "sheet": 2
+ },
+ {
+  "n": 21,
+  "id": "Q01",
+  "i": 21,
+  "name": "CHILLI & GARLIC GREEN BEANS",
+  "text": "MIXEDLEAFSALAD5VGGF CHILLI&GARLICGREEN BEANS5VG",
+  "file": "crops/Q01-21.jpg",
+  "sheet": 3
+ },
+ {
+  "n": 22,
+  "id": "Q01",
+  "i": 22,
+  "name": "TENDER STEM BROCOLLI",
+  "text": "TENDERSTEMBROCOLLI6VGF SMOKED GARLICMASH 5V",
+  "file": "crops/Q01-22.jpg",
+  "sheet": 3
+ },
+ {
+  "n": 23,
+  "id": "Q01",
+  "i": 23,
+  "name": "SMOKED GARLIC MASH",
+  "text": "TENDERSTEMBROCOLLI6VGF SMOKED GARLICMASH 5V",
+  "file": "crops/Q01-23.jpg",
+  "sheet": 3
+ },
+ {
+  "n": 24,
+  "id": "Q01",
+  "i": 24,
+  "name": "TOMATO & RED ONION SALAD",
+  "text": "TOMATO&REDONIONSALAD6VGGF SKINNYFRIES5VG",
+  "file": "crops/Q01-24.jpg",
+  "sheet": 3
+ },
+ {
+  "n": 25,
+  "id": "Q01",
+  "i": 25,
+  "name": "SKINNY FRIES",
+  "text": "Onion Rings&Skinny Fries",
+  "file": "crops/Q01-25.jpg",
+  "sheet": 3
+ },
+ {
+  "n": 26,
+  "id": "Q01",
+  "i": 26,
+  "name": "ONION RINGS",
+  "text": "Onion Rings&Skinny Fries",
+  "file": "crops/Q01-26.jpg",
+  "sheet": 3
+ },
+ {
+  "n": 27,
+  "id": "Q01",
+  "i": 27,
+  "name": "KOFFMANN'S HAND CUT CHIPS",
+  "text": "Koffmann's Hand Cut Chips,Vine Tomatoes, PAN FRIED SEABASS 24",
+  "file": "crops/Q01-27.jpg",
+  "sheet": 3
+ },
+ {
+  "n": 28,
+  "id": "Q01",
+  "i": 28,
+  "name": "BAKED VANILA CHEESECAKE",
+  "text": "BAKED VANILA CHEESECAKE BISCOFF DOUGHNUTS",
+  "file": "crops/Q01-28.jpg",
+  "sheet": 3
+ },
+ {
+  "n": 29,
+  "id": "Q01",
+  "i": 29,
+  "name": "BISCOFF DOUGHNUTS",
+  "text": "BAKED VANILA CHEESECAKE BISCOFF DOUGHNUTS",
+  "file": "crops/Q01-29.jpg",
+  "sheet": 3
+ },
+ {
+  "n": 30,
+  "id": "Q01",
+  "i": 30,
+  "name": "STICKY TOFFEE PUDDING",
+  "text": "STICKYTOFFEE PUDDING CHOCOLATE BROWNIE",
+  "file": "crops/Q01-30.jpg",
+  "sheet": 3
+ },
+ {
+  "n": 31,
+  "id": "Q01",
+  "i": 31,
+  "name": "CHOCOLATE BROWNIE",
+  "text": "STICKYTOFFEE PUDDING CHOCOLATE BROWNIE",
+  "file": "crops/Q01-31.jpg",
+  "sheet": 4
+ },
+ {
+  "n": 32,
+  "id": "Q01",
+  "i": 32,
+  "name": "APPLE & CRUMBLE RHUBARB",
+  "text": "APPLE &CRUMBLE RHUBARB",
+  "file": "crops/Q01-32.jpg",
+  "sheet": 4
+ },
+ {
+  "n": 33,
+  "id": "Q01",
+  "i": 33,
+  "name": "TRIO OF DOUGHNUTS TO SHARE",
+  "text": "TRIO OF DOUGHNUTS TO SHARE 16",
+  "file": "crops/Q01-33.jpg",
+  "sheet": 4
+ },
+ {
+  "n": 34,
+  "id": "Q01",
+  "i": 34,
+  "name": "THE GREYHOUND CHEESE SLATE",
+  "text": "THE GREYHOUND CHEESE SLATE 14",
+  "file": "crops/Q01-34.jpg",
+  "sheet": 4
+ },
+ {
+  "n": 35,
+  "id": "Q04",
+  "i": 8,
+  "name": "牛展",
+  "text": "牛展 Fried 鱼卷 無踢骨 尤鱼 金奖腩肉",
+  "file": "crops/Q04-8.jpg",
+  "sheet": 4
+ },
+ {
+  "n": 36,
+  "id": "Q04",
+  "i": 9,
+  "name": "魚腐",
+  "text": "鱼腐",
+  "file": "crops/Q04-9.jpg",
+  "sheet": 4
+ },
+ {
+  "n": 37,
+  "id": "Q04",
+  "i": 12,
+  "name": "尤魚",
+  "text": "牛展 Fried 鱼卷 無踢骨 尤鱼 金奖腩肉",
+  "file": "crops/Q04-12.jpg",
+  "sheet": 4
+ },
+ {
+  "n": 38,
+  "id": "Q04",
+  "i": 15,
+  "name": "肥牛",
+  "text": "頭肉 肥牛 Minced Fish Sea Urchin Fried Taiwanese",
+  "file": "crops/Q04-15.jpg",
+  "sheet": 4
+ },
+ {
+  "n": 39,
+  "id": "Q04",
+  "i": 16,
+  "name": "魚蛋",
+  "text": "鱼蛋 海脆丸 生斤",
+  "file": "crops/Q04-16.jpg",
+  "sheet": 4
+ },
+ {
+  "n": 40,
+  "id": "Q04",
+  "i": 18,
+  "name": "生斤",
+  "text": "鱼蛋 海脆丸 生斤",
+  "file": "crops/Q04-18.jpg",
+  "sheet": 4
+ },
+ {
+  "n": 41,
+  "id": "Q04",
+  "i": 19,
+  "name": "臺灣貢丸",
+  "text": "+$3 +5 臺灣貢丸",
+  "file": "crops/Q04-19.jpg",
+  "sheet": 5
+ },
+ {
+  "n": 42,
+  "id": "Q04",
+  "i": 21,
+  "name": "炸醬",
+  "text": "香甜 炸酱 鱼皮胶 墨鱼丸",
+  "file": "crops/Q04-21.jpg",
+  "sheet": 5
+ },
+ {
+  "n": 43,
+  "id": "Q04",
+  "i": 24,
+  "name": "腐竹",
+  "text": "8 腐竹 +$3",
+  "file": "crops/Q04-24.jpg",
+  "sheet": 5
+ },
+ {
+  "n": 44,
+  "id": "Q04",
+  "i": 26,
+  "name": "鴨腎",
+  "text": "鸭肾 Pork 肚 雞中 Pig Skins 子丸",
+  "file": "crops/Q04-26.jpg",
+  "sheet": 5
+ },
+ {
+  "n": 45,
+  "id": "Q04",
+  "i": 27,
+  "name": "豬潤",
+  "text": "猪润 睹皮",
+  "file": "crops/Q04-27.jpg",
+  "sheet": 5
+ },
+ {
+  "n": 46,
+  "id": "Q04",
+  "i": 30,
+  "name": "豬皮",
+  "text": "猪潤 猪皮",
+  "file": "crops/Q04-30.jpg",
+  "sheet": 5
+ },
+ {
+  "n": 47,
+  "id": "Q04",
+  "i": 32,
+  "name": "油菜",
+  "text": "油菜 芝士腸 秀珍菇 黑木耳",
+  "file": "crops/Q04-32.jpg",
+  "sheet": 5
+ },
+ {
+  "n": 48,
+  "id": "Q04",
+  "i": 33,
+  "name": "豬紅",
+  "text": "猪红 冬菇 Black Fungus/",
+  "file": "crops/Q04-33.jpg",
+  "sheet": 5
+ },
+ {
+  "n": 49,
+  "id": "Q04",
+  "i": 35,
+  "name": "冬菇",
+  "text": "猪红 冬菇 Black Fungus/",
+  "file": "crops/Q04-35.jpg",
+  "sheet": 5
+ },
+ {
+  "n": 50,
+  "id": "Q04",
+  "i": 39,
+  "name": "紫菜",
+  "text": "大腸 紫菜 Salt Brown Enokitake Fried Bean",
+  "file": "crops/Q04-39.jpg",
+  "sheet": 5
+ },
+ {
+  "n": 51,
+  "id": "Q04",
+  "i": 40,
+  "name": "滷水蛋",
+  "text": "+52 卤水蛋 金菇",
+  "file": "crops/Q04-40.jpg",
+  "sheet": 6
+ },
+ {
+  "n": 52,
+  "id": "Q04",
+  "i": 41,
+  "name": "金菇",
+  "text": "+52 卤水蛋 金菇",
+  "file": "crops/Q04-41.jpg",
+  "sheet": 6
+ },
+ {
+  "n": 53,
+  "id": "Q04",
+  "i": 43,
+  "name": "海鮮",
+  "text": "+2 海鲜 +52 +53 +$2",
+  "file": "crops/Q04-43.jpg",
+  "sheet": 6
+ },
+ {
+  "n": 54,
+  "id": "Q04",
+  "i": 44,
+  "name": "魚卷",
+  "text": "牛展 Fried 鱼卷 無踢骨 尤鱼 金奖腩肉",
+  "file": "crops/Q04-44.jpg",
+  "sheet": 6
+ },
+ {
+  "n": 55,
+  "id": "Q04",
+  "i": 47,
+  "name": "鹵水蛋",
+  "text": "+52 卤水蛋 金菇",
+  "file": "crops/Q04-47.jpg",
+  "sheet": 6
+ }
+]
