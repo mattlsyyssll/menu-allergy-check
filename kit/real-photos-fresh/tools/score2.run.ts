@@ -2,9 +2,9 @@
 // Files are {id:{dishes:[...]}}; several files for one name are concatenated in order, then (mode local*) de-duplicated with the app's localClean (src/localStep.ts).
 // mode with 'strip': a trailing run of slash-separated short options after a space is cut from every name (one general rule, see STRIP).
 import fs from 'node:fs'; import path from 'node:path'; import { it } from 'vitest';
-import { matchDishes, readRates, type Keys, type RunCase } from '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/app/scripts/real-score';
-import { localClean, sameDishLocal } from '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/app/src/localStep';
-const KIT = '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit';
+import { matchDishes, readRates, type Keys, type RunCase } from '<repo>/app/scripts/real-score';
+import { localClean, sameDishLocal } from '<repo>/app/src/localStep';
+const KIT = '<repo>/kit';
 const keyFile: Record<string, string> = { dev: 'real-photos/keys.json', fresh: 'real-photos-fresh/keys-reconciled.json', fresh2: 'real-photos-fresh2/keys.json', fresh3: 'real-photos-fresh3/keys.json' };
 const langOf = (l: string) => (l.startsWith('zh') ? 'zh' : l.split('+')[0]);
 // STRIP: a space, then two or more options of at most 6 characters each joined by / or ／, at the end of the name ("飯／意粉", "small/large")

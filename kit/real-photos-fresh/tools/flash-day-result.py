@@ -1,6 +1,6 @@
 # OR18: after flash-day.sh: flash vs lite on G01-G12 (frozen keys) and on F02 F06 F09 F12 (keys-reconciled). Writes runs/FLASH-DAY2-RESULT.md.
 import json
-K = '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit/'
+K = '<repo>/kit/'
 def load(p):
     try: return json.load(open(p))
     except Exception: return {}

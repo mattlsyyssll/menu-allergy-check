@@ -1,0 +1,37 @@
+rules_version = '2';
+
+// The shared public table of dish recipes (src/sharedRules.ts). Published in the Firebase console 2026-11-29.
+//
+// publicRecipes/{dishKey}
+//   read   : anyone can read one document by its key (no listing, so the table cannot be walked in one call).
+//   create : once per key, with exactly the fields below and the size limits below. The key is the normalised dish name.
+//   update, delete : never.
+//   everything else in the database: closed.
+// The document holds a public recipe for a dish name. It never holds an allergy list, a photo, menu text or a person.
+//
+// App Check: Firestore rules cannot test the App Check token. Requests from apps without a valid token are refused by the
+// App Check "Enforce" switch for Cloud Firestore (Firebase console > App Check > APIs > Cloud Firestore), which is a step for the
+// main session, not part of this file.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /publicRecipes/{dishKey} {
+      allow get: if true;
+      allow list: if false;
+      allow create: if dishKey.size() >= 1 && dishKey.size() <= 100
+        && request.resource.data.keys().hasOnly(['dishKey', 'name', 'confident', 'recipeJson', 'model', 'promptHash', 'version', 'createdAt'])
+        && request.resource.data.keys().hasAll(['dishKey', 'name', 'confident', 'recipeJson', 'model', 'promptHash', 'version', 'createdAt'])
+        && request.resource.data.dishKey == dishKey
+        && request.resource.data.name is string && request.resource.data.name.size() <= 100
+        && request.resource.data.confident == true
+        && request.resource.data.recipeJson is string && request.resource.data.recipeJson.size() >= 2 && request.resource.data.recipeJson.size() <= 6000
+        && request.resource.data.model is string && request.resource.data.model.size() <= 60
+        && request.resource.data.promptHash is string && request.resource.data.promptHash.size() >= 8 && request.resource.data.promptHash.size() <= 64
+        && request.resource.data.version == 1
+        && request.resource.data.createdAt == request.time;
+      allow update, delete: if false;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

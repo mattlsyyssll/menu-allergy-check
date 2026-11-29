@@ -1,0 +1,60 @@
+{
+  "parameters": {
+    "recipe_model": {
+      "defaultValue": {
+        "value": "gemini-3.5-flash-lite"
+      },
+      "valueType": "STRING",
+      "description": "Cloud model for the dish-names-only recipe lookup. Must start with gemini-."
+    },
+    "recipe_cache_enabled": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "valueType": "BOOLEAN",
+      "description": "Public recipe cache on the device: true = on, false = off (every dish name is looked up again)."
+    },
+    "notice_ratio": {
+      "defaultValue": {
+        "value": "1.4"
+      },
+      "valueType": "NUMBER",
+      "description": "Threshold of the 'Some dishes may not have been read' notice: text lines in the photo per line the read explains. Between 1 and 3."
+    },
+    "cloud_read_enabled": {
+      "defaultValue": {
+        "value": "false"
+      },
+      "valueType": "BOOLEAN",
+      "description": "OR11: true = show the button \"Read with the cloud\" (the menu photo, and only the photo, is sent to the cloud model when the parent taps it). false = no button, the photo never leaves the device. Keep false until the owner decides."
+    },
+    "private_read_mode": {
+      "defaultValue": {
+        "value": "off"
+      },
+      "valueType": "STRING",
+      "description": "OR13: how the menu photo is read so that the photo never leaves the device. off = the on-device model reads the photo (as before). ocr = text recognised on this device, split into dishes on this device, nothing sent. ocr_text_cloud = text recognised on this device is sent WITHOUT the photo to the cloud model to find the dish names. blur_image_text_cloud (OR14) = the same recognised text AND the photo with the people in it blurred on this device are sent once to the cloud model; the allergy list, name and staff answers are never sent. Keep off until the owner decides."
+    },
+    "private_read_model": {
+      "defaultValue": {
+        "value": ""
+      },
+      "valueType": "STRING",
+      "description": "OR14: the cloud model that reads the blurred photo plus text in private_read_mode blur_image_text_cloud. Empty = the same model as recipe_model. Measured held-out: gemini-3.5-flash-lite 83.7%, gemini-3.5-flash 91.8% (flash costs about 10 times more per menu and has 20 free requests a day). Keep empty until the owner decides."
+    },
+    "private_read_escalate": {
+      "defaultValue": {
+        "value": "false"
+      },
+      "valueType": "BOOLEAN",
+      "description": "OR15: only in private_read_mode blur_image_text_cloud. true = when the first read (private_read_model, small and cheap) looks incomplete (fewer than 9.5 dishes per 1000 characters of recognised text, fewer than 3 dishes, or an error), the SAME blurred photo and text are sent a second time to gemini-3.5-flash. false (default) = one read only. Keep false until the owner decides."
+    },
+    "private_read_prompt": {
+      "defaultValue": {
+        "value": "v1"
+      },
+      "valueType": "STRING",
+      "description": "OR18: only in private_read_mode blur_image_text_cloud. v1 (default) = one request (blurred photo + recognised text). v2 = a second request with the SAME blurred photo and no text is sent at the same time, and the two answers are merged. Measured on 38 photos: 88.7% -> 91.7% of dishes read, about US$0.003 -> 0.006 per menu. Keep v1 until the owner decides."
+    }
+  }
+}

@@ -8,9 +8,9 @@ import path from 'node:path';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 
 /** Exactly these URLs are served. Set 1: menus + profiles + heldout.json. Set 2 (M25-M32) set 3 (M33-M40) set 4 (M41-M48) and set 5 (M49-M56): menus + profiles.json + heldout.json. */
-export const ALLOWED = /^\/kit\/(menus\/M\d\d\.png|profiles\.json|heldout\.json|set2\/menus\/M(?:2[5-9]|3[0-2])\.png|set2\/profiles\.json|set2\/heldout\.json|set3\/menus\/M(?:3[3-9]|40)\.png|set3\/profiles\.json|set3\/heldout\.json|set4\/menus\/M4[1-8]\.png|set4\/profiles\.json|set4\/heldout\.json|set5\/menus\/M(?:49|5[0-6])\.png|set5\/profiles\.json|set5\/heldout\.json)$/;
+export const ALLOWED = /^\/kit\/(menus\/M\d\d\.png|profiles\.json|heldout\.json|set2\/menus\/M(?:2[5-9]|3[0-2])\.png|set2\/profiles\.json|set2\/heldout\.json|set3\/menus\/M(?:3[3-9]|40)\.png|set3\/profiles\.json|set3\/heldout\.json|set4\/menus\/M4[1-8]\.png|set4\/profiles\.json|set4\/heldout\.json|set5\/menus\/M(?:49|5[0-6])\.png|set5\/profiles\.json|set5\/heldout\.json|real\/menus\/R\d\d\.jpg|realho\/menus\/H\d\d\.jpg)$/;
 /** Where each allowed URL lives under the kit folder. */
-export const KIT_PATH_OF = (url: string) => url.slice('/kit/'.length).replace(/^set2\//, 'heldout-set-2/').replace(/^set3\//, 'heldout-set-3/').replace(/^set4\//, 'heldout-set-4/').replace(/^set5\//, 'heldout-set-5/');
+export const KIT_PATH_OF = (url: string) => url.slice('/kit/'.length).replace(/^set2\//, 'heldout-set-2/').replace(/^set3\//, 'heldout-set-3/').replace(/^set4\//, 'heldout-set-4/').replace(/^set5\//, 'heldout-set-5/').replace(/^real\//, 'real-photos/').replace(/^realho\//, 'real-photos-heldout/');
 
 export const MAX_SAVE_BYTES = 100 * 1024 * 1024;
 
@@ -73,7 +73,7 @@ export function kitMiddleware(kitDir: string) {
     if (!ALLOWED.test(url)) return next();
     const file = path.join(kitDir, KIT_PATH_OF(url));
     if (!file.startsWith(kitDir + path.sep) || !fs.existsSync(file)) return send(res, 404, 'not found');
-    res.setHeader('Content-Type', file.endsWith('.png') ? 'image/png' : 'application/json');
+    res.setHeader('Content-Type', file.endsWith('.png') ? 'image/png' : file.endsWith('.jpg') ? 'image/jpeg' : 'application/json');
     res.setHeader('Cache-Control', 'no-store');
     fs.createReadStream(file).pipe(res);
   };

@@ -1,6 +1,6 @@
 # OR15: the chosen route on the fresh set = lite read; the photos that the rule escalates take the flash read instead. Writes runs/route-fresh.json (for the scorer) and runs/route-fresh-summary.json.
 import json, sys
-R = '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit/real-photos-fresh/runs/'
+R = '<repo>/kit/real-photos-fresh/runs/'
 O = json.load(open(R + 'ocr-fresh.json')); L = json.load(open(R + 'lite-fresh.json'))
 try: F = json.load(open(R + 'flash-fresh.json'))
 except Exception: F = {}

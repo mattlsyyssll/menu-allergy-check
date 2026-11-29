@@ -1,6 +1,6 @@
 # OR18: score candidate combinations on the three used sets (R dev, F reconciled keys, G) and pool. usage: python3 -I v2-score.py [P]  (P = also score set 3 for the chosen candidates given via env CAND)
 import json, os, subprocess, sys, re
-K = '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit/'
+K = '<repo>/kit/'
 O = K + 'real-photos-fresh2/tools/v2runs/'
 APP = K + '../app'
 orig = {'R': K + 'real-photos-fresh/runs/l5-dev.json', 'F': K + 'real-photos-fresh/runs/lite-fresh.json', 'G': K + 'real-photos-fresh2/runs/lite-fresh2.json'}
@@ -30,7 +30,7 @@ for s in sets:
         ok[c] = fs_
         for m in MODES: specs.append(f"{c.replace('+','_')}__{m or 'raw'}={'+'.join(fs_)}={setname[s]}={m}")
     out = (PR if s == 'P' else O) + f'score-{s}.json'
-    env = dict(os.environ, PV_FILES=','.join(specs), PV_OUT=out, PATH='/Users/matthewlee/.nvm/versions/node/v22.23.4/bin:' + os.environ['PATH'])
+    env = dict(os.environ, PV_FILES=','.join(specs), PV_OUT=out, PATH='<local>' + os.environ['PATH'])
     r = subprocess.run(['npx', 'vitest', 'run', '--config', '../kit/real-photos-fresh/tools/vitest2.config.ts', 'score2'], cwd=APP, env=env, capture_output=True, text=True)
     if not os.path.exists(out): print(r.stdout[-1500:], r.stderr[-1500:]); continue
     d = json.load(open(out))

@@ -1,5 +1,5 @@
 import json,re,sys
-R='/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit/real-photos-private/runs/'
+R='<repo>/kit/real-photos-private/runs/'
 def cost(u,m):
     pi,po=(0.30,2.50) if m=='lite' else (1.50,9.0)
     return (u.get('promptTokenCount',0)*pi+(u.get('candidatesTokenCount',0)+u.get('thoughtsTokenCount',0))*po)/1e6

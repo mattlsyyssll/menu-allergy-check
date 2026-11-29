@@ -1,11 +1,11 @@
 // OR13 scorer: PV_FILES=name=path=set[=mode],... PV_OUT=file.json  (run from app/: npx vitest run --config ../kit/real-photos-private/tools/vitest.config.ts score)
 // path = JSON {id:{text?:string, dishes?:string[], lang?, ms?}}; mode 'text' (default when text exists) parses text with the app's src/menuText.ts parser; 'names' uses dishes as given.
 import fs from 'node:fs'; import path from 'node:path'; import { it } from 'vitest';
-import { matchDishes, readRates, type Keys, type RunCase } from '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit/../app/scripts/real-score';
-import { parseMenuText } from '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit/../app/src/menuText';
-import { cleanOcrText } from '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit/../app/src/privateRead';
-import { localClean } from '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit/../app/src/localStep';
-const KIT = '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit';
+import { matchDishes, readRates, type Keys, type RunCase } from '<repo>/kit/../app/scripts/real-score';
+import { parseMenuText } from '<repo>/kit/../app/src/menuText';
+import { cleanOcrText } from '<repo>/kit/../app/src/privateRead';
+import { localClean } from '<repo>/kit/../app/src/localStep';
+const KIT = '<repo>/kit';
 const keysOf = { dev: JSON.parse(fs.readFileSync(path.join(KIT, 'real-photos/keys.json'), 'utf8')) as Keys, held: JSON.parse(fs.readFileSync(path.join(KIT, 'real-photos-heldout/keys.json'), 'utf8')) as Keys, fresh: JSON.parse(fs.readFileSync(path.join(KIT, 'real-photos-fresh2/' + (process.env.PV_KEYS ?? 'keys.json')), 'utf8')) as Keys };
 const langOf = (l: string) => (l.startsWith('zh') ? 'zh' : l.split('+')[0]);
 it('score', () => {

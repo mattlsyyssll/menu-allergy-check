@@ -9,12 +9,18 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "vitest run"
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "vectors:regen": "VECTORS_REGEN=1 vitest run tests/vectors/regen.test.ts",
+    "fetch-assets": "node scripts/fetch-ocr-assets.mjs"
   },
   "dependencies": {
     "firebase": "^13.3.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "fake-indexeddb": "^6.2.8",
+    "happy-dom": "^21.0.4",
     "typescript": "^7.0.2",
     "vite": "^8.3.8",
     "vitest": "^5.1.0"

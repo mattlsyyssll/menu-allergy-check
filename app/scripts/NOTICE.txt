@@ -1,0 +1,19 @@
+Upstream sources and licences of the files that `npm run fetch-assets` downloads into app/public/ocr/
+(the same files the live site serves; each is checked against a pinned SHA-256 in fetch-ocr-assets.mjs).
+
+ocr-engine.js
+  Built by us from @gutenye/ocr-browser 1.4.9 (MIT), @gutenye/ocr-common (MIT), onnxruntime-web 1.x (MIT),
+  @techstark/opencv-js (Apache-2.0) and js-clipper (Boost Software License), plus our own code for the person and face blur
+  and for line positions (kit/ocr-cache/bundle in the build folder).
+det.onnx, rec.onnx, keys.txt
+  PaddleOCR PP-OCRv4 text detection and recognition models and character list (Apache-2.0), as shipped in
+  @gutenye/ocr-models 1.4.2 (MIT) on the npm registry.
+ort-wasm-simd-threaded.mjs, ort-wasm-simd-threaded.wasm, ort-wasm-simd-threaded.jsep.mjs, ort-wasm-simd-threaded.jsep.wasm
+  ONNX Runtime Web runtime files (MIT), copied from the onnxruntime-web package (dist folder).
+yunet.onnx
+  YuNet face detector (MIT), from the OpenCV Zoo face_detection_yunet model.
+yolox_s.onnx
+  YOLOX-s person detector. The YOLOX project (Megvii) is Apache-2.0. Unverified: the exact download address of this ONNX file
+  was not recorded in the build notes.
+NOTICE.txt
+  The notice file the live site serves next to these files.

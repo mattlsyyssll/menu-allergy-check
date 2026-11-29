@@ -2,71 +2,211 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Menu allergy check for a parent</title>
-    <meta name="description" content="Photograph a menu. Your child's allergy list stays on this device. Each dish is marked No listed allergen found, Ask the kitchen or Avoid." />
+    <meta name="description" content="Photograph a menu. Your child's allergy list stays on this device. Each dish is marked No listed allergen found, Ask the kitchen or Avoid. Then show the waiter card in the menu's language." />
+    <meta name="theme-color" content="#2456d6" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
     <header class="top">
       <h1>Menu allergy check</h1>
       <p class="sub">Photograph a menu. Your allergy list never leaves this device.</p>
+      <p class="setup"><strong>Supported setup:</strong> a modern browser on a computer or phone. Faces and people are blurred on this device before the photo is sent, and text found on them is removed. If the blur cannot run, nothing is sent. The blur can miss a person it does not detect. Then a cloud model reads the dish names. Your allergy list stays here. With no internet, desktop Chrome with the built-in Gemini Nano model reads the menu on this device. Tested in desktop Chrome and in a phone-size browser window; not yet on a physical phone.</p>
       <div class="chips" id="chips" aria-live="polite"></div>
+      <label class="largeToggle"><input id="largeText" type="checkbox" /> Large text</label>
+      <nav class="stepper" id="stepper" aria-label="Steps">
+        <ol id="stepList"></ol>
+        <div class="bar" aria-hidden="true"><div id="stepFill"></div></div>
+        <p class="stepLabel" id="stepLabel" aria-live="polite"></p>
+      </nav>
     </header>
 
     <main>
-      <section class="card" aria-labelledby="s1">
+      <section class="card rec" id="recBanner" aria-live="polite" hidden></section>
+
+      <section class="card" data-step="1" aria-labelledby="s1">
         <h2 id="s1"><span class="n">1</span> Allergy list <small>saved only in this browser</small></h2>
+        <p class="now">Now: tick what your child must avoid. It saves as you tick. Then press Next.</p>
+        <div class="kids">
+          <label class="row">Child
+            <select id="child"></select>
+          </label>
+          <label class="row">Name (only you see it)
+            <input id="childName" type="text" maxlength="30" autocomplete="off" />
+          </label>
+        </div>
+        <div class="actions">
+          <button id="addChild" class="btn ghost" type="button">Add another child</button>
+          <button id="removeChild" class="btn ghost" type="button">Remove this child</button>
+        </div>
         <div class="allergens" id="allergens"></div>
         <label class="row">Also avoid (comma separated)
           <input id="custom" type="text" placeholder="e.g. kiwi, mustard" autocomplete="off" />
         </label>
-        <label class="row">My language (for the waiter question)
-          <select id="parentLang"></select>
-        </label>
         <p class="hint" id="saved"></p>
+        <div class="visits" id="visitsBox">
+          <h3>Past visits <small>saved only in this browser</small></h3>
+          <p class="hint" id="visitsHint">No saved visit yet. After a check, step 4 has "Save this visit".</p>
+          <ul class="visitList" id="visitList"></ul>
+          <div class="visitView" id="visitView" tabindex="-1" hidden></div>
+        </div>
+        <div class="nav">
+          <button id="goCard" class="btn ghost" type="button">Show the waiter card now (no menu needed)</button>
+          <button id="next1" class="btn primary" type="button">Next: menu photo</button>
+        </div>
       </section>
 
-      <section class="card" aria-labelledby="s2">
+      <section class="card" data-step="2" aria-labelledby="s2">
         <h2 id="s2"><span class="n">2</span> Menu photo</h2>
+        <p class="now">Now: take or choose a photo of the menu, then press "Check this menu". No phone model? Type or paste the menu below, or open the recorded run.</p>
+        <label class="row">Restaurant (optional)
+          <input id="restaurant" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Lotus Kitchen" />
+        </label>
+        <p class="hint">Only used on this device, to match this menu with your saved visits to the same place. Never sent.</p>
         <div class="actions">
           <label class="btn">Take or choose a photo
             <input id="photo" type="file" accept="image/jpeg,image/png,image/*" capture="environment" hidden />
           </label>
           <button id="sample" class="btn ghost" type="button">Try a sample menu</button>
+          <button id="recordedBtn" class="btn ghost" type="button">See a recorded real run (no model needed)</button>
+          <button id="recordedRealBtn" class="btn ghost" type="button">See a recorded run on a real photo (no model needed)</button>
+        </div>
+        <p class="hint">A live check works in a modern browser: people in the photo are blurred on this device before the menu is read. The first recorded run replays one stored real run on a test menu photo; the second replays one on a real photograph (licence and author named on screen). Both are labelled as recordings.</p>
+        <div class="photoWarn" id="photoWarn" role="alert" hidden>
+          <p id="photoWarnLine"></p>
+          <p class="hint">This check ran on this device. No model read the photo and nothing was sent.</p>
+          <div class="actions">
+            <button id="photoRetake" class="btn primary" type="button">Retake</button>
+            <button id="photoUse" class="btn ghost" type="button">Use it anyway</button>
+          </div>
         </div>
         <img id="preview" alt="Menu photo preview" hidden />
         <button id="run" class="btn primary" type="button" disabled>Check this menu</button>
         <p class="hint" id="runHint"></p>
+        <div class="textRoute" id="textRoute">
+          <h3>Or type or paste the menu <span class="tag">second way in</span></h3>
+          <p class="hint">This is a second way to give the app a menu. It works in any phone browser and needs no on-device model. The photo route above is unchanged. Type dish names, one per line, or paste the menu text copied from the restaurant's website. This device splits the text into dishes with plain rules; no model reads it. Then the same steps run: dish names only go to the cloud for typical recipes (the recipe cache on this device answers dishes it already has), and the labels and the kitchen questions are made on this device from your list.</p>
+          <label class="row" for="menuText">Menu text
+            <textarea id="menuText" rows="7" maxlength="8000" autocomplete="off" spellcheck="false" placeholder="Pad Thai&#10;Green curry - coconut milk, chicken, basil&#10;Mango sticky rice 8.50"></textarea>
+          </label>
+          <p class="hint" id="textHint" aria-live="polite"></p>
+          <button id="runText" class="btn primary" type="button" disabled>Check this typed menu</button>
+        </div>
+        <p class="hint stale" id="staleNote" hidden></p>
+        <div class="nav"><button class="btn ghost back" type="button" data-back="1">Back</button></div>
+      </section>
+
+      <section class="card" id="resultsCard" data-step="3" aria-labelledby="s3" hidden>
+        <h2 id="s3"><span class="n">3</span> Dishes</h2>
+        <p class="hint" id="inputNote" hidden></p>
+        <p class="hint" id="cropNote" role="status" aria-live="polite" hidden></p>
+        <p class="now" id="nowResult">Now: wait for the marks. When they are done, check each "Ask the kitchen" and "Avoid" dish (press "Talk to the kitchen about this dish" for a question to ask and a place to note what the staff say), then press Next.</p>
         <div class="progress" id="progress" hidden>
           <div class="bar"><div id="barFill"></div></div>
           <p id="progressText"></p>
         </div>
-      </section>
-
-      <section class="card" id="resultsCard" aria-labelledby="s3" hidden>
-        <h2 id="s3"><span class="n">3</span> Dishes</h2>
         <p class="hint">Marks come from the menu text and a built-in list of hidden sources. They are not a guarantee. Always ask the kitchen when in doubt.</p>
+        <div class="unread" id="unreadNotice" role="status" hidden>
+          <p class="unreadHead" id="unreadHead"></p>
+          <p class="hint" id="unreadWhy"></p>
+          <button id="readAgain" class="btn" type="button">Read again</button>
+        </div>
         <ul class="dishes" id="dishes"></ul>
+        <div class="nav">
+          <button class="btn ghost back" type="button" data-back="2">Back</button>
+          <button id="next3" class="btn primary" type="button" disabled>Next: ask the waiter</button>
+        </div>
       </section>
 
-      <section class="card" id="waiterCard" aria-labelledby="s4" hidden>
-        <h2 id="s4"><span class="n">4</span> Question for the waiter</h2>
-        <label class="row">Menu language
-          <select id="menuLang"></select>
-        </label>
+      <section class="card" id="summaryCard" data-step="4" aria-labelledby="sSum" hidden>
+        <h2 id="sSum"><span class="n" aria-hidden="true">&#10003;</span> Your check for this meal</h2>
+        <p class="now noprint" id="summaryIntro"></p>
+        <ul class="sumList" id="summaryList"></ul>
+        <div class="actions noprint">
+          <button id="summarySend" class="btn primary" type="button" aria-label="Send this check to the other parent">Send to the other parent</button>
+          <button id="summarySave" class="btn ghost" type="button" aria-label="Save this visit on this device">Save this visit</button>
+        </div>
+        <p class="hint noprint" id="summaryNote" aria-live="polite"></p>
+      </section>
+
+      <section class="card" id="waiterCard" data-step="4" aria-labelledby="s4">
+        <h2 id="s4"><span class="n">4</span> <span id="cardTitle">Ask the waiter</span></h2>
+        <p class="now noprint" id="cardDone"></p>
+        <p class="hint noprint" id="cardHint"></p>
+        <div class="two noprint">
+          <label class="row">Menu language (the card for the waiter)
+            <select id="menuLang"></select>
+          </label>
+          <label class="row">My language
+            <select id="parentLang"></select>
+          </label>
+        </div>
         <div id="waiter"></div>
+        <div class="actions noprint">
+          <button id="cardFull" class="btn primary" type="button">Show full screen</button>
+          <button id="cardPrint" class="btn ghost" type="button">Print</button>
+          <button id="cardSave" class="btn ghost" type="button">Save as a file</button>
+          <button id="cardCopy" class="btn ghost" type="button">Copy</button>
+          <button id="cardShare" class="btn ghost" type="button">Send to the other parent</button>
+          <button id="cardSpeak" class="btn ghost" type="button" hidden>Read aloud</button>
+        </div>
+        <p class="hint noprint" id="shareNote" aria-live="polite"></p>
+        <div class="visitSave noprint" id="visitSave" hidden>
+          <h3>Keep this visit</h3>
+          <label class="row">Restaurant (optional)
+            <input id="visitName" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Lotus Kitchen" />
+          </label>
+          <button id="visitSaveBtn" class="btn ghost" type="button">Save this visit</button>
+          <p class="hint" id="visitSaved" aria-live="polite">Saved on this device only: the restaurant name, the date, each dish with its mark and what the staff said. Not your allergy list. Never sent.</p>
+        </div>
+        <div class="nav noprint">
+          <button class="btn ghost back" type="button" data-back="3">Back</button>
+          <button id="another" class="btn ghost" type="button">Check another menu</button>
+        </div>
+        <button id="cardClose" class="btn primary closeFull" type="button">Close full screen</button>
       </section>
 
-      <section class="card" aria-labelledby="s5">
+      <section class="card always" aria-labelledby="s5">
         <h2 id="s5">What left this device</h2>
         <div id="leftPanel"></div>
+      </section>
+
+      <section class="card always" aria-labelledby="s6">
+        <h2 id="s6">Phone, install and no network</h2>
+        <p class="hint" id="installNote"></p>
+        <table class="avail">
+          <thead><tr><th>What you do</th><th>Phone today</th><th>Desktop Chrome with Gemini Nano</th><th>No network</th></tr></thead>
+          <tbody>
+            <tr><td>Save lists for more than one child</td><td>Works</td><td>Works</td><td>Works</td></tr>
+            <tr><td>Save a visit, open it later, see "Last time" next to a dish (kept on this device)</td><td>Works</td><td>Works</td><td>Works</td></tr>
+            <tr><td>Send the card and questions to the other parent (share sheet, or copy)</td><td>Works</td><td>Works (copy where the browser has no share sheet)</td><td>Works</td></tr>
+            <tr><td>Show, print or save the waiter card (7 languages)</td><td>Works</td><td>Works</td><td>Works</td></tr>
+            <tr><td>Open the recorded real run</td><td>Works</td><td>Works</td><td>Works</td></tr>
+            <tr><td>Type or paste a menu (second way in, no model needed)</td><td>Works</td><td>Works</td><td>Works for dishes with printed ingredients or a saved recipe; the others get "Ask the kitchen"</td></tr>
+            <tr><td>Read a menu photo</td><td>Works: people are blurred on the phone, then the cloud reads the menu</td><td>Works</td><td>Works if the model is already on the device</td></tr>
+            <tr><td>Look up typical recipes (dish names go to the cloud; saved recipes stay on this device)</td><td>Works on a typed or pasted menu</td><td>Works</td><td>Saved recipes still work. Others need the network (or the on-device model): dishes with no recipe and no printed ingredients get "Ask the kitchen"</td></tr>
+          </tbody>
+        </table>
+        <p class="hint">You stay in control: every step has Back, nothing is sent to the cloud until you press "Check this menu", and the button below erases everything this app saved on this device, including the saved recipes and the saved visits.</p>
+        <button id="eraseAll" class="btn ghost" type="button">Erase everything saved on this device</button>
+        <p class="hint">Install: use the browser menu, "Install app" in Chrome or "Add to Home Screen" on a phone. The first visit needs the network; after that the app opens without it.</p>
       </section>
     </main>
 
     <footer>
-      <p>Open source (MIT). Built with Firebase AI Logic hybrid inference: Chrome's built-in model on the device, a Gemini model in the cloud that gets dish names only, to look up typical recipes.</p>
+      <p>Open source (MIT). Built with Firebase AI Logic hybrid inference: Chrome's built-in model on the device, a Gemini model in the cloud that gets dish names only, to look up typical recipes (Firebase Remote Config for app settings).</p>
     </footer>
+    <div class="qFull" id="qFull" role="dialog" aria-modal="true" aria-label="Question for the waiter" hidden>
+      <p class="hint" id="qFullDish"></p>
+      <p class="qFullMenu" id="qFullMenu"></p>
+      <p class="qFullParent" id="qFullParent" hidden></p>
+      <div id="qFullAnswers"></div>
+      <button id="qFullClose" class="btn primary" type="button" aria-label="Close the full screen question">Close full screen</button>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

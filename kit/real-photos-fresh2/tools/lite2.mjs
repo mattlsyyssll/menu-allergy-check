@@ -2,8 +2,8 @@
 // variants: v1 (unchanged route, rerun for noise) | p1 (v1 + prompt rules) | img1 (image only, rules) | ocr1 (OCR text only, rules) | half1 (two halves of the 2560 px photo, each with the OCR lines, rules)
 // Same endpoint, model gemini-3.5-flash-lite, same schema and settings handling as cloud2.mjs (settings read from app/.env.local, never printed).
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module';
-const require = createRequire('/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit/ocr-cache/package.json'); const sharp = require('sharp');
-const APP = '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/app';
+const require = createRequire('<repo>/kit/ocr-cache/package.json'); const sharp = require('sharp');
+const APP = '<repo>/app';
 const [VARIANT, outFile, input, ocrFile, only] = process.argv.slice(2); const MODEL = 'gemini-3.5-flash-lite';
 const env = {};
 for (const f of ['.env.local', '.env.development.local']) { const p = path.join(APP, f); if (!fs.existsSync(p)) continue; for (const l of fs.readFileSync(p, 'utf8').split('\n')) { const m = l.match(/^([A-Z_0-9]+)=(.*)$/); if (m) env[m[1]] = m[2].replace(/^["']|["']$/g, ''); } }

@@ -1,7 +1,7 @@
 // OR13 cloud step (R2 text-only, R3 redacted image). Same Firebase AI Logic REST endpoint and App Check debug token as OR9 (kit/real-photos-cloud/tools/cloudread.run.ts); settings read from app/.env.local, never printed.
 // OR14 variant: mode 'both' = person-blurred image + on-device OCR lines in ONE request. usage: node cloud2.mjs <both|image> <model> <outname> <image-dir> <out-json> <ocr-json|-> [ids]. PROMPT=e1|lite (default e1).
 import fs from 'node:fs'; import path from 'node:path';
-const APP = '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit/../app';
+const APP = '<repo>/kit/../app';
 const [mode, MODEL, name, input, outFile, ocrFile, only] = process.argv.slice(2);
 const env = {};
 for (const f of ['.env.local', '.env.development.local']) { const p = path.join(APP, f); if (!fs.existsSync(p)) continue; for (const l of fs.readFileSync(p, 'utf8').split('\n')) { const m = l.match(/^([A-Z_0-9]+)=(.*)$/); if (m) env[m[1]] = m[2].replace(/^["']|["']$/g, ''); } }

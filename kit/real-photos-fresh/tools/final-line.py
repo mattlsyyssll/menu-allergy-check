@@ -2,7 +2,7 @@
 import json, sys
 sys.path.insert(0, '.')
 from ana import run, cost, R as PR
-FR = '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit/real-photos-fresh/runs/'
+FR = '<repo>/kit/real-photos-fresh/runs/'
 S = json.load(open(FR + 'score-route-fresh.json'))['route']; Lt = json.load(open(FR + 'score-lite-fresh.json'))['lite']; Sm = json.load(open(FR + 'route-fresh-summary.json'))
 rows = run('dev', 'e1b-dev.json', 'e3b-dev.json', 'score-e1b-dev.json', 'score-e3b-dev.json', 'ocr-e1-dev.json')
 O = json.load(open(PR + 'ocr-e1-dev.json'))

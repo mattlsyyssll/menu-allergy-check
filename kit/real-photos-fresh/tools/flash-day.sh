@@ -3,8 +3,8 @@
 #  (1) G01-G12 (set 2, frozen keys) with the v1 route's request (blurred 2560 px photo + device OCR lines, prompt v2) on gemini-3.5-flash;
 #  (2) F02 F06 F09 F12 (set 1, the k=9.5 escalation photos).
 # Safe to start any time and to run twice (existing results are kept; only missing photos are called). Needs no shell: nohup + the loop survives sleep (it re-reads the clock). Dry run: ./flash-day.sh --dry  (checks paths, no wait, no call).
-export PATH=/Users/matthewlee/.nvm/versions/node/v22.23.4/bin:$PATH
-B=/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit
+export PATH=<local>
+B=<repo>/kit
 F=$B/real-photos-fresh; G=$B/real-photos-fresh2
 GS="G01,G02,G03,G04,G05,G06,G07,G08,G09,G10,G11,G12"
 if [ "$1" = "--dry" ]; then

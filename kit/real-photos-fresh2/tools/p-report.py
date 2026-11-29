@@ -1,6 +1,6 @@
 # OR18: after the set 3 runs: P-RESULT.md and FINAL-LINE-OR18.txt in P/runs (or $PRUNS). Reads score-P.json (v2-score.py P), v1-P.json, img1-P.json.
 import json, os
-K = '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit/'
+K = '<repo>/kit/'
 PR = os.environ.get('PRUNS', K + 'real-photos-fresh3/runs/')
 keys = json.load(open(K + 'real-photos-fresh3/keys.json'))['menus']
 sc = json.load(open(PR + 'score-P.json'))

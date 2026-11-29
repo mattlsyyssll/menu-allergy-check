@@ -1,0 +1,1 @@
+Paths in these run scripts are written as <repo>/ (the root of this repository) and <scratch> (a temporary folder of the original run). Replace them with your own paths to re-run.

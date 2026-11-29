@@ -1,8 +1,8 @@
 // OR15: person (YOLOX-s) + face (YuNet, windows) blur of the 2560 px copy, using the SAME pure functions as the app (app/src/redact.ts).
 // usage: node faces2.mjs <dev|held|fresh> [faceConf]   -> prep/<set>-blur2-2560/*.jpg and prep/<set>-2560/*.jpg (fresh only), runs report faces-<set>.json
 import * as ort from 'onnxruntime-node'; import sharp from 'sharp'; import fs from 'node:fs'; import path from 'node:path';
-import { detectorInput, detectorSize, decodePersons, faceWindows, faceInput, decodeFaces, mergeFaces, blurBoxes, FACE_SIZE, DETECTOR_SIZE } from '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit/../app/src/redact.ts';
-const KIT = '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit'; const MOD = KIT + '/ocr-cache/models'; const GG = process.env.GDIR ?? '/Users/matthewlee/Documents/eiffel-tower/agentic-income/pilots/devpost/buildhybridai/build/kit/real-photos-fresh2'; const PREP = process.env.GPREP ?? (GG + '/prep');
+import { detectorInput, detectorSize, decodePersons, faceWindows, faceInput, decodeFaces, mergeFaces, blurBoxes, FACE_SIZE, DETECTOR_SIZE } from '<repo>/kit/../app/src/redact.ts';
+const KIT = '<repo>/kit'; const MOD = KIT + '/ocr-cache/models'; const GG = process.env.GDIR ?? '<repo>/kit/real-photos-fresh2'; const PREP = process.env.GPREP ?? (GG + '/prep');
 const [set, confArg] = process.argv.slice(2); const FC = Number(confArg || 0.6);
 const INDIR = process.env.GIN ?? (GG + '/menus');
 const yolo = await ort.InferenceSession.create(path.join(MOD, 'yolox_s.onnx'));
