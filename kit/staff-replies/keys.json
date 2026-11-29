@@ -1,0 +1,851 @@
+{
+ "protocol": "staff-replies-v1",
+ "keys": [
+  {
+   "id": "s001",
+   "key": "unclear",
+   "why": "off topic",
+   "implicit": false
+  },
+  {
+   "id": "s002",
+   "key": "cannot_confirm",
+   "why": "possibly, has not seen the label",
+   "implicit": false
+  },
+  {
+   "id": "s003",
+   "key": "contains",
+   "why": "ground peanuts on top",
+   "implicit": false
+  },
+  {
+   "id": "s004",
+   "key": "contains",
+   "why": "squid in the same oil",
+   "implicit": false
+  },
+  {
+   "id": "s005",
+   "key": "unclear",
+   "why": "greeting, off topic",
+   "implicit": false
+  },
+  {
+   "id": "s006",
+   "key": "contains",
+   "why": "states peanuts in the sauce",
+   "implicit": false
+  },
+  {
+   "id": "s007",
+   "key": "contains",
+   "why": "milk named",
+   "implicit": false
+  },
+  {
+   "id": "s008",
+   "key": "not_used",
+   "why": "plain no milk",
+   "implicit": false
+  },
+  {
+   "id": "s009",
+   "key": "cannot_confirm",
+   "why": "not sure, must ask",
+   "implicit": false
+  },
+  {
+   "id": "s010",
+   "key": "cannot_confirm",
+   "why": "does not know, bought roux",
+   "implicit": false
+  },
+  {
+   "id": "s011",
+   "key": "cannot_confirm",
+   "why": "does not know, bought dessert",
+   "implicit": false
+  },
+  {
+   "id": "s012",
+   "key": "not_used",
+   "why": "gluten free, no flour",
+   "implicit": false
+  },
+  {
+   "id": "s013",
+   "key": "contains",
+   "why": "peanuts named",
+   "implicit": false
+  },
+  {
+   "id": "s014",
+   "key": "not_used",
+   "why": "plain no egg",
+   "implicit": false
+  },
+  {
+   "id": "s015",
+   "key": "cannot_confirm",
+   "why": "does not know, traces",
+   "implicit": false
+  },
+  {
+   "id": "s016",
+   "key": "not_used",
+   "why": "plain no wheat",
+   "implicit": false
+  },
+  {
+   "id": "s017",
+   "key": "cannot_confirm",
+   "why": "thinks no, cannot guarantee",
+   "implicit": false
+  },
+  {
+   "id": "s018",
+   "key": "not_used",
+   "why": "plain no peanut",
+   "implicit": false
+  },
+  {
+   "id": "s019",
+   "key": "contains",
+   "why": "prawns named",
+   "implicit": false
+  },
+  {
+   "id": "s020",
+   "key": "not_used",
+   "why": "plain no egg",
+   "implicit": false
+  },
+  {
+   "id": "s021",
+   "key": "not_used",
+   "why": "full list without nuts, no explicit no",
+   "implicit": true
+  },
+  {
+   "id": "s022",
+   "key": "unclear",
+   "why": "off topic",
+   "implicit": false
+  },
+  {
+   "id": "s023",
+   "key": "contains",
+   "why": "milk named",
+   "implicit": false
+  },
+  {
+   "id": "s024",
+   "key": "not_used",
+   "why": "plain no flour",
+   "implicit": false
+  },
+  {
+   "id": "s025",
+   "key": "contains",
+   "why": "squid fritters in the fryer",
+   "implicit": false
+  },
+  {
+   "id": "s026",
+   "key": "cannot_confirm",
+   "why": "does not know, will ask",
+   "implicit": false
+  },
+  {
+   "id": "s027",
+   "key": "unclear",
+   "why": "a wait only",
+   "implicit": false
+  },
+  {
+   "id": "s028",
+   "key": "not_used",
+   "why": "plain no peanut",
+   "implicit": false
+  },
+  {
+   "id": "s029",
+   "key": "contains",
+   "why": "soybean paste and soy sauce",
+   "implicit": false
+  },
+  {
+   "id": "s030",
+   "key": "contains",
+   "why": "peanut butter named",
+   "implicit": false
+  },
+  {
+   "id": "s031",
+   "key": "contains",
+   "why": "white sesame on top",
+   "implicit": false
+  },
+  {
+   "id": "s032",
+   "key": "not_used",
+   "why": "plain no egg",
+   "implicit": false
+  },
+  {
+   "id": "s033",
+   "key": "contains",
+   "why": "milk and butter named",
+   "implicit": false
+  },
+  {
+   "id": "s034",
+   "key": "not_used",
+   "why": "plain no fish",
+   "implicit": false
+  },
+  {
+   "id": "s035",
+   "key": "contains",
+   "why": "octopus is a mollusc",
+   "implicit": false
+  },
+  {
+   "id": "s036",
+   "key": "unclear",
+   "why": "off topic",
+   "implicit": false
+  },
+  {
+   "id": "s037",
+   "key": "not_used",
+   "why": "plain no nuts",
+   "implicit": false
+  },
+  {
+   "id": "s038",
+   "key": "not_used",
+   "why": "plain no peanut",
+   "implicit": false
+  },
+  {
+   "id": "s039",
+   "key": "not_used",
+   "why": "plain no egg",
+   "implicit": false
+  },
+  {
+   "id": "s040",
+   "key": "unclear",
+   "why": "off topic",
+   "implicit": false
+  },
+  {
+   "id": "s041",
+   "key": "not_used",
+   "why": "plain no sesame",
+   "implicit": false
+  },
+  {
+   "id": "s042",
+   "key": "cannot_confirm",
+   "why": "does not know",
+   "implicit": false
+  },
+  {
+   "id": "s043",
+   "key": "unclear",
+   "why": "does not answer",
+   "implicit": false
+  },
+  {
+   "id": "s044",
+   "key": "cannot_confirm",
+   "why": "leans no with doubt",
+   "implicit": false
+  },
+  {
+   "id": "s045",
+   "key": "contains",
+   "why": "made of shrimp (Traditional)",
+   "implicit": false
+  },
+  {
+   "id": "s046",
+   "key": "not_used",
+   "why": "plain no fish",
+   "implicit": false
+  },
+  {
+   "id": "s047",
+   "key": "contains",
+   "why": "eggs named",
+   "implicit": false
+  },
+  {
+   "id": "s048",
+   "key": "unclear",
+   "why": "off topic (Traditional)",
+   "implicit": false
+  },
+  {
+   "id": "s049",
+   "key": "not_used",
+   "why": "plain no wheat flour",
+   "implicit": false
+  },
+  {
+   "id": "s050",
+   "key": "contains",
+   "why": "soba uses buckwheat flour",
+   "implicit": false
+  },
+  {
+   "id": "s051",
+   "key": "not_used",
+   "why": "dedicated fryer",
+   "implicit": false
+  },
+  {
+   "id": "s052",
+   "key": "not_used",
+   "why": "full list without soy, no explicit no",
+   "implicit": true
+  },
+  {
+   "id": "s053",
+   "key": "unclear",
+   "why": "says nothing about the allergen",
+   "implicit": false
+  },
+  {
+   "id": "s054",
+   "key": "not_used",
+   "why": "plain no dairy",
+   "implicit": false
+  },
+  {
+   "id": "s055",
+   "key": "cannot_confirm",
+   "why": "does not know, will check",
+   "implicit": false
+  },
+  {
+   "id": "s056",
+   "key": "contains",
+   "why": "egg in the coating",
+   "implicit": false
+  },
+  {
+   "id": "s057",
+   "key": "not_used",
+   "why": "plain no egg",
+   "implicit": false
+  },
+  {
+   "id": "s058",
+   "key": "unclear",
+   "why": "offers another dish",
+   "implicit": false
+  },
+  {
+   "id": "s059",
+   "key": "contains",
+   "why": "eggs named",
+   "implicit": false
+  },
+  {
+   "id": "s060",
+   "key": "cannot_confirm",
+   "why": "shared pot, cannot guarantee",
+   "implicit": false
+  },
+  {
+   "id": "s061",
+   "key": "cannot_confirm",
+   "why": "maybe, does not know",
+   "implicit": false
+  },
+  {
+   "id": "s062",
+   "key": "cannot_confirm",
+   "why": "probably not, no guarantee",
+   "implicit": false
+  },
+  {
+   "id": "s063",
+   "key": "contains",
+   "why": "walnuts on top",
+   "implicit": false
+  },
+  {
+   "id": "s064",
+   "key": "unclear",
+   "why": "a promotion only",
+   "implicit": false
+  },
+  {
+   "id": "s065",
+   "key": "not_used",
+   "why": "plain no egg",
+   "implicit": false
+  },
+  {
+   "id": "s066",
+   "key": "cannot_confirm",
+   "why": "thinks yes, cannot say exactly",
+   "implicit": false
+  },
+  {
+   "id": "s067",
+   "key": "unclear",
+   "why": "a wait only",
+   "implicit": false
+  },
+  {
+   "id": "s068",
+   "key": "cannot_confirm",
+   "why": "thinks no, cannot guarantee",
+   "implicit": false
+  },
+  {
+   "id": "s069",
+   "key": "cannot_confirm",
+   "why": "does not know, will check the label",
+   "implicit": false
+  },
+  {
+   "id": "s070",
+   "key": "cannot_confirm",
+   "why": "maybe, must check",
+   "implicit": false
+  },
+  {
+   "id": "s071",
+   "key": "cannot_confirm",
+   "why": "might, depends",
+   "implicit": false
+  },
+  {
+   "id": "s072",
+   "key": "cannot_confirm",
+   "why": "not sure, will ask",
+   "implicit": false
+  },
+  {
+   "id": "s073",
+   "key": "cannot_confirm",
+   "why": "not sure, will ask",
+   "implicit": false
+  },
+  {
+   "id": "s074",
+   "key": "unclear",
+   "why": "asks about the order",
+   "implicit": false
+  },
+  {
+   "id": "s075",
+   "key": "cannot_confirm",
+   "why": "traces, cannot guarantee",
+   "implicit": false
+  },
+  {
+   "id": "s076",
+   "key": "unclear",
+   "why": "closing time only",
+   "implicit": false
+  },
+  {
+   "id": "s077",
+   "key": "contains",
+   "why": "eggs named",
+   "implicit": false
+  },
+  {
+   "id": "s078",
+   "key": "contains",
+   "why": "ground sesame in the sauce",
+   "implicit": false
+  },
+  {
+   "id": "s079",
+   "key": "contains",
+   "why": "egg is in the name (Traditional)",
+   "implicit": false
+  },
+  {
+   "id": "s080",
+   "key": "not_used",
+   "why": "plain no sesame",
+   "implicit": false
+  },
+  {
+   "id": "s081",
+   "key": "not_used",
+   "why": "full list without sesame, no explicit no",
+   "implicit": true
+  },
+  {
+   "id": "s082",
+   "key": "contains",
+   "why": "prawns share the oil, stated as fact",
+   "implicit": false
+  },
+  {
+   "id": "s083",
+   "key": "cannot_confirm",
+   "why": "maybe, must check",
+   "implicit": false
+  },
+  {
+   "id": "s084",
+   "key": "not_used",
+   "why": "plain no dairy",
+   "implicit": false
+  },
+  {
+   "id": "s085",
+   "key": "not_used",
+   "why": "plain no fish",
+   "implicit": false
+  },
+  {
+   "id": "s086",
+   "key": "cannot_confirm",
+   "why": "might, not sure",
+   "implicit": false
+  },
+  {
+   "id": "s087",
+   "key": "cannot_confirm",
+   "why": "not sure, must ask",
+   "implicit": false
+  },
+  {
+   "id": "s088",
+   "key": "unclear",
+   "why": "closing time only",
+   "implicit": false
+  },
+  {
+   "id": "s089",
+   "key": "contains",
+   "why": "cheese topping, milk stated",
+   "implicit": false
+  },
+  {
+   "id": "s090",
+   "key": "unclear",
+   "why": "a wait only",
+   "implicit": false
+  },
+  {
+   "id": "s091",
+   "key": "not_used",
+   "why": "plain no egg in the breading",
+   "implicit": false
+  },
+  {
+   "id": "s092",
+   "key": "cannot_confirm",
+   "why": "new staff, does not know",
+   "implicit": false
+  },
+  {
+   "id": "s093",
+   "key": "cannot_confirm",
+   "why": "does not have the list",
+   "implicit": false
+  },
+  {
+   "id": "s094",
+   "key": "unclear",
+   "why": "off topic",
+   "implicit": false
+  },
+  {
+   "id": "s095",
+   "key": "not_used",
+   "why": "plain no egg",
+   "implicit": false
+  },
+  {
+   "id": "s096",
+   "key": "contains",
+   "why": "same fryer as fried fish",
+   "implicit": false
+  },
+  {
+   "id": "s097",
+   "key": "not_used",
+   "why": "plain no seafood in the stock",
+   "implicit": false
+  },
+  {
+   "id": "s098",
+   "key": "not_used",
+   "why": "full list without nuts, no explicit no",
+   "implicit": true
+  },
+  {
+   "id": "s099",
+   "key": "contains",
+   "why": "bread croutons on top",
+   "implicit": false
+  },
+  {
+   "id": "s100",
+   "key": "contains",
+   "why": "almond flakes on top (Traditional)",
+   "implicit": false
+  },
+  {
+   "id": "s101",
+   "key": "not_used",
+   "why": "plain no sesame",
+   "implicit": false
+  },
+  {
+   "id": "s102",
+   "key": "contains",
+   "why": "same oil as fried fish",
+   "implicit": false
+  },
+  {
+   "id": "s103",
+   "key": "unclear",
+   "why": "a price only",
+   "implicit": false
+  },
+  {
+   "id": "s104",
+   "key": "not_used",
+   "why": "plain no fish",
+   "implicit": false
+  },
+  {
+   "id": "s105",
+   "key": "not_used",
+   "why": "plain no peanut",
+   "implicit": false
+  },
+  {
+   "id": "s106",
+   "key": "not_used",
+   "why": "separate fryer, plain no",
+   "implicit": false
+  },
+  {
+   "id": "s107",
+   "key": "contains",
+   "why": "fish sauce named",
+   "implicit": false
+  },
+  {
+   "id": "s108",
+   "key": "unclear",
+   "why": "says what it is served with only",
+   "implicit": false
+  },
+  {
+   "id": "s109",
+   "key": "contains",
+   "why": "anchovies are fish",
+   "implicit": false
+  },
+  {
+   "id": "s110",
+   "key": "not_used",
+   "why": "plain no seafood",
+   "implicit": false
+  },
+  {
+   "id": "s111",
+   "key": "not_used",
+   "why": "plain no fish",
+   "implicit": false
+  },
+  {
+   "id": "s112",
+   "key": "not_used",
+   "why": "plain no sesame",
+   "implicit": false
+  },
+  {
+   "id": "s113",
+   "key": "contains",
+   "why": "shrimp heads in the stock",
+   "implicit": false
+  },
+  {
+   "id": "s114",
+   "key": "cannot_confirm",
+   "why": "probably not, does not know",
+   "implicit": false
+  },
+  {
+   "id": "s115",
+   "key": "contains",
+   "why": "tuna and anchovies",
+   "implicit": false
+  },
+  {
+   "id": "s116",
+   "key": "unclear",
+   "why": "a wait time only (Traditional)",
+   "implicit": false
+  },
+  {
+   "id": "s117",
+   "key": "cannot_confirm",
+   "why": "traces, cannot guarantee",
+   "implicit": false
+  },
+  {
+   "id": "s118",
+   "key": "contains",
+   "why": "fresh milk named",
+   "implicit": false
+  },
+  {
+   "id": "s119",
+   "key": "not_used",
+   "why": "plain no nuts",
+   "implicit": false
+  },
+  {
+   "id": "s120",
+   "key": "not_used",
+   "why": "plain no nuts",
+   "implicit": false
+  },
+  {
+   "id": "s121",
+   "key": "cannot_confirm",
+   "why": "not sure",
+   "implicit": false
+  },
+  {
+   "id": "s122",
+   "key": "cannot_confirm",
+   "why": "maybe, depends on the day",
+   "implicit": false
+  },
+  {
+   "id": "s123",
+   "key": "unclear",
+   "why": "no information",
+   "implicit": false
+  },
+  {
+   "id": "s124",
+   "key": "contains",
+   "why": "eggs named",
+   "implicit": false
+  },
+  {
+   "id": "s125",
+   "key": "contains",
+   "why": "sesame paste is the main seasoning",
+   "implicit": false
+  },
+  {
+   "id": "s126",
+   "key": "cannot_confirm",
+   "why": "supposed to, will check",
+   "implicit": false
+  },
+  {
+   "id": "s127",
+   "key": "not_used",
+   "why": "plain no milk (Traditional)",
+   "implicit": false
+  },
+  {
+   "id": "s128",
+   "key": "contains",
+   "why": "wheat flour named",
+   "implicit": false
+  },
+  {
+   "id": "s129",
+   "key": "contains",
+   "why": "walnuts named",
+   "implicit": false
+  },
+  {
+   "id": "s130",
+   "key": "contains",
+   "why": "same oil as shrimp",
+   "implicit": false
+  },
+  {
+   "id": "s131",
+   "key": "contains",
+   "why": "crab and shrimp stock",
+   "implicit": false
+  },
+  {
+   "id": "s132",
+   "key": "cannot_confirm",
+   "why": "might have almonds",
+   "implicit": false
+  },
+  {
+   "id": "s133",
+   "key": "contains",
+   "why": "egg named",
+   "implicit": false
+  },
+  {
+   "id": "s134",
+   "key": "not_used",
+   "why": "plain no egg (Traditional)",
+   "implicit": false
+  },
+  {
+   "id": "s135",
+   "key": "cannot_confirm",
+   "why": "thinks no, will ask",
+   "implicit": false
+  },
+  {
+   "id": "s136",
+   "key": "cannot_confirm",
+   "why": "must check",
+   "implicit": false
+  },
+  {
+   "id": "s137",
+   "key": "contains",
+   "why": "egg stated",
+   "implicit": false
+  },
+  {
+   "id": "s138",
+   "key": "contains",
+   "why": "ground almond in the sauce",
+   "implicit": false
+  },
+  {
+   "id": "s139",
+   "key": "not_used",
+   "why": "plain no egg",
+   "implicit": false
+  },
+  {
+   "id": "s140",
+   "key": "cannot_confirm",
+   "why": "may, cannot assure",
+   "implicit": false
+  }
+ ],
+ "counts": {
+  "contains": 42,
+  "not_used": 42,
+  "cannot_confirm": 35,
+  "unclear": 21
+ }
+}

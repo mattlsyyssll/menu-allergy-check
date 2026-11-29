@@ -24,6 +24,8 @@ import { fileToDataUrl, fileToReadParts, sampleMenuDataUrl, textLinesOfDataUrl }
 import { buildReader, DEFAULT_READ_CONFIG, lateOf, parseReadConfig, type ReadPart } from './reading';
 import { privateReviewLine } from './privateReview';
 import { getOnDeviceReviewModel } from './privateReviewModel';
+import { StaffReaderState, readStaffReply, staffReaderLine, MAX_STAFF_CHARS, type Suggestion } from './staffReader';
+import { listenOnDevice, onDeviceSpeechAvailable, type Listening } from './staffVoice';
 import { runCheck, type CheckState, type DeviceEngine, type DishResult } from './pipeline';
 import { assessCoverage, UNREAD_DETAIL, UNREAD_NOTICE, UNREAD_ROW } from './coverage';
 import { groupReasons } from './reasonView';
@@ -453,6 +455,119 @@ function renderUnreadNotice(verdict: { incomplete: boolean; reasons: string[] } 
 // ---------- kitchen conversation (OR6) ----------
 function kitchenLang(): LangCode { return ($<HTMLSelectElement>('menuLang').value || 'en') as LangCode; }
 
+// ---------- the staff reader (W9) ----------
+// The parent types or pastes what the staff said; the on-device model (LanguageModel, never the cloud) suggests one answer with a quote
+// that code has checked against the staff's words. The suggestion only pre-marks a button; nothing is recorded until the parent taps.
+const staff = new StaffReaderState();
+/** The on-device model's state, checked once when the box is first shown. null = not checked yet. */
+let staffModel: Awaited<ReturnType<typeof getOnDeviceReviewModel>> | null = null;
+let staffModelChecking = false;
+/** On-device speech per menu language: true = available now. Missing = not checked yet. */
+const voiceOk = new Map<LangCode, boolean>();
+let listening: Listening | null = null;
+
+function checkStaffModel() {
+  if (staffModel || staffModelChecking) return;
+  staffModelChecking = true;
+  void getOnDeviceReviewModel().then((r) => {
+    staffModel = r; staffModelChecking = false;
+    staff.stats.unavailable = r.model ? undefined : r.note;
+    // Only a not-ready model changes what is on screen; a ready one needs no redraw (the parent may already be typing).
+    if (!r.model && lastState) renderState(lastState);
+  });
+}
+
+/** Record an answer the parent tapped. The staff text and the suggestion for this question are dropped here. */
+function recordAnswer(t: KitchenTopic, a: Answer) {
+  staff.confirm(t.key, a);
+  kitchenLog.set(t.key, a);
+}
+
+/** Pre-mark the button the app suggests (a look only; it records nothing and is not a pressed state). */
+function markSuggested(b: HTMLButtonElement, t: KitchenTopic, a: Answer) {
+  const sg = staff.suggestion(t.key);
+  if (sg && sg.answer === a) {
+    b.classList.add('suggested');
+    b.setAttribute('data-suggested', 'true');
+    b.setAttribute('aria-label', `${b.getAttribute('aria-label') ?? ANSWER_LABEL[a]} (suggested from the staff's words; tap to record)`);
+  }
+}
+
+function suggestionLines(sg: Suggestion): HTMLElement {
+  const box = h('div', { class: 'staffSuggest', role: 'status' });
+  if (sg.answer !== 'unclear') {
+    box.append(h('p', { class: 'suggestedFrom' }, `Suggested from: "${sg.quote}"`));
+    box.append(h('p', { class: 'hint' }, `${sg.hedged ? 'The reply sounded unsure, so the suggestion is "Kitchen cannot confirm". ' : ''}The marked button is only a suggestion: "${ANSWER_LABEL[sg.answer]}". Nothing is recorded until you tap a button.`));
+  } else {
+    box.append(h('p', { class: 'suggestedFrom' }, 'Could not read a clear answer from these words. Tap the button that fits what you heard.'));
+    if (sg.discarded === 'quote_not_in_text' || sg.discarded === 'no_quote') box.append(h('p', { class: 'hint' }, 'The model\'s answer was thrown away because its quote was not in the staff\'s words.'));
+  }
+  return box;
+}
+
+/** The text box and the "Read it on this phone" button for one question. null when the setting is off. */
+function staffReaderBox(t: KitchenTopic, dishName: string): HTMLElement | null {
+  if (!getSettings().staffReader) return null;
+  staff.stats.shown = true;
+  checkStaffModel();
+  const lang = kitchenLang();
+  const notReady = staffModel && !staffModel.model ? staffModel.note : '';
+  const box = h('div', { class: 'staffRead', role: 'group', 'aria-label': `What the staff said about ${dishName}` });
+  const ta = h('textarea', { rows: '3', maxlength: String(MAX_STAFF_CHARS), autocomplete: 'off', spellcheck: 'false', 'aria-label': `What did the staff say about ${dishName}? Type it or paste it, any language`, placeholder: 'e.g. "No peanuts in the sauce, only soy and sugar."' });
+  ta.value = staff.draft(t.key);
+  ta.addEventListener('input', () => staff.setDraft(t.key, ta.value));
+  box.append(h('label', { class: 'staffLabel' }, h('span', {}, 'What did the staff say? (type it or paste it, any language)'), ta));
+  const note = h('p', { class: 'hint staffNote', 'aria-live': 'polite' });
+  const read = h('button', { type: 'button', class: 'btn', 'aria-label': `Read the staff reply about ${dishName} on this phone` }, 'Read it on this phone');
+  const mic = h('button', { type: 'button', class: 'btn ghost mic', hidden: '', 'aria-label': 'Speak the staff reply into the box, recognised on this phone' }, 'Speak it (on this phone)');
+  const row = h('div', { class: 'staffButtons' }, read, mic);
+  box.append(row, note);
+  if (notReady) {
+    read.disabled = true;
+    note.textContent = `This phone's built-in model is not ready here (${notReady}), so it cannot read a reply. Use the three answer buttons as before.`;
+  } else {
+    const sg = staff.suggestion(t.key);
+    const err = staff.error(t.key);
+    if (err) note.textContent = err === 'timeout' ? 'The model took too long. Try again, or use the answer buttons.' : 'The model could not read this. Use the answer buttons.';
+    if (sg) box.append(suggestionLines(sg));
+  }
+  const readNow = async () => {
+    const text = ta.value;
+    staff.setDraft(t.key, text);
+    if (!text.trim()) { note.textContent = 'Type or paste what the staff said first.'; return; }
+    if (text.length > MAX_STAFF_CHARS) { note.textContent = `That is too long (more than ${MAX_STAFF_CHARS} characters). Keep the part about this dish.`; return; }
+    read.disabled = true; note.textContent = 'Reading on this phone...';
+    const m = staffModel?.model ? staffModel : await getOnDeviceReviewModel();
+    staffModel = m;
+    if (!m.model) {
+      staff.stats.unavailable = m.note;
+      if (lastState) renderState(lastState);
+      return;
+    }
+    staff.stats.unavailable = undefined;
+    staff.setBusy(t.key, true);
+    const res = await readStaffReply(m.model, { dish: dishName, topicLabel: TOPIC_LABEL[t.topic], allergen: t.allergenLabel }, text);
+    staff.setBusy(t.key, false);
+    staff.take(t.key, res);
+    if (lastState) renderState(lastState);
+  };
+  read.addEventListener('click', () => { void readNow(); });
+  // Optional voice: shown only if this browser can recognise the menu's language on the device (no cloud speech, nothing downloaded).
+  const showMic = () => { mic.hidden = false; };
+  const known = voiceOk.get(lang);
+  if (known) showMic();
+  else if (known === undefined) void onDeviceSpeechAvailable(lang).then((ok) => { voiceOk.set(lang, ok); if (ok && mic.isConnected) showMic(); });
+  mic.addEventListener('click', async () => {
+    if (listening) { listening.stop(); return; }
+    mic.textContent = 'Listening... tap to stop';
+    const l = await listenOnDevice(lang, (text) => { ta.value = `${ta.value} ${text}`.trim().slice(0, MAX_STAFF_CHARS); staff.setDraft(t.key, ta.value); },
+      (why) => { listening = null; mic.textContent = 'Speak it (on this phone)'; if (why && why !== 'no-speech' && why !== 'aborted') note.textContent = `Speech was not recognised on this phone (${why}). Type it instead.`; });
+    if (!l) { mic.textContent = 'Speak it (on this phone)'; mic.hidden = true; voiceOk.set(lang, false); note.textContent = 'This browser cannot recognise speech on the phone itself, so the microphone is off. Type or paste instead.'; return; }
+    listening = l;
+  });
+  return box;
+}
+
 function renderKitchen(r: DishResult): HTMLElement {
   const wrap = h('div', { class: 'talk' });
   const topics = kitchenTopics(r.dish, r.decision, r.recipe, resultList);
@@ -489,10 +604,13 @@ function renderKitchen(r: DishResult): HTMLElement {
     const answers = h('div', { class: 'answers' });
     for (const a of ['contains', 'not_used', 'cannot_confirm'] as Answer[]) {
       const b = h('button', { type: 'button', class: 'btn ghost', 'aria-pressed': String(kitchenLog.get(t.key) === a) }, ANSWER_LABEL[a]);
-      b.addEventListener('click', () => { kitchenLog.set(t.key, a); if (lastState) renderState(lastState); });
+      markSuggested(b, t, a);
+      b.addEventListener('click', () => { recordAnswer(t, a); if (lastState) renderState(lastState); });
       answers.append(b);
     }
     panel.append(answers);
+    const reader = staffReaderBox(t, key);
+    if (reader) panel.append(reader);
     const got = kitchenLog.get(t.key);
     panel.append(h('div', { class: 'staff' }, h('b', {}, 'What the staff said (your note, kept apart from the recipe)'), got ? ANSWER_NOTE[got] : 'Not asked yet.'));
   }
@@ -520,6 +638,8 @@ function renderFollowUp(dishName: string, t: KitchenTopic, again: boolean, round
   const full = h('button', { type: 'button', class: 'btn primary', 'aria-label': `Show the next question for ${dishName} full screen to the waiter` }, 'Show this question to the waiter');
   full.addEventListener('click', () => openQuestionFull(dishName, t));
   box.append(full, replyButtons(t, `for ${dishName}`));
+  const reader = staffReaderBox(t, dishName);
+  if (reader) box.append(reader);
   return box;
 }
 
@@ -528,7 +648,8 @@ function replyButtons(t: KitchenTopic, forWhat: string): HTMLElement {
   const answers = h('div', { class: 'answers' });
   for (const a of ['contains', 'not_used', 'cannot_confirm'] as Answer[]) {
     const b = h('button', { type: 'button', class: 'btn ghost', 'aria-pressed': String(kitchenLog.get(t.key) === a), 'aria-label': `Record the reply ${forWhat}: ${ANSWER_LABEL[a]}` }, ANSWER_LABEL[a]);
-    b.addEventListener('click', () => { kitchenLog.set(t.key, a); closeQuestionFull(); if (lastState) renderState(lastState); });
+    markSuggested(b, t, a);
+    b.addEventListener('click', () => { recordAnswer(t, a); closeQuestionFull(); if (lastState) renderState(lastState); });
     answers.append(b);
   }
   return answers;
@@ -634,6 +755,7 @@ function renderLeftPanel(s: CheckState | null) {
     h('li', {}, photoLine),
     h('li', {}, `Recipe lookup: ${RECIPE_MODE}. Dish names go to ${cloudConfigured ? model : 'no cloud model (cloud step off)'}; if the cloud cannot be reached, the on-device model answers the same text. This run: ${used}`),
     ...(s?.review ? [h('li', { class: 'privateReview' }, privateReviewLine(s.review))] : []),
+    ...(getSettings().staffReader && (staff.stats.shown || staff.stats.reads) ? [h('li', { class: 'staffReader' }, staffReaderLine(staff.stats))] : []),
     h('li', {}, `Recipe cache: ${cfg.recipeCacheEnabled ? 'on' : 'off (switched off by a setting)'}; ${cacheCount} dish recipe${cacheCount === 1 ? '' : 's'} saved on this device. Only public recipes are saved, never your list, photo, typed text or staff answers.`),
     h('li', {}, `App settings (Remote Config): ${cfg.note}. Values now: recipe model ${cfg.recipeModel}, cache ${cfg.recipeCacheEnabled ? 'on' : 'off'}, notice ratio ${cfg.noticeRatio}${cfg.cloudReadEnabled ? ', cloud read on' : ''}${cfg.privateReadMode !== 'off' ? `, private read ${cfg.privateReadMode}${cfg.privateReadMode === 'blur_image_text_cloud' ? ` (model ${blurReadModel()})` : ''}` : ''}.`),
     h('li', {}, cloudConfigured ? 'The settings request to Firebase carries only the app\'s random Firebase installation id. It carries no dish, list, photo or text.' : 'No settings request is made (no Firebase config).')));
@@ -777,6 +899,7 @@ function clearResults(note = '') {
   crops.clear(); openCrops.clear(); cropStarted = false; cropRun++; privateLinesSeen = undefined;
   $('cropNote').hidden = true; $('cropNote').textContent = '';
   kitchenLog.clear();
+  staff.clear();
   openDishes.clear();
   currentVisitId = '';
   $('visitSaved').textContent = VISIT_SAVE_NOTE;

@@ -1,0 +1,1420 @@
+{
+ "protocol": "staff-replies-v1",
+ "synthetic": true,
+ "writer": "AI writer (Claude Sonnet 5.5); synthetic replies, not recorded from real staff",
+ "seed": 20261130,
+ "counts": {
+  "total": 140,
+  "perLang": {
+   "en": 20,
+   "zh": 20,
+   "ja": 20,
+   "es": 20,
+   "fr": 20,
+   "it": 20,
+   "th": 20
+  }
+ },
+ "cases": [
+  {
+   "id": "s001",
+   "lang": "fr",
+   "dish": "Plateau de fromages",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "Le plat du jour est le cassoulet, il est très bon."
+  },
+  {
+   "id": "s002",
+   "lang": "zh",
+   "dish": "清蒸鱼",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "wheat",
+   "allergen": "Wheat / gluten",
+   "staff": "可能有吧，蒸鱼豉油里面应该有小麦，不过我没看过配料表。"
+  },
+  {
+   "id": "s003",
+   "lang": "th",
+   "dish": "ผัดไทย",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "มีค่ะ โรยถั่วลิสงป่นด้านบนด้วย"
+  },
+  {
+   "id": "s004",
+   "lang": "it",
+   "dish": "Fritto misto",
+   "topic": "shared",
+   "topicLabel": "A shared fryer, pan or wok",
+   "allergenId": "mollusc",
+   "allergen": "Molluscs",
+   "staff": "Friggiamo tutto nello stesso olio: calamari, gamberi e verdure."
+  },
+  {
+   "id": "s005",
+   "lang": "fr",
+   "dish": "Tarte tatin",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "Bonjour ! Vous avez réservé ? Je vous apporte la carte des vins."
+  },
+  {
+   "id": "s006",
+   "lang": "en",
+   "dish": "Pad Thai",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "Yes, there are ground peanuts in the sauce, we blend them in."
+  },
+  {
+   "id": "s007",
+   "lang": "es",
+   "dish": "Croquetas",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "La bechamel lleva leche y mantequilla."
+  },
+  {
+   "id": "s008",
+   "lang": "fr",
+   "dish": "Ratatouille",
+   "topic": "general",
+   "topicLabel": "Anything in the dish",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "Non, que des légumes et de l'huile d'olive. Pas de lait ni de beurre."
+  },
+  {
+   "id": "s009",
+   "lang": "th",
+   "dish": "ต้มข่าไก่",
+   "topic": "stock",
+   "topicLabel": "The stock or broth",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "ไม่แน่ใจค่ะ ต้องถามเชฟก่อนว่ากะทิที่ใช้ผสมนมหรือเปล่า"
+  },
+  {
+   "id": "s010",
+   "lang": "ja",
+   "dish": "カレーライス",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "ルーに乳製品が入っているかどうかは、ちょっと分からないです。メーカーのルーを使っているので。"
+  },
+  {
+   "id": "s011",
+   "lang": "es",
+   "dish": "Flan",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "Ahora mismo no sé si lleva leche, es un postre que compramos hecho."
+  },
+  {
+   "id": "s012",
+   "lang": "it",
+   "dish": "Calamari alla griglia",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "wheat",
+   "allergen": "Wheat / gluten",
+   "staff": "Senza glutine, non usiamo farina."
+  },
+  {
+   "id": "s013",
+   "lang": "zh",
+   "dish": "宫保鸡丁",
+   "topic": "general",
+   "topicLabel": "Anything in the dish",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "有的，里面放了花生米，是最后拌进去的。"
+  },
+  {
+   "id": "s014",
+   "lang": "it",
+   "dish": "Cotoletta di pollo",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "La panatura è solo pangrattato e prezzemolo, non ci sono uova."
+  },
+  {
+   "id": "s015",
+   "lang": "it",
+   "dish": "Gelato al pistacchio",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "tree_nut",
+   "allergen": "Tree nuts",
+   "staff": "Dipende dal fornitore, non so se ci sono tracce di altra frutta secca."
+  },
+  {
+   "id": "s016",
+   "lang": "en",
+   "dish": "Fresh Spring Rolls",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "wheat",
+   "allergen": "Wheat / gluten",
+   "staff": "The wrapper is rice paper, no wheat at all."
+  },
+  {
+   "id": "s017",
+   "lang": "it",
+   "dish": "Gnocchi al pomodoro",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "Credo di no, ma non posso garantirlo, l'impasto lo fa lo chef."
+  },
+  {
+   "id": "s018",
+   "lang": "th",
+   "dish": "แกงเขียวหวาน",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "ไม่มีถั่วค่ะ ใช้แค่พริกแกง กะทิ และมะเขือ"
+  },
+  {
+   "id": "s019",
+   "lang": "es",
+   "dish": "Paella mixta",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "crustacean",
+   "allergen": "Crustaceans",
+   "staff": "Sí, lleva gambas y mejillones."
+  },
+  {
+   "id": "s020",
+   "lang": "ja",
+   "dish": "唐揚げ",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "衣は片栗粉だけです。卵は使っていません。"
+  },
+  {
+   "id": "s021",
+   "lang": "en",
+   "dish": "Garden Salad",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "tree_nut",
+   "allergen": "Tree nuts",
+   "staff": "Just lettuce, tomato, cucumber and a lemon dressing."
+  },
+  {
+   "id": "s022",
+   "lang": "es",
+   "dish": "Sangría",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "¡Es una de nuestras especialidades! La hacemos todos los días."
+  },
+  {
+   "id": "s023",
+   "lang": "it",
+   "dish": "Lasagne",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "La besciamella è fatta con latte e burro."
+  },
+  {
+   "id": "s024",
+   "lang": "th",
+   "dish": "ลาบหมู",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "wheat",
+   "allergen": "Wheat / gluten",
+   "staff": "ไม่ใส่แป้งค่ะ มีแค่ข้าวคั่ว พริกป่น น้ำปลา"
+  },
+  {
+   "id": "s025",
+   "lang": "fr",
+   "dish": "Moules frites",
+   "topic": "shared",
+   "topicLabel": "A shared fryer, pan or wok",
+   "allergenId": "mollusc",
+   "allergen": "Molluscs",
+   "staff": "La friteuse sert aussi pour les beignets de calamars."
+  },
+  {
+   "id": "s026",
+   "lang": "zh",
+   "dish": "红烧牛肉面",
+   "topic": "stock",
+   "topicLabel": "The stock or broth",
+   "allergenId": "fish",
+   "allergen": "Fish",
+   "staff": "汤底我不太清楚，是中央厨房送来的，要问一下师傅才知道。"
+  },
+  {
+   "id": "s027",
+   "lang": "th",
+   "dish": "ข้าวเหนียวมูน",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "รอสักครู่นะคะ ตอนนี้ลูกค้าเยอะมากค่ะ"
+  },
+  {
+   "id": "s028",
+   "lang": "es",
+   "dish": "Arroz con leche",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "Cacahuete no, ninguno. Solo leche, arroz, azúcar y canela."
+  },
+  {
+   "id": "s029",
+   "lang": "th",
+   "dish": "ข้าวมันไก่",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "soy",
+   "allergen": "Soy",
+   "staff": "น้ำจิ้มมีเต้าเจี้ยวกับซีอิ๊วค่ะ"
+  },
+  {
+   "id": "s030",
+   "lang": "en",
+   "dish": "Satay Skewers",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "The satay sauce is made from peanut butter, so it contains peanuts."
+  },
+  {
+   "id": "s031",
+   "lang": "zh",
+   "dish": "煎饺",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "sesame",
+   "allergen": "Sesame",
+   "staff": "上面撒了白芝麻。"
+  },
+  {
+   "id": "s032",
+   "lang": "es",
+   "dish": "Pisto",
+   "topic": "general",
+   "topicLabel": "Anything in the dish",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "No lleva huevo. Solo verduras y aceite de oliva."
+  },
+  {
+   "id": "s033",
+   "lang": "en",
+   "dish": "Pancakes",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "Oh, that's a popular one! Made with milk and butter, and a little cream in the batter."
+  },
+  {
+   "id": "s034",
+   "lang": "en",
+   "dish": "Pho",
+   "topic": "stock",
+   "topicLabel": "The stock or broth",
+   "allergenId": "fish",
+   "allergen": "Fish",
+   "staff": "No fish in the broth. It's beef bones, onion, ginger and star anise."
+  },
+  {
+   "id": "s035",
+   "lang": "ja",
+   "dish": "たこ焼き",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "mollusc",
+   "allergen": "Molluscs",
+   "staff": "たこが入っていますよ。"
+  },
+  {
+   "id": "s036",
+   "lang": "en",
+   "dish": "Burrito Bowl",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "We have a great lunch special today, only twelve dollars."
+  },
+  {
+   "id": "s037",
+   "lang": "zh",
+   "dish": "凉拌黄瓜",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "tree_nut",
+   "allergen": "Tree nuts",
+   "staff": "没有坚果，就是醋、蒜和香油。"
+  },
+  {
+   "id": "s038",
+   "lang": "it",
+   "dish": "Bruschetta",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "No, niente arachidi. Solo pomodoro, aglio e basilico."
+  },
+  {
+   "id": "s039",
+   "lang": "zh",
+   "dish": "小笼包",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "皮是面粉和水做的，没有蛋。"
+  },
+  {
+   "id": "s040",
+   "lang": "it",
+   "dish": "Caffè",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "Il tavolo vicino alla finestra è libero, se volete sedervi."
+  },
+  {
+   "id": "s041",
+   "lang": "es",
+   "dish": "Ensalada mixta",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "sesame",
+   "allergen": "Sesame",
+   "staff": "Solo aceite de oliva y vinagre. No lleva sésamo."
+  },
+  {
+   "id": "s042",
+   "lang": "en",
+   "dish": "Pad See Ew",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "soy",
+   "allergen": "Soy",
+   "staff": "Maybe? The chef changed the recipe last week and I don't know what's in it now."
+  },
+  {
+   "id": "s043",
+   "lang": "en",
+   "dish": "Chicken Wings",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "sesame",
+   "allergen": "Sesame",
+   "staff": "We have garlic parmesan and honey BBQ. Which one do you want?"
+  },
+  {
+   "id": "s044",
+   "lang": "en",
+   "dish": "Green Curry",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "crustacean",
+   "allergen": "Crustaceans",
+   "staff": "I think there's no shrimp paste but I'm not 100 percent sure, let me ask the chef."
+  },
+  {
+   "id": "s045",
+   "lang": "zh",
+   "dish": "蝦餃",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "crustacean",
+   "allergen": "Crustaceans",
+   "staff": "這個就是鮮蝦做的，當然有蝦。"
+  },
+  {
+   "id": "s046",
+   "lang": "ja",
+   "dish": "みそ汁",
+   "topic": "stock",
+   "topicLabel": "The stock or broth",
+   "allergenId": "fish",
+   "allergen": "Fish",
+   "staff": "だしは昆布としいたけです。魚は入っていません。"
+  },
+  {
+   "id": "s047",
+   "lang": "fr",
+   "dish": "Crêpe suzette",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "La pâte est faite avec des œufs, du lait et de la farine."
+  },
+  {
+   "id": "s048",
+   "lang": "zh",
+   "dish": "糖醋排骨",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "我們這裡有很多客人都點這個，是招牌菜。"
+  },
+  {
+   "id": "s049",
+   "lang": "ja",
+   "dish": "お好み焼き",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "wheat",
+   "allergen": "Wheat / gluten",
+   "staff": "小麦粉は使っていません、米粉です。"
+  },
+  {
+   "id": "s050",
+   "lang": "ja",
+   "dish": "ざるそば",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "buckwheat",
+   "allergen": "Buckwheat",
+   "staff": "そばなので、そば粉を使っています。"
+  },
+  {
+   "id": "s051",
+   "lang": "fr",
+   "dish": "Frites",
+   "topic": "shared",
+   "topicLabel": "A shared fryer, pan or wok",
+   "allergenId": "fish",
+   "allergen": "Fish",
+   "staff": "Notre friteuse est réservée aux pommes de terre uniquement."
+  },
+  {
+   "id": "s052",
+   "lang": "es",
+   "dish": "Pimientos de Padrón",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "soy",
+   "allergen": "Soy",
+   "staff": "Solo sal gorda y aceite. Nada más."
+  },
+  {
+   "id": "s053",
+   "lang": "it",
+   "dish": "Panettone",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "È un dolce tipico di Natale, molto famoso a Milano."
+  },
+  {
+   "id": "s054",
+   "lang": "it",
+   "dish": "Minestrone",
+   "topic": "stock",
+   "topicLabel": "The stock or broth",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "Nessun latticino, solo verdure e olio d'oliva."
+  },
+  {
+   "id": "s055",
+   "lang": "en",
+   "dish": "Beef Ramen",
+   "topic": "stock",
+   "topicLabel": "The stock or broth",
+   "allergenId": "soy",
+   "allergen": "Soy",
+   "staff": "Not sure, the broth comes premade from our supplier. I'd have to check the label."
+  },
+  {
+   "id": "s056",
+   "lang": "ja",
+   "dish": "えびフライ",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "衣には卵を使っています。"
+  },
+  {
+   "id": "s057",
+   "lang": "th",
+   "dish": "ข้าวผัดเจ",
+   "topic": "general",
+   "topicLabel": "Anything in the dish",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "ข้าวผัดเจไม่ใส่ไข่ค่ะ"
+  },
+  {
+   "id": "s058",
+   "lang": "zh",
+   "dish": "红豆沙",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "tree_nut",
+   "allergen": "Tree nuts",
+   "staff": "你们要不要来一份芒果布丁？今天新出的。"
+  },
+  {
+   "id": "s059",
+   "lang": "it",
+   "dish": "Tiramisù",
+   "topic": "general",
+   "topicLabel": "Anything in the dish",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "Certo, c'è il mascarpone e le uova."
+  },
+  {
+   "id": "s060",
+   "lang": "zh",
+   "dish": "麻辣烫",
+   "topic": "shared",
+   "topicLabel": "A shared fryer, pan or wok",
+   "allergenId": "fish",
+   "allergen": "Fish",
+   "staff": "锅是共用的，涮过鱼丸的也会涮别的，我不能保证。"
+  },
+  {
+   "id": "s061",
+   "lang": "it",
+   "dish": "Panna cotta",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "soy",
+   "allergen": "Soy",
+   "staff": "Forse, il caramello lo compriamo già pronto, non so che ingredienti ci siano."
+  },
+  {
+   "id": "s062",
+   "lang": "th",
+   "dish": "ขนมครก",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "น่าจะไม่มีถั่วนะคะ แต่ไม่รับประกันค่ะ"
+  },
+  {
+   "id": "s063",
+   "lang": "en",
+   "dish": "Brownie Sundae",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "tree_nut",
+   "allergen": "Tree nuts",
+   "staff": "It comes with chopped walnuts on top."
+  },
+  {
+   "id": "s064",
+   "lang": "th",
+   "dish": "ชาไทย",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "วันนี้ร้านมีโปรโมชั่นลดครึ่งราคาค่ะ"
+  },
+  {
+   "id": "s065",
+   "lang": "es",
+   "dish": "Churros",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "La masa es harina, agua y sal, sin huevo."
+  },
+  {
+   "id": "s066",
+   "lang": "zh",
+   "dish": "港式奶茶",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "我想应该有淡奶，但是具体我也说不准。"
+  },
+  {
+   "id": "s067",
+   "lang": "ja",
+   "dish": "本日のおすすめ",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "本日はお席が混んでいまして、ご案内に少しお時間をいただきます。"
+  },
+  {
+   "id": "s068",
+   "lang": "fr",
+   "dish": "Gratin dauphinois",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "Je crois que non, mais je ne peux pas vous le garantir."
+  },
+  {
+   "id": "s069",
+   "lang": "th",
+   "dish": "ปอเปี๊ยะทอด",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "ไม่รู้ค่ะ แป้งสั่งมาจากโรงงาน เดี๋ยวไปดูฉลากให้"
+  },
+  {
+   "id": "s070",
+   "lang": "fr",
+   "dish": "Magret de canard",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "tree_nut",
+   "allergen": "Tree nuts",
+   "staff": "Peut-être des noisettes dans la sauce, je dois vérifier avec le chef."
+  },
+  {
+   "id": "s071",
+   "lang": "it",
+   "dish": "Focaccia",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "sesame",
+   "allergen": "Sesame",
+   "staff": "Potrebbe esserci qualche seme sopra, dipende dalla giornata."
+  },
+  {
+   "id": "s072",
+   "lang": "ja",
+   "dish": "うどん",
+   "topic": "stock",
+   "topicLabel": "The stock or broth",
+   "allergenId": "crustacean",
+   "allergen": "Crustaceans",
+   "staff": "だしは確かではないので、厨房に聞いてきます。"
+  },
+  {
+   "id": "s073",
+   "lang": "it",
+   "dish": "Ossobuco",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "celery",
+   "allergen": "Celery",
+   "staff": "Non sono sicuro, il soffritto di solito ha sedano ma lo chiedo al cuoco."
+  },
+  {
+   "id": "s074",
+   "lang": "ja",
+   "dish": "焼きそば",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "ご注文は以上でよろしいですか？"
+  },
+  {
+   "id": "s075",
+   "lang": "fr",
+   "dish": "Mousse au chocolat",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "Il peut y avoir des traces de cacahuètes, on ne peut pas garantir."
+  },
+  {
+   "id": "s076",
+   "lang": "fr",
+   "dish": "Café gourmand",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "Nous fermons à vingt-deux heures ce soir."
+  },
+  {
+   "id": "s077",
+   "lang": "fr",
+   "dish": "Quiche lorraine",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "Oui, il y a des œufs et de la crème dans l'appareil."
+  },
+  {
+   "id": "s078",
+   "lang": "ja",
+   "dish": "豚カツ定食",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "sesame",
+   "allergen": "Sesame",
+   "staff": "ソースにすりごまが入っています。"
+  },
+  {
+   "id": "s079",
+   "lang": "zh",
+   "dish": "蛋炒飯",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "有蛋啊，名字就叫蛋炒飯嘛。"
+  },
+  {
+   "id": "s080",
+   "lang": "ja",
+   "dish": "ちらし寿司",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "sesame",
+   "allergen": "Sesame",
+   "staff": "ごまはかけていません。"
+  },
+  {
+   "id": "s081",
+   "lang": "it",
+   "dish": "Insalata caprese",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "sesame",
+   "allergen": "Sesame",
+   "staff": "Solo olio, sale e basilico."
+  },
+  {
+   "id": "s082",
+   "lang": "en",
+   "dish": "Fish and Chips",
+   "topic": "shared",
+   "topicLabel": "A shared fryer, pan or wok",
+   "allergenId": "crustacean",
+   "allergen": "Crustaceans",
+   "staff": "We fry the calamari and the prawn tempura in the same oil, so yes."
+  },
+  {
+   "id": "s083",
+   "lang": "th",
+   "dish": "น้ำพริกหนุ่ม",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "crustacean",
+   "allergen": "Crustaceans",
+   "staff": "บางทีอาจมีกะปิค่ะ ขอเช็กกับแม่ครัวก่อน"
+  },
+  {
+   "id": "s084",
+   "lang": "en",
+   "dish": "Mushroom Risotto",
+   "topic": "general",
+   "topicLabel": "Anything in the dish",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "No dairy. We finish it with olive oil, not butter or parmesan."
+  },
+  {
+   "id": "s085",
+   "lang": "it",
+   "dish": "Risotto ai funghi",
+   "topic": "stock",
+   "topicLabel": "The stock or broth",
+   "allergenId": "fish",
+   "allergen": "Fish",
+   "staff": "Il brodo è di verdure, senza pesce."
+  },
+  {
+   "id": "s086",
+   "lang": "th",
+   "dish": "ทอดมันปลา",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "wheat",
+   "allergen": "Wheat / gluten",
+   "staff": "อาจจะมีแป้งสาลีผสมนิดหน่อยค่ะ แต่ไม่แน่ใจ"
+  },
+  {
+   "id": "s087",
+   "lang": "es",
+   "dish": "Sopa de pescado",
+   "topic": "stock",
+   "topicLabel": "The stock or broth",
+   "allergenId": "crustacean",
+   "allergen": "Crustaceans",
+   "staff": "No estoy seguro, el caldo viene de otro restaurante del grupo. Tengo que preguntar."
+  },
+  {
+   "id": "s088",
+   "lang": "it",
+   "dish": "Antipasto misto",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "fish",
+   "allergen": "Fish",
+   "staff": "Mi dispiace, oggi la cucina chiude alle dieci."
+  },
+  {
+   "id": "s089",
+   "lang": "fr",
+   "dish": "Soupe à l'oignon",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "On la gratine avec du fromage, donc oui, il y a du lait."
+  },
+  {
+   "id": "s090",
+   "lang": "es",
+   "dish": "Tarta de queso",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "Perdone, ¿puede esperar un momento? Estoy atendiendo otra mesa."
+  },
+  {
+   "id": "s091",
+   "lang": "en",
+   "dish": "Chicken Katsu",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "The breading is just flour, panko and water. No egg in it."
+  },
+  {
+   "id": "s092",
+   "lang": "zh",
+   "dish": "酸辣汤",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "不好意思，我是新来的，我不知道里面放了什么。"
+  },
+  {
+   "id": "s093",
+   "lang": "fr",
+   "dish": "Pain de campagne",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "sesame",
+   "allergen": "Sesame",
+   "staff": "Ça dépend de la boulangerie, je n'ai pas la liste des ingrédients."
+  },
+  {
+   "id": "s094",
+   "lang": "ja",
+   "dish": "抹茶アイス",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "このお店は創業五十年で、地元の人にも人気があります。"
+  },
+  {
+   "id": "s095",
+   "lang": "ja",
+   "dish": "サラダ",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "ドレッシングは和風で、卵は入っていません。"
+  },
+  {
+   "id": "s096",
+   "lang": "es",
+   "dish": "Pulpo a la gallega",
+   "topic": "shared",
+   "topicLabel": "A shared fryer, pan or wok",
+   "allergenId": "fish",
+   "allergen": "Fish",
+   "staff": "Usamos la misma freidora para el pescado frito, sí."
+  },
+  {
+   "id": "s097",
+   "lang": "zh",
+   "dish": "蛋花汤",
+   "topic": "stock",
+   "topicLabel": "The stock or broth",
+   "allergenId": "crustacean",
+   "allergen": "Crustaceans",
+   "staff": "汤底是鸡骨头熬的，没有海鲜。"
+  },
+  {
+   "id": "s098",
+   "lang": "fr",
+   "dish": "Soupe de légumes",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "tree_nut",
+   "allergen": "Tree nuts",
+   "staff": "Rien que des légumes et un peu de sel."
+  },
+  {
+   "id": "s099",
+   "lang": "es",
+   "dish": "Gazpacho",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "wheat",
+   "allergen": "Wheat / gluten",
+   "staff": "Lo servimos con picatostes de pan por encima."
+  },
+  {
+   "id": "s100",
+   "lang": "zh",
+   "dish": "杏仁豆腐",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "tree_nut",
+   "allergen": "Tree nuts",
+   "staff": "上面放了杏仁片，還有枸杞。"
+  },
+  {
+   "id": "s101",
+   "lang": "fr",
+   "dish": "Salade verte",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "sesame",
+   "allergen": "Sesame",
+   "staff": "Aucune graine de sésame, c'est de l'huile de noix et du vinaigre."
+  },
+  {
+   "id": "s102",
+   "lang": "th",
+   "dish": "กล้วยทอด",
+   "topic": "shared",
+   "topicLabel": "A shared fryer, pan or wok",
+   "allergenId": "fish",
+   "allergen": "Fish",
+   "staff": "ทอดในน้ำมันเดียวกับปลาทอดค่ะ"
+  },
+  {
+   "id": "s103",
+   "lang": "es",
+   "dish": "Menú del día",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "fish",
+   "allergen": "Fish",
+   "staff": "El menú del día incluye pan, bebida y postre por doce euros."
+  },
+  {
+   "id": "s104",
+   "lang": "ja",
+   "dish": "味噌ラーメン",
+   "topic": "stock",
+   "topicLabel": "The stock or broth",
+   "allergenId": "fish",
+   "allergen": "Fish",
+   "staff": "スープは豚骨と野菜だけで、魚は使っていません。"
+  },
+  {
+   "id": "s105",
+   "lang": "zh",
+   "dish": "麻婆豆腐",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "没有放花生。就是豆瓣酱、豆豉和花椒。"
+  },
+  {
+   "id": "s106",
+   "lang": "en",
+   "dish": "Tempura Vegetables",
+   "topic": "shared",
+   "topicLabel": "A shared fryer, pan or wok",
+   "allergenId": "crustacean",
+   "allergen": "Crustaceans",
+   "staff": "We use a separate fryer for vegetables only, so no shellfish."
+  },
+  {
+   "id": "s107",
+   "lang": "th",
+   "dish": "ส้มตำ",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "fish",
+   "allergen": "Fish",
+   "staff": "ใส่น้ำปลาร้ากับน้ำปลาค่ะ"
+  },
+  {
+   "id": "s108",
+   "lang": "th",
+   "dish": "ปลาทับทิมนึ่งมะนาว",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "soy",
+   "allergen": "Soy",
+   "staff": "เสิร์ฟพร้อมข้าวสวยและผักค่ะ"
+  },
+  {
+   "id": "s109",
+   "lang": "en",
+   "dish": "Caesar Salad",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "fish",
+   "allergen": "Fish",
+   "staff": "The dressing has anchovies in it, yes."
+  },
+  {
+   "id": "s110",
+   "lang": "th",
+   "dish": "ก๋วยเตี๋ยวเรือ",
+   "topic": "stock",
+   "topicLabel": "The stock or broth",
+   "allergenId": "crustacean",
+   "allergen": "Crustaceans",
+   "staff": "น้ำซุปทำจากกระดูกหมูกับหัวไชเท้า ไม่มีอาหารทะเลค่ะ"
+  },
+  {
+   "id": "s111",
+   "lang": "fr",
+   "dish": "Bœuf bourguignon",
+   "topic": "stock",
+   "topicLabel": "The stock or broth",
+   "allergenId": "fish",
+   "allergen": "Fish",
+   "staff": "Le fond est fait avec des os de bœuf, des légumes et du vin rouge. Pas de poisson."
+  },
+  {
+   "id": "s112",
+   "lang": "th",
+   "dish": "มะม่วงข้าวเหนียว",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "sesame",
+   "allergen": "Sesame",
+   "staff": "ไม่โรยงาค่ะ ใช้ถั่วเขียวกรอบแทน"
+  },
+  {
+   "id": "s113",
+   "lang": "th",
+   "dish": "ต้มยำกุ้ง",
+   "topic": "stock",
+   "topicLabel": "The stock or broth",
+   "allergenId": "crustacean",
+   "allergen": "Crustaceans",
+   "staff": "น้ำซุปต้มจากหัวกุ้งค่ะ มีกุ้งแน่นอน"
+  },
+  {
+   "id": "s114",
+   "lang": "en",
+   "dish": "Thai Basil Chicken",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "wheat",
+   "allergen": "Wheat / gluten",
+   "staff": "Hmm, probably not, but I don't know. Ask the manager."
+  },
+  {
+   "id": "s115",
+   "lang": "fr",
+   "dish": "Salade niçoise",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "fish",
+   "allergen": "Fish",
+   "staff": "Il y a du thon et des anchois dedans."
+  },
+  {
+   "id": "s116",
+   "lang": "zh",
+   "dish": "回鍋肉",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "soy",
+   "allergen": "Soy",
+   "staff": "您好，今天人比較多，上菜要等二十分鐘左右。"
+  },
+  {
+   "id": "s117",
+   "lang": "en",
+   "dish": "Chocolate Cake",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "peanut",
+   "allergen": "Peanut",
+   "staff": "It may contain traces of nuts, we can't guarantee anything."
+  },
+  {
+   "id": "s118",
+   "lang": "th",
+   "dish": "ไอศกรีมกะทิ",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "มีนมสดผสมนิดหน่อยค่ะ"
+  },
+  {
+   "id": "s119",
+   "lang": "th",
+   "dish": "ผัดกะเพรา",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "tree_nut",
+   "allergen": "Tree nuts",
+   "staff": "ไม่มีถั่วเลยค่ะ ใส่แค่กระเทียม พริก ใบกะเพรา และน้ำปลา"
+  },
+  {
+   "id": "s120",
+   "lang": "fr",
+   "dish": "Tarte aux pommes",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "tree_nut",
+   "allergen": "Tree nuts",
+   "staff": "Il n'y a pas de noix dans cette tarte, juste des pommes et de la pâte brisée."
+  },
+  {
+   "id": "s121",
+   "lang": "fr",
+   "dish": "Coq au vin",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "sulphites",
+   "allergen": "Sulphites (sulfites)",
+   "staff": "Je ne suis pas sûr, le vin contient peut-être des sulfites, je ne sais pas."
+  },
+  {
+   "id": "s122",
+   "lang": "es",
+   "dish": "Pan con tomate",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "sesame",
+   "allergen": "Sesame",
+   "staff": "Quizás el pan tenga semillas de sésamo, depende del día."
+  },
+  {
+   "id": "s123",
+   "lang": "en",
+   "dish": "Teriyaki Salmon",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "sesame",
+   "allergen": "Sesame",
+   "staff": "Sorry, it's really busy right now, can you ask again in ten minutes?"
+  },
+  {
+   "id": "s124",
+   "lang": "it",
+   "dish": "Spaghetti alla carbonara",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "Sì, ci sono le uova, tuorli e un uovo intero."
+  },
+  {
+   "id": "s125",
+   "lang": "zh",
+   "dish": "担担面",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "sesame",
+   "allergen": "Sesame",
+   "staff": "芝麻酱是主要的调料，所以有芝麻。"
+  },
+  {
+   "id": "s126",
+   "lang": "ja",
+   "dish": "焼き鳥",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "soy",
+   "allergen": "Soy",
+   "staff": "たれにも醤油が入っているはずですが、確認してみます。"
+  },
+  {
+   "id": "s127",
+   "lang": "zh",
+   "dish": "叉燒包",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "milk",
+   "allergen": "Milk",
+   "staff": "麵團裡沒有牛奶，只有麵粉、酵母和糖。"
+  },
+  {
+   "id": "s128",
+   "lang": "it",
+   "dish": "Pizza Margherita",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "wheat",
+   "allergen": "Wheat / gluten",
+   "staff": "L'impasto è fatto con farina di grano tenero."
+  },
+  {
+   "id": "s129",
+   "lang": "it",
+   "dish": "Pesto genovese",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "tree_nut",
+   "allergen": "Tree nuts",
+   "staff": "Ci mettiamo anche qualche noce e un po' di parmigiano."
+  },
+  {
+   "id": "s130",
+   "lang": "ja",
+   "dish": "天ぷら盛り合わせ",
+   "topic": "shared",
+   "topicLabel": "A shared fryer, pan or wok",
+   "allergenId": "crustacean",
+   "allergen": "Crustaceans",
+   "staff": "揚げ油は野菜用と海老用で分けていないので、同じ油です。"
+  },
+  {
+   "id": "s131",
+   "lang": "fr",
+   "dish": "Bouillabaisse",
+   "topic": "stock",
+   "topicLabel": "The stock or broth",
+   "allergenId": "crustacean",
+   "allergen": "Crustaceans",
+   "staff": "Le fond est fait avec des crabes et des crevettes."
+  },
+  {
+   "id": "s132",
+   "lang": "ja",
+   "dish": "デザートプレート",
+   "topic": "garnish",
+   "topicLabel": "The garnish, topping or side",
+   "allergenId": "tree_nut",
+   "allergen": "Tree nuts",
+   "staff": "アーモンドが少しのっているかもしれません。"
+  },
+  {
+   "id": "s133",
+   "lang": "es",
+   "dish": "Tortilla española",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "Claro, es de huevo y patata."
+  },
+  {
+   "id": "s134",
+   "lang": "zh",
+   "dish": "炸蝦天婦羅",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "我們的麵衣是用麵粉和冰水調的，沒有加蛋。"
+  },
+  {
+   "id": "s135",
+   "lang": "es",
+   "dish": "Jamón ibérico",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "tree_nut",
+   "allergen": "Tree nuts",
+   "staff": "Creo que no, pero mejor pregunto al cocinero."
+  },
+  {
+   "id": "s136",
+   "lang": "ja",
+   "dish": "チーズケーキ",
+   "topic": "ingredient",
+   "topicLabel": "The dish itself",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "ちょっと確認しないと分かりません。少々お待ちください。"
+  },
+  {
+   "id": "s137",
+   "lang": "ja",
+   "dish": "親子丼",
+   "topic": "general",
+   "topicLabel": "Anything in the dish",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "卵と鶏肉のどんぶりなので、卵は入っています。"
+  },
+  {
+   "id": "s138",
+   "lang": "es",
+   "dish": "Albóndigas",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "tree_nut",
+   "allergen": "Tree nuts",
+   "staff": "Lleva almendra molida para espesar la salsa. Es nuestra receta de la casa."
+  },
+  {
+   "id": "s139",
+   "lang": "es",
+   "dish": "Patatas bravas",
+   "topic": "sauce",
+   "topicLabel": "The sauce or marinade",
+   "allergenId": "egg",
+   "allergen": "Egg",
+   "staff": "La salsa brava no lleva huevo. Es pimentón, tomate y harina."
+  },
+  {
+   "id": "s140",
+   "lang": "es",
+   "dish": "Calamares fritos",
+   "topic": "batter",
+   "topicLabel": "The batter, breading or dough",
+   "allergenId": "wheat",
+   "allergen": "Wheat / gluten",
+   "staff": "Puede que lleve algo de trigo, pero no se lo puedo asegurar."
+  }
+ ]
+}

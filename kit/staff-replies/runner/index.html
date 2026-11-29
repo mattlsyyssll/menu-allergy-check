@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Staff reader: measurement runner</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font: 15px/1.45 system-ui, sans-serif; max-width: 52rem; margin: 1.5rem auto; padding: 0 1rem; }
+  button { font: inherit; padding: .5rem 1rem; margin: .25rem .5rem .25rem 0; }
+  pre { background: #f3f3f3; padding: .6rem; overflow: auto; max-height: 18rem; }
+  .ok { color: #0a6b2d; } .bad { color: #a11; }
+  td, th { padding: .15rem .6rem .15rem 0; text-align: left; vertical-align: top; }
+</style>
+</head>
+<body>
+<h1>Staff reader: measurement runner</h1>
+<p>Runs the app's own staff reader (Gemini Nano on this device, nothing sent anywhere) on the 140 synthetic staff replies in <code>../cases.json</code>, once, as written in <code>../PROTOCOL.md</code>. Open this page from <code>http://localhost:8766/runner/index.html</code> (served by <code>serve.py</code>) in desktop Chrome. The page never loads the answer keys.</p>
+<table>
+  <tr><th>Built-in model</th><td id="avail">checking...</td></tr>
+  <tr><th>Cases file</th><td id="hash">loading...</td></tr>
+  <tr><th>Keys file hash (not loaded)</th><td id="keyhash">loading...</td></tr>
+  <tr><th>Cases</th><td id="counts"></td></tr>
+  <tr><th>Progress</th><td id="progress">not started</td></tr>
+  <tr><th>Saved</th><td id="saved">not yet</td></tr>
+</table>
+<p>
+  <button id="download" hidden>Download the model (Chrome asks once)</button>
+  <button id="start" disabled>Start the one run</button>
+  <button id="save" disabled>Save the result again</button>
+</p>
+<p id="note"></p>
+<pre id="log"></pre>
+<script type="module" src="./run.js"></script>
+</body>
+</html>

@@ -207,3 +207,14 @@ body.large .lastTime { font-size: 1.05rem; }
 .sumThumb figcaption { margin-top: 2px; }
 .sumThumbNone { margin: 8px 0 0; }
 @media print { .seeIt .crop { max-height: 90px; } }
+
+/* W9: the staff reader (text box, "Read it on this phone", the suggested button) */
+.staffRead { margin: 8px 0; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.staffRead .staffLabel { display: block; font-weight: 600; font-size: .9rem; }
+.staffRead textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 8px; font: inherit; border: 1px solid var(--line); border-radius: 6px; resize: vertical; }
+.staffRead .staffButtons { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.staffRead .staffButtons .btn[hidden] { display: none; }
+.staffRead .staffNote { margin: 4px 0; }
+.staffRead .suggestedFrom { margin: 4px 0; font-weight: 600; word-break: break-word; }
+.kitchen .answers .btn.suggested, .followUp .answers .btn.suggested { outline: 3px dashed #2456d6; outline-offset: 2px; position: relative; }
+.answers .btn.suggested::after { content: " (suggested)"; font-size: .75rem; font-weight: 600; }

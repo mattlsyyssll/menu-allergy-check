@@ -8,9 +8,10 @@
 //   notice_ratio          number   the "some dishes may not have been read" threshold (text lines per explained line)
 //   cloud_read_enabled    boolean  OR11: show the button "Read with the cloud" (the menu photo is sent when the parent taps it). Default false.
 //   private_review        boolean  W7: the private on-device review (Gemini Nano, with the child's list, never sent): may raise a dish from "No listed allergen found" to "Ask the kitchen", only with a quote that code checks. Default false since the 2026-11-29 measurement (kit/private-review/results/score.md: 7 of 48 misses caught for the right allergen, 13.6% false alarms with unrelated quotes); it runs only when switched on and an on-device model is ready.
+//   staff_reader          boolean  W9: the staff reader in the kitchen dialog (on-device model, only when the parent presses the button; the parent taps to record). Default true; false hides the box.
 //   private_read_mode     string   OR13: how the menu photo is read without the photo leaving the device: off | ocr | ocr_text_cloud | blur_image_text_cloud. Default off.
 
-export const SETTING_KEYS = { recipeModel: 'recipe_model', recipeCacheEnabled: 'recipe_cache_enabled', noticeRatio: 'notice_ratio', cloudReadEnabled: 'cloud_read_enabled', privateReadMode: 'private_read_mode', privateReadModel: 'private_read_model', privateReadEscalate: 'private_read_escalate', privateReadPrompt: 'private_read_prompt', privateReview: 'private_review' } as const;
+export const SETTING_KEYS = { recipeModel: 'recipe_model', recipeCacheEnabled: 'recipe_cache_enabled', noticeRatio: 'notice_ratio', cloudReadEnabled: 'cloud_read_enabled', privateReadMode: 'private_read_mode', privateReadModel: 'private_read_model', privateReadEscalate: 'private_read_escalate', privateReadPrompt: 'private_read_prompt', privateReview: 'private_review', staffReader: 'staff_reader' } as const;
 
 /** OR14 adds blur_image_text_cloud: the photo with the people in it blurred on this device, plus the text recognised on this device, are sent once to the cloud model. */
 export type PrivateReadMode = 'off' | 'ocr' | 'ocr_text_cloud' | 'blur_image_text_cloud';
@@ -40,6 +41,8 @@ export interface AppSettings {
   privateReadPrompt: PrivateReadPrompt;
   /** W7: private_review. true (built-in default) = the private on-device review runs when Gemini Nano is ready; false = it never runs. It can only raise a mark. */
   privateReview: boolean;
+  /** W9: staff_reader. true (built-in default) = the kitchen dialog offers a text box and "Read it on this phone" (the on-device model turns what the staff said into a suggested answer; the parent must tap to record it). It runs only when the parent presses the button and an on-device model is ready; false = the box is not shown. */
+  staffReader: boolean;
   /** 'defaults' = built-in values; 'remote' = at least one value came from Remote Config. */
   source: 'defaults' | 'remote';
   /** Plain words for "What left this device": why the defaults are in use, or when the remote values were fetched. */
@@ -58,6 +61,7 @@ export function defaultSettings(env: { VITE_CLOUD_MODEL?: string } = {}): AppSet
     privateReadEscalate: false,
     privateReadPrompt: 'v1',
     privateReview: false,
+    staffReader: true,
     source: 'defaults',
     note: 'Remote Config not fetched: built-in defaults in use',
   };
@@ -106,6 +110,8 @@ export function sanitiseSettings(raw: Record<string, unknown>, base: AppSettings
   if ((PRIVATE_READ_PROMPTS as readonly string[]).includes(pp)) out.privateReadPrompt = pp as PrivateReadPrompt;
   const pr = parseBool(raw[SETTING_KEYS.privateReview]);
   if (pr !== undefined) out.privateReview = pr;
+  const sr = parseBool(raw[SETTING_KEYS.staffReader]);
+  if (sr !== undefined) out.staffReader = sr;
   const fromServer = remoteKeys.filter((k) => Object.values(SETTING_KEYS).includes(k as never));
   out.source = fromServer.length ? 'remote' : 'defaults';
   out.note = fromServer.length
