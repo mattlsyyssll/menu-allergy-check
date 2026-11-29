@@ -1,0 +1,140 @@
+{
+ "lite": {
+  "set": "fresh",
+  "tot": {
+   "total": 252,
+   "strict": 209,
+   "tolerant": 225
+  },
+  "rowsAll": 345,
+  "rowsMatched": 244,
+  "rates": [
+   {
+    "id": "G01",
+    "total": 19,
+    "strict": 19,
+    "tolerant": 19,
+    "legacy": 19
+   },
+   {
+    "id": "G02",
+    "total": 17,
+    "strict": 17,
+    "tolerant": 17,
+    "legacy": 17
+   },
+   {
+    "id": "G03",
+    "total": 53,
+    "strict": 45,
+    "tolerant": 53,
+    "legacy": 53
+   },
+   {
+    "id": "G04",
+    "total": 24,
+    "strict": 22,
+    "tolerant": 23,
+    "legacy": 23
+   },
+   {
+    "id": "G05",
+    "total": 12,
+    "strict": 12,
+    "tolerant": 12,
+    "legacy": 12
+   },
+   {
+    "id": "G06",
+    "total": 25,
+    "strict": 11,
+    "tolerant": 11,
+    "legacy": 14
+   },
+   {
+    "id": "G07",
+    "total": 17,
+    "strict": 16,
+    "tolerant": 17,
+    "legacy": 17
+   },
+   {
+    "id": "G08",
+    "total": 20,
+    "strict": 17,
+    "tolerant": 17,
+    "legacy": 18
+   },
+   {
+    "id": "G09",
+    "total": 25,
+    "strict": 25,
+    "tolerant": 25,
+    "legacy": 25
+   },
+   {
+    "id": "G10",
+    "total": 5,
+    "strict": 3,
+    "tolerant": 3,
+    "legacy": 4
+   },
+   {
+    "id": "G11",
+    "total": 8,
+    "strict": 4,
+    "tolerant": 6,
+    "legacy": 7
+   },
+   {
+    "id": "G12",
+    "total": 27,
+    "strict": 18,
+    "tolerant": 22,
+    "legacy": 23
+   }
+  ],
+  "perLang": {
+   "en": {
+    "total": 89,
+    "strict": 81,
+    "tolerant": 89
+   },
+   "zh": {
+    "total": 61,
+    "strict": 45,
+    "tolerant": 46
+   },
+   "ja": {
+    "total": 64,
+    "strict": 51,
+    "tolerant": 56
+   },
+   "fr": {
+    "total": 25,
+    "strict": 25,
+    "tolerant": 25
+   },
+   "es": {
+    "total": 13,
+    "strict": 7,
+    "tolerant": 9
+   }
+  },
+  "rowsRead": {
+   "G01": 31,
+   "G02": 17,
+   "G03": 53,
+   "G04": 27,
+   "G05": 13,
+   "G06": 27,
+   "G07": 23,
+   "G08": 25,
+   "G09": 75,
+   "G10": 5,
+   "G11": 12,
+   "G12": 37
+  },
+  "secPerPhoto": 4.934916666666667
+ }
+}
