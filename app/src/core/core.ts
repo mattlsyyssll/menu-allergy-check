@@ -67,6 +67,8 @@ export interface Decision {
 // ---------- JSON parsing ----------
 
 const MAX_DISHES = 60;
+/** OR24: the final dish list cap of the private read (cloud read of the blurred photo). Long real menus lost dishes at 60; the on-device Gemini Nano read keeps MAX_DISHES. */
+export const PRIVATE_MAX_DISHES = 150;
 const MAX_INGREDIENTS = 30;
 
 /** Pull the first JSON value out of model text (handles ```json fences and chatter). */
@@ -212,7 +214,7 @@ export function parsePartialMenu(raw: string): ReadMenu {
 }
 
 /** Parse the on-device "read the menu photo" reply. Drops dishes without a name. */
-export function parseMenuJson(raw: string): ReadMenu {
+export function parseMenuJson(raw: string, maxDishes: number = MAX_DISHES): ReadMenu {
   const data = extractJson(raw) as Record<string, unknown> | unknown[];
   const obj = Array.isArray(data) ? { dishes: data } : data;
   const list = (obj as { dishes?: unknown }).dishes;
@@ -225,7 +227,7 @@ export function parseMenuJson(raw: string): ReadMenu {
     if (!name) continue;
     if (dishes.some((x) => x.name.toLowerCase() === name.toLowerCase())) continue;
     dishes.push(parseDishRecord(rec, name));
-    if (dishes.length >= MAX_DISHES) break;
+    if (dishes.length >= maxDishes) break;
   }
   const language = cleanText((obj as { language?: unknown }).language, 20).toLowerCase();
   return { language, dishes };
@@ -527,7 +529,8 @@ export function unknownRecipeFinding(source: Source, why?: string): Finding {
  */
 // Round 7: "often" alone raises Ask only for peanut and tree nuts (the most severe). For every other allergen the cloud's own
 // ingredient list is the evidence: on 32 replayed menus "often" caught 1 hazard nothing else caught, and flagged 142 clean answers.
-export const RATING_POLICY: { oftenAsk: 'all' | AllergenId[]; possibleAsk: 'all' | AllergenId[] } = { oftenAsk: ['peanut', 'tree_nut'], possibleAsk: 'all' };
+// W4: unnamedOil = the allergens for which an unnamed cooking oil in the typical recipe raises Ask the kitchen (see unspecifiedOilFinding). [] switches it off.
+export const RATING_POLICY: { oftenAsk: 'all' | AllergenId[]; possibleAsk: 'all' | AllergenId[]; unnamedOil: AllergenId[] } = { oftenAsk: ['peanut', 'tree_nut'], possibleAsk: 'all', unnamedOil: ['peanut'] };
 const allows = (p: 'all' | AllergenId[], id: AllergenId) => p === 'all' || p.includes(id);
 
 export function applyRatings(recipe: CloudRecipe, list: AllergyList, source: Source = 'cloud', dish?: MenuDish): Finding[] {
@@ -557,6 +560,22 @@ export function applyRatings(recipe: CloudRecipe, list: AllergyList, source: Sou
 }
 
 /**
+ * W4 (peanut root fix). A typical recipe that lists a cooking oil with no named kind ("vegetable oil", "cooking oil", "frying oil",
+ * plain "oil", "shortening") does not say whether the kitchen fries or stir-fries in peanut oil, which many restaurants do and
+ * which is not on the printed menu. The cloud model rated peanut "rarely" for such dishes because no recipe names peanut, so the
+ * rating rules had nothing to act on. Rule: for a PEANUT list only, an unnamed cooking oil in the typical recipe gives
+ * "Ask the kitchen" (never "Avoid"). Only an oil at level essential or common counts (not "possible"). A named oil (olive, canola, sunflower, sesame, corn, rice bran...) does not. Other allergens: unchanged.
+ */
+export const UNSPECIFIED_OIL = /^(?:(?:the |some |any |a )?(?:(?:cooking|frying|fry|deep[- ]?fry(?:ing)?|stir[- ]?fry(?:ing)?|vegetable|veg|salad|neutral|refined|plant|seed|generic|flavou?rless|fresh|hot|more|extra|fry-?up) )*(?:oils?|fat|fats|shortening))(?: \(.*\))?$|^oil for (?:deep[- ]?)?(?:frying|cooking)$|^(?:frying|cooking) (?:fat|grease)$/i;
+export function unspecifiedOilFinding(recipe: CloudRecipe, list: AllergyList, source: Source): Finding[] {
+  if (!list.allergens.includes('peanut') || !RATING_POLICY.unnamedOil.includes('peanut')) return [];
+  const hit = recipe.ingredients.find((i) => i.level !== 'possible' && UNSPECIFIED_OIL.test(i.name.trim()));
+  if (!hit) return [];
+  return [{ mark: 'ask', kind: 'typical', allergen: ALLERGEN_BY_ID.peanut.label, source,
+    reason: `${ALLERGEN_BY_ID.peanut.label} may be hidden: restaurants often fry or stir-fry in peanut oil, and the typical recipe lists only "${hit.name}" without saying which oil.` }];
+}
+
+/**
  * Match a cloud recipe against the saved list and the hidden-source tables, on the device.
  * Label rule: "Avoid" only when the allergen is an ESSENTIAL ingredient of the dish; a "common" or
  * "possible" ingredient, or a hidden-source table hit, gives "Ask the kitchen". Never "No listed
@@ -582,6 +601,7 @@ export function applyRecipe(recipe: CloudRecipe | undefined, list: AllergyList, 
       out.push({ ...f, mark: 'ask', kind: 'typical', reason: `${f.reason.replace(/\.$/, '')} (found in a typical recipe: ${ing.name}).` });
     }
   }
+  out.push(...unspecifiedOilFinding(recipe, list, source));
   if (out.length === 0) {
     out.push({ mark: 'no_listed', kind: 'placed', allergen: '', source,
       reason: 'No allergen from your list appears in the typical recipe.' });
@@ -754,6 +774,9 @@ export function normalizeLang(raw: string | undefined | null): LangCode | null {
   for (const [re, code] of table) if (re.test(s)) return code;
   return null;
 }
+
+/** One allergen's name in a supported language (the same words the waiter card uses). */
+export function allergenName(lang: LangCode, id: AllergenId): string { return NAMES[lang][id]; }
 
 /** The question for the waiter, written from the saved list in a supported language. */
 export function buildWaiterQuestion(list: AllergyList, lang: LangCode, dishNames: string[] = []): string {

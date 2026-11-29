@@ -103,3 +103,19 @@ describe('set 5 paths', () => {
   });
   it('maps set5 to heldout-set-5', () => expect(KIT_PATH_OF('/kit/set5/menus/M49.png')).toBe('heldout-set-5/menus/M49.png'));
 });
+
+describe('real photographed menus (R01 to R14)', () => {
+  it('only the menu images are served, not the keys', () => {
+    for (let n = 1; n <= 14; n++) expect(ALLOWED.test(`/kit/real/menus/R${String(n).padStart(2, '0')}.jpg`)).toBe(true);
+    for (const u of ['/kit/real/keys.json', '/kit/real/menus/R01.png', '/kit/real/menus/../keys.json']) expect(ALLOWED.test(u), u).toBe(false);
+    expect(KIT_PATH_OF('/kit/real/menus/R01.jpg')).toBe('real-photos/menus/R01.jpg');
+  });
+});
+
+describe('fresh held-out real photos (OR4)', () => {
+  it('serves H01 to H10 photos only; never the keys; maps to real-photos-heldout', () => {
+    for (let n = 1; n <= 10; n++) expect(ALLOWED.test(`/kit/realho/menus/H${String(n).padStart(2, '0')}.jpg`)).toBe(true);
+    for (const u of ['/kit/realho/keys.json', '/kit/realho/KEYS-HASHES.txt', '/kit/realho/menus/H1.jpg', '/kit/realho/menus/../keys.json', '/kit/realho/menus/H01.png', '/kit/real-photos-heldout/keys.json']) expect(ALLOWED.test(u), u).toBe(false);
+    expect(KIT_PATH_OF('/kit/realho/menus/H03.jpg')).toBe('real-photos-heldout/menus/H03.jpg');
+  });
+});

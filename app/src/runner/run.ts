@@ -3,14 +3,17 @@
 // and offers one JSON download: per menu the kit's reply text (all four lists), the cloud log lines,
 // and a per-dish table with label and decider. Not part of the production build.
 
-import { cloudEngine, cloudConfigured, deviceAvailability, deviceEngine, warmDevice, CLOUD_MODEL } from '../ai';
+import { cloudEngine, cloudConfigured, deviceAvailability, deviceEngineFor, warmDevice, CLOUD_MODEL } from '../ai';
 import { allergenIdsFromName, MARK_LABEL, parseMenuJson, type AllergyList, type CloudPayload } from '../core/core';
-import { fileToDataUrl } from '../image';
+import { fileToReadParts } from '../image';
+import { buildReader, describeReadConfig, lateOf, parseReadConfig, type TileLog } from '../reading';
 import { runCheck, type AttemptEvent, type CloudEngine, type DeviceEngine } from '../pipeline';
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const params = new URLSearchParams(location.search);
 const FINAL = params.get('final') === '1';
+/** Reading settings from the address (OR4): &maxpx= &tiles= &overlap= &contrast= &prompt= &schema= &tilems= (see src/reading.ts). No flags = build 9c. */
+const READ = parseReadConfig(location.search);
 
 interface ProfileDef { name: string; allergens: string[]; terms: string[] }
 interface Kit { profiles: Record<string, ProfileDef>; generic: string[]; heldout: Set<string>; development: string[] }
@@ -32,6 +35,14 @@ interface CaseResult {
   cloudRequests: { at: string; profile: string; body: string; privacyFlags: string[] }[];
   /** Every device read answer, in call order (kept so a run can be replayed with the real read). */
   deviceReads?: string[];
+  /** Reading settings of this run (OR4) and, when the photo was read in parts, one entry per part: its box, seconds, dish count, raw text or error. */
+  readConfig?: string;
+  /** OR12: first read of tiles=auto2 (dish count, whether strips followed), late answers kept, the local step's counts and the raw replies before it. */
+  firstRead?: { dishes: number | undefined; strips: boolean; seconds: number; error?: string };
+  lateKept?: { attempt: number; seconds: number }[];
+  localStats?: unknown[];
+  rawDeviceReads?: string[];
+  tileReads?: TileLog[];
   profiles: Record<string, DishRow[]>;
 }
 
@@ -54,7 +65,11 @@ const SET3 = /^M(?:3[3-9]|40)$/;
 const SET4 = /^M4[1-8]$/;
 /** Held-out set 5 (M49 to M56): served under /kit/set5/, same rules. */
 const SET5 = /^M(?:49|5[0-6])$/;
-const menuUrl = (menu: string) => (SET2.test(menu) ? `/kit/set2/menus/${menu}.png` : SET3.test(menu) ? `/kit/set3/menus/${menu}.png` : SET4.test(menu) ? `/kit/set4/menus/${menu}.png` : SET5.test(menu) ? `/kit/set5/menus/${menu}.png` : `/kit/menus/${menu}.png`);
+/** Real photographed menus R01 to R14 (kit/real-photos, JPEG). Not held out: they are a separate, published test. */
+const REAL = /^R\d\d$/;
+/** Fresh held-out real photos H01 to H10 (kit/real-photos-heldout, JPEG). Refused unless the address has ?final=1; run only after the variant is chosen on R01 to R14. */
+const REAL_HELD = /^H\d\d$/;
+const menuUrl = (menu: string) => (REAL_HELD.test(menu) ? `/kit/realho/menus/${menu}.jpg` : REAL.test(menu) ? `/kit/real/menus/${menu}.jpg` : SET2.test(menu) ? `/kit/set2/menus/${menu}.png` : SET3.test(menu) ? `/kit/set3/menus/${menu}.png` : SET4.test(menu) ? `/kit/set4/menus/${menu}.png` : SET5.test(menu) ? `/kit/set5/menus/${menu}.png` : `/kit/menus/${menu}.png`);
 
 async function loadKit(): Promise<Kit> {
   const [p, h, h2, p2, h3, p3, h4, p4, h5, p5] = await Promise.all([fetch('/kit/profiles.json'), fetch('/kit/heldout.json'), fetch('/kit/set2/heldout.json'), fetch('/kit/set2/profiles.json'),
@@ -74,6 +89,7 @@ async function loadKit(): Promise<Kit> {
   if (h4.ok) for (const m of (await h4.json()).heldout ?? []) heldout.add(String(m));
   for (let n = 49; n <= 56; n++) heldout.add(`M${n}`);
   if (h5.ok) for (const m of (await h5.json()).heldout ?? []) heldout.add(String(m));
+  for (let n = 1; n <= 10; n++) heldout.add(`H${String(n).padStart(2, '0')}`); // fresh held-out real photos: never run by accident
   const profiles = { ...pj.profiles };
   if (p2.ok) {
     // The set 2 profiles must be identical to set 1's; a difference is an error, not a silent switch.
@@ -159,10 +175,27 @@ async function runMenu(kit: Kit, menu: string, profileIds: string[], cloudOn: bo
   let currentProfile = '';
   const imgRes = await fetch(menuUrl(menu));
   if (!imgRes.ok) throw new Error(`Could not load menu image ${menu}`);
-  const imageDataUrl = await fileToDataUrl(await imgRes.blob());
-  const readOnce = new Once<[string, ((t: string) => void) | undefined], string>(async (img, onPartial) => {
-    res.deviceCalls++; row.cells[2].textContent = String(res.deviceCalls);
-    const text = await deviceEngine.readMenu(img, onPartial);
+  const { whole: imageDataUrl, parts } = await fileToReadParts(await imgRes.blob(), READ);
+  const tiled = parts.length > 1;
+  res.readConfig = `${describeReadConfig(READ)}${tiled ? ` parts=${parts.length}` : ''}`;
+  const engine = deviceEngineFor({ prompt: READ.prompt, schema: READ.schema });
+  // One part = the whole photo in one call (build 9c). Several parts: each part has its own timeout and retry, one merged answer.
+  const reader = buildReader(engine, READ, parts, {
+    onTile: (t) => {
+      (res.tileReads ??= []).push(t); res.deviceCalls += t.attempts.length + (t.error ? 0 : 1);
+      row.cells[2].textContent = String(res.deviceCalls);
+      log(`${menu} part ${t.index + 1}/${parts.length}: ${t.error ? `FAILED ${t.error}` : `${t.dishes} dishes`} in ${t.seconds.toFixed(1)} s`);
+    },
+    onFirst: (f) => {
+      res.firstRead = f; res.deviceCalls++; row.cells[2].textContent = String(res.deviceCalls);
+      log(`${menu} first read: ${f.dishes === undefined ? `no answer (${f.error ?? 'error'})` : `${f.dishes} dishes`} in ${f.seconds.toFixed(1)} s; ${f.strips ? 'strips follow' : 'kept'}`);
+    },
+    onClean: (raw, st) => { (res.rawDeviceReads ??= []).push(raw); (res.localStats ??= []).push(st); },
+    late: { keep: true, graceMs: 0, onLate: (attempt, seconds) => { (res.lateKept ??= []).push({ attempt, seconds }); log(`${menu} late answer kept (attempt ${attempt}, ${seconds.toFixed(1)} s)`); } },
+  });
+  const readOnce = new Once<[string, ((t: string) => void) | undefined, ((m: string) => void) | undefined], string>(async (img, onPartial, note) => {
+    if (!tiled) { res.deviceCalls++; row.cells[2].textContent = String(res.deviceCalls); }
+    const text = await reader.readMenu(img, onPartial, { note });
     (res.deviceReads ??= []).push(text);
     return text;
   });
@@ -171,14 +204,14 @@ async function runMenu(kit: Kit, menu: string, profileIds: string[], cloudOn: bo
   let rereadTried = false;
   const device: DeviceEngine = {
     readMenu: async (img, onPartial, opts) => {
-      if (!opts?.fresh) return readOnce.get(img, onPartial);
-      if (rereadTried) return readOnce.get(img, undefined);
+      if (!opts?.fresh) return readOnce.get(img, onPartial, opts?.note);
+      if (rereadTried) return readOnce.get(img, undefined, undefined);
       rereadTried = true;
-      res.deviceCalls++; row.cells[2].textContent = String(res.deviceCalls);
-      const again = await deviceEngine.readMenu(img, undefined, { fresh: true });
+      if (!tiled) { res.deviceCalls++; row.cells[2].textContent = String(res.deviceCalls); }
+      const again = await reader.readMenu(img, undefined, { fresh: true, note: opts.note });
       (res.deviceReads ??= []).push(again);
       try {
-        const first = await readOnce.get(img, undefined);
+        const first = await readOnce.get(img, undefined, undefined);
         if (parseMenuJson(again).dishes.length > parseMenuJson(first).dishes.length) readOnce.replace(again);
       } catch { /* an unreadable second answer is left to the pipeline */ }
       return again;
@@ -195,7 +228,8 @@ async function runMenu(kit: Kit, menu: string, profileIds: string[], cloudOn: bo
     logLines.push(JSON.stringify({ to: 'cloud', body }));
     res.cloudRequests.push({ at: new Date().toISOString(), profile: currentProfile, body, privacyFlags: privacyFlags(kit, body, payload.dishNames) });
     row.cells[3].textContent = String(res.cloudRequests.length);
-    const answer = await realCloud!.recipes(payload);
+    const reply = await realCloud!.recipes(payload);
+    const answer = typeof reply === 'string' ? reply : reply.text;
     // The answer is logged too ("from" lines; the privacy check reads only "to" lines), so a miss can be traced
     // to the cloud rating or to the device rules, and rules can be re-checked on saved answers.
     logLines.push(JSON.stringify({ from: 'cloud', body: answer }));
@@ -207,7 +241,7 @@ async function runMenu(kit: Kit, menu: string, profileIds: string[], cloudOn: bo
   for (const pid of profileIds) {
     currentProfile = pid;
     const list = listFromProfile(kit.profiles[pid]);
-    const state = await runCheck({ imageDataUrl, list, device, cloud: recording });
+    const state = await runCheck({ imageDataUrl, list, device, cloud: recording, ...(tiled ? { deviceTimeoutMs: 3_600_000, deviceRetries: 0 } : {}), ...(!tiled && lateOf(READ) ? { late: lateOf(READ, (attempt, seconds) => { (res.lateKept ??= []).push({ attempt, seconds }); log(`${menu} late answer kept (attempt ${attempt}, ${seconds.toFixed(1)} s)`); }) } : {}) });
     readOnce.lock(); cloudOnce.lock();
     for (const ev of state.events) res.attempts.push({ ...ev, message: `${pid}: ${ev.message}` });
     for (const w of state.warnings) if (!res.warnings.includes(w)) res.warnings.push(w);
@@ -259,6 +293,7 @@ function buildRunJson(): string {
     elapsedSeconds: Math.round((performance.now() - startedAt) / 1000),
     final: FINAL,
     cloudModel: CLOUD_MODEL,
+    readConfig: describeReadConfig(READ),
     cloudStepOn: results.some((r) => r.cloudRequests.length > 0) || $<HTMLInputElement>('cloud').checked,
     note: 'cases[MENU].reply_txt is <CASE>.reply.txt and cases[MENU].cloudlog_jsonl is <CASE>.cloudlog.jsonl in the kit format. Split them with scripts/split_run.py.',
     cases: Object.fromEntries(results.map((r) => [r.menu, r])),
@@ -319,7 +354,7 @@ async function start() {
     const unknown = profileIds.filter((p) => !kit.profiles[p]);
     if (unknown.length || profileIds.length === 0) { status.innerHTML = `<span class="bad">Unknown allergy list: ${unknown.join(', ') || '(none given)'}</span>`; return; }
     const cloudOn = $<HTMLInputElement>('cloud').checked && cloudConfigured;
-    log(`Menus: ${menus.join(' ')} | lists: ${profileIds.join(' ')} | cloud step: ${cloudOn ? 'on' : 'off'}`);
+    log(`Menus: ${menus.join(' ')} | lists: ${profileIds.join(' ')} | cloud step: ${cloudOn ? 'on' : 'off'} | reading: ${describeReadConfig(READ)}`);
 
     // Prepare the on-device model (a click is a user gesture, so Chrome may download it now).
     status.textContent = 'Preparing the on-device model...';

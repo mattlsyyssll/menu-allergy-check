@@ -1,0 +1,1575 @@
+{
+ "version": 1,
+ "about": "Shared test vectors of the menu allergy check. Each case: an allergy list, a menu (typed text OR the on-device reader reply) and optionally a recorded cloud recipe reply; expect = the dishes with their mark and every finding (mark, kind, allergen, reason). Run by tests/or38-vectors.test.ts (Node) and tests/e2e/vectors.spec.ts (built page, Chromium).",
+ "cases": [
+  {
+   "id": "T01-listed-name",
+   "note": "allergen word in the dish name -> Avoid",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "menuText": "Peanut Butter Cookie",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Peanut Butter Cookie",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Peanut",
+        "reason": "Peanut is listed on the menu (\"peanut\" in the dish name)."
+       },
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Peanut",
+        "reason": "Peanut may be hidden: FARE lists this food as a possible peanut source (an ingredient or shared equipment)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T02-hidden-table",
+   "note": "hidden-source table hit, no cloud -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "menuText": "Pad Thai",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Pad Thai",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Peanut",
+        "reason": "Peanut may be hidden: pad thai is usually topped with crushed peanuts."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T03-printed-clean",
+   "note": "printed ingredients, none on the list, no cloud -> No listed allergen found",
+   "list": {
+    "allergens": [
+     "milk"
+    ],
+    "custom": []
+   },
+   "menuText": "Fruit Salad - apple, grape, mint",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Fruit Salad",
+      "mark": "no_listed",
+      "findings": [
+       {
+        "mark": "no_listed",
+        "kind": "placed",
+        "allergen": "",
+        "reason": "No allergen from your list appears in the menu text."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T04-no-ingredients-no-cloud",
+   "note": "no printed ingredients and no cloud -> Ask the kitchen (nothing placed)",
+   "list": {
+    "allergens": [
+     "egg"
+    ],
+    "custom": []
+   },
+   "menuText": "Green Curry",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Green Curry",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "unplaced",
+        "allergen": "",
+        "reason": "The menu does not say what is in this dish, and the cloud recipe step is not available (off or offline). Ask the kitchen."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T05-listed-ingredient",
+   "note": "allergen in the printed description -> Avoid",
+   "list": {
+    "allergens": [
+     "sesame"
+    ],
+    "custom": []
+   },
+   "menuText": "Noodle Bowl - noodles, tahini, scallion",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Noodle Bowl",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Sesame",
+        "reason": "Sesame is listed on the menu (\"tahini\" in the listed ingredient)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T06-custom-word",
+   "note": "a word the parent added to the list -> Avoid",
+   "list": {
+    "allergens": [],
+    "custom": [
+     "coconut"
+    ]
+   },
+   "menuText": "Coconut Rice - coconut milk, rice",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Coconut Rice",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "coconut",
+        "reason": "\"coconut\" from your list is on the menu (dish name)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T07-chinese-listed",
+   "note": "Chinese allergen word -> Avoid",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "menuText": "花生酱面",
+   "expect": {
+    "dishes": [
+     {
+      "name": "花生酱面",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Peanut",
+        "reason": "Peanut is listed on the menu (\"花生\" in the dish name)."
+       },
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Peanut",
+        "reason": "Peanut may be hidden: peanut paste is peanut."
+       },
+       {
+        "mark": "ask",
+        "kind": "untranslated",
+        "allergen": "",
+        "reason": "The app could not translate the dish name \"花生酱面\", so it cannot check it against your list. Ask the kitchen what is in this dish."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T08-chinese-hidden",
+   "note": "Chinese hidden-source word -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "menuText": "宫保鸡丁",
+   "expect": {
+    "dishes": [
+     {
+      "name": "宫保鸡丁",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Peanut",
+        "reason": "Peanut may be hidden: kung pao dishes usually have whole peanuts."
+       },
+       {
+        "mark": "ask",
+        "kind": "untranslated",
+        "allergen": "",
+        "reason": "The app could not translate the dish name \"宫保鸡丁\", so it cannot check it against your list. Ask the kitchen what is in this dish."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T09-bilingual-name",
+   "note": "name with English after a slash, hidden source -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "menuText": "宫保鸡丁 / Kung Pao Chicken",
+   "expect": {
+    "dishes": [
+     {
+      "name": "宫保鸡丁",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Peanut",
+        "reason": "Peanut may be hidden: kung pao dishes usually have whole peanuts."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T10-strictest-wins",
+   "note": "two allergens: Avoid beats Ask",
+   "list": {
+    "allergens": [
+     "peanut",
+     "fish"
+    ],
+    "custom": []
+   },
+   "menuText": "Pad Thai - rice noodles, peanuts, tofu",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Pad Thai",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Peanut",
+        "reason": "Peanut is listed on the menu (\"peanut\" in the listed ingredient)."
+       },
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Peanut",
+        "reason": "Peanut may be hidden: pad thai is usually topped with crushed peanuts."
+       },
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Fish",
+        "reason": "Fish may be hidden: pad thai sauce contains fish sauce."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T11-spanish",
+   "note": "Spanish allergen word -> Avoid",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "menuText": "Pollo con cacahuete",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Pollo con cacahuete",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Peanut",
+        "reason": "Peanut is listed on the menu (\"cacahuete\" in the dish name)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T12-japanese",
+   "note": "Japanese allergen word -> Avoid",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "menuText": "ピーナッツバター",
+   "expect": {
+    "dishes": [
+     {
+      "name": "ピーナッツバター",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Peanut",
+        "reason": "Peanut is listed on the menu (\"ピーナッツ\" in the dish name)."
+       },
+       {
+        "mark": "ask",
+        "kind": "untranslated",
+        "allergen": "",
+        "reason": "The app could not translate the dish name \"ピーナッツバター\", so it cannot check it against your list. Ask the kitchen what is in this dish."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T13-thai-hidden",
+   "note": "Thai hidden-source word -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "menuText": "ผัดไทย",
+   "expect": {
+    "dishes": [
+     {
+      "name": "ผัดไทย",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Peanut",
+        "reason": "Peanut may be hidden: pad thai is usually topped with crushed peanuts."
+       },
+       {
+        "mark": "ask",
+        "kind": "untranslated",
+        "allergen": "",
+        "reason": "The app could not translate the dish name \"ผัดไทย\", so it cannot check it against your list. Ask the kitchen what is in this dish."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T14-price-bullet",
+   "note": "bullet and price removed, hidden source -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "menuText": "1. Satay Chicken Skewers $12.50",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Satay Chicken Skewers",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Peanut",
+        "reason": "Peanut may be hidden: satay sauce is usually made with ground peanuts."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T15-comma-line",
+   "note": "one line of dishes split at commas, no cloud",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "menuText": "Pad Thai, Green Curry, Mango Sticky Rice",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Pad Thai",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Peanut",
+        "reason": "Peanut may be hidden: pad thai is usually topped with crushed peanuts."
+       }
+      ]
+     },
+     {
+      "name": "Green Curry",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "unplaced",
+        "allergen": "",
+        "reason": "The menu does not say what is in this dish, and the cloud recipe step is not available (off or offline). Ask the kitchen."
+       }
+      ]
+     },
+     {
+      "name": "Mango Sticky Rice",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "unplaced",
+        "allergen": "",
+        "reason": "The menu does not say what is in this dish, and the cloud recipe step is not available (off or offline). Ask the kitchen."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T16-fish-direct",
+   "note": "fish word in the description -> Avoid",
+   "list": {
+    "allergens": [
+     "fish"
+    ],
+    "custom": []
+   },
+   "menuText": "Caesar Salad - romaine, parmesan, anchovy, croutons",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Caesar Salad",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Fish",
+        "reason": "Fish is listed on the menu (\"anchovy\" in the listed ingredient)."
+       },
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Fish",
+        "reason": "Fish may be hidden: caesar dressing contains anchovy."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T17-egg-yolk",
+   "note": "egg word in the description -> Avoid",
+   "list": {
+    "allergens": [
+     "egg"
+    ],
+    "custom": []
+   },
+   "menuText": "Crème brûlée - cream, egg yolks, sugar",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Crème brûlée",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Egg",
+        "reason": "Egg is listed on the menu (\"egg\" in the listed ingredient)."
+       },
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Egg",
+        "reason": "Egg may be hidden: creme brulee is made with egg yolk."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T18-mollusc-italian",
+   "note": "Italian allergen word -> Avoid",
+   "list": {
+    "allergens": [
+     "mollusc"
+    ],
+    "custom": []
+   },
+   "menuText": "Spaghetti alle vongole",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Spaghetti alle vongole",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Molluscs",
+        "reason": "Molluscs is listed on the menu (\"vongole\" in the dish name)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T19-ignore-list",
+   "note": "coconut milk is not milk (ignore list) -> No listed allergen found",
+   "list": {
+    "allergens": [
+     "milk"
+    ],
+    "custom": []
+   },
+   "menuText": "Thai Soup - coconut milk, lemongrass, mushrooms",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Thai Soup",
+      "mark": "no_listed",
+      "findings": [
+       {
+        "mark": "no_listed",
+        "kind": "placed",
+        "allergen": "",
+        "reason": "No allergen from your list appears in the menu text."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "T20-section-skipped",
+   "note": "a section heading line is skipped, the dish under it is checked",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "menuText": "STARTERS\nSpring Roll - cabbage, carrot, wrapper",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Spring Roll",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Peanut",
+        "reason": "Peanut may be hidden: some spring rolls come with a peanut dip."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "D01-section-heading",
+   "note": "a section heading read as a dish -> Ask the kitchen (merged dishes)",
+   "list": {
+    "allergens": [
+     "milk"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Appetizers\",\"ingredients\":[]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Appetizers",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "variable",
+        "allergen": "",
+        "reason": "\"Appetizers\" looks like a menu section, not one dish: the photo read may have merged several dishes here. Ask the kitchen about each dish under it."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "D02-variable-dish",
+   "note": "soup of the day changes daily -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "milk"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Soup of the day\",\"ingredients\":[{\"text\":\"broth\",\"english\":\"broth\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Soup of the day",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "variable",
+        "allergen": "",
+        "reason": "\"Soup of the day\" changes from day to day or cook to cook (\"soup of the day\"), so no recipe can be trusted. Ask the kitchen what is in it today."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "D03-untranslated-name",
+   "note": "dish name in a script the app cannot translate, no English -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"zh\",\"dishes\":[{\"name\":\"海鮮炒飯\",\"ingredients\":[]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "海鮮炒飯",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "untranslated",
+        "allergen": "",
+        "reason": "The app could not translate the dish name \"海鮮炒飯\", so it cannot check it against your list. Ask the kitchen what is in this dish."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "D04-english-name-hit",
+   "note": "allergen in the English name of a Chinese dish -> Avoid",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"zh\",\"dishes\":[{\"name\":\"花生醬麵\",\"nameEnglish\":\"Peanut Sauce Noodles\",\"ingredients\":[]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "花生醬麵",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Peanut",
+        "reason": "Peanut is listed on the menu (\"花生\" in the dish name)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "D05-duplicates-dropped",
+   "note": "same dish name twice (different case) is read once",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Satay Chicken\",\"ingredients\":[]},{\"name\":\"satay chicken\",\"ingredients\":[]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Satay Chicken",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Peanut",
+        "reason": "Peanut may be hidden: satay sauce is usually made with ground peanuts."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C01-usually-with-hit",
+   "note": "cloud \"usually\" and the printed ingredients show it -> Avoid",
+   "list": {
+    "allergens": [
+     "milk"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Margherita Pizza\",\"ingredients\":[{\"text\":\"tomato\",\"english\":\"tomato\"},{\"text\":\"mozzarella\",\"english\":\"mozzarella\"},{\"text\":\"basil\",\"english\":\"basil\"}]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Margherita Pizza\",\"confident\":true,\"ingredients\":[{\"name\":\"mozzarella\",\"level\":\"essential\"}],\"ratings\":[{\"allergen\":\"milk\",\"rating\":\"usually\",\"why\":\"mozzarella\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Margherita Pizza",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Milk",
+        "reason": "Milk is listed on the menu (\"mozzarella\" in the listed ingredient)."
+       },
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Milk",
+        "reason": "Milk may be hidden: pizza is topped with cheese."
+       },
+       {
+        "mark": "avoid",
+        "kind": "rated",
+        "allergen": "Milk",
+        "reason": "Milk: this dish usually contains it (mozzarella)."
+       },
+       {
+        "mark": "avoid",
+        "kind": "typical",
+        "allergen": "Milk",
+        "reason": "Milk: mozzarella is an essential part of a typical recipe for this dish."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C02-usually-printed-clean",
+   "note": "cloud \"usually\" but a printed list shows no egg -> Ask the kitchen (a printed list contradicts the guess)",
+   "list": {
+    "allergens": [
+     "egg"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Vegetable Rice\",\"ingredients\":[{\"text\":\"rice\",\"english\":\"rice\"},{\"text\":\"carrot\",\"english\":\"carrot\"},{\"text\":\"peas\",\"english\":\"peas\"}]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Vegetable Rice\",\"confident\":true,\"ingredients\":[{\"name\":\"rice\",\"level\":\"essential\"}],\"ratings\":[{\"allergen\":\"egg\",\"rating\":\"usually\",\"why\":\"scrambled egg\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Vegetable Rice",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "no_listed",
+        "kind": "placed",
+        "allergen": "",
+        "reason": "No allergen from your list appears in the menu text."
+       },
+       {
+        "mark": "ask",
+        "kind": "rated",
+        "allergen": "Egg",
+        "reason": "Egg: a typical version usually contains it (scrambled egg), but the printed ingredients do not show it. Ask the kitchen."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C03-usually-no-printed",
+   "note": "cloud \"usually\" and no printed ingredients -> Avoid",
+   "list": {
+    "allergens": [
+     "wheat"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Spaghetti\",\"ingredients\":[]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Spaghetti\",\"confident\":true,\"ingredients\":[{\"name\":\"pasta\",\"level\":\"essential\"}],\"ratings\":[{\"allergen\":\"wheat\",\"rating\":\"usually\",\"why\":\"pasta is wheat\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Spaghetti",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Wheat / gluten",
+        "reason": "Wheat / gluten is listed on the menu (\"spaghetti\" in the dish name)."
+       },
+       {
+        "mark": "avoid",
+        "kind": "rated",
+        "allergen": "Wheat / gluten",
+        "reason": "Wheat / gluten: this dish usually contains it (pasta is wheat)."
+       },
+       {
+        "mark": "avoid",
+        "kind": "typical",
+        "allergen": "Wheat / gluten",
+        "reason": "Wheat / gluten: pasta is an essential part of a typical recipe for this dish."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C04-often-peanut",
+   "note": "cloud \"often\" raises Ask for peanut",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Noodle Salad\",\"ingredients\":[]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Noodle Salad\",\"confident\":true,\"ingredients\":[{\"name\":\"noodles\",\"level\":\"essential\"}],\"ratings\":[{\"allergen\":\"peanut\",\"rating\":\"often\",\"why\":\"a peanut dressing\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Noodle Salad",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "rated",
+        "allergen": "Peanut",
+        "reason": "Peanut: common versions of this dish contain it (a peanut dressing)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C05-often-milk-skipped",
+   "note": "cloud \"often\" alone does not raise Ask for milk; nothing else found -> No listed allergen found",
+   "list": {
+    "allergens": [
+     "milk"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Tomato Soup\",\"ingredients\":[]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Tomato Soup\",\"confident\":true,\"ingredients\":[{\"name\":\"tomato\",\"level\":\"essential\"}],\"ratings\":[{\"allergen\":\"milk\",\"rating\":\"often\",\"why\":\"a cream topping\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Tomato Soup",
+      "mark": "no_listed",
+      "findings": [
+       {
+        "mark": "no_listed",
+        "kind": "placed",
+        "allergen": "",
+        "reason": "No allergen from your list appears in the typical recipe."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C06-unknown-rating",
+   "note": "cloud \"unknown\" for a listed allergen -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "sesame"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"House Dressing\",\"ingredients\":[]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"House Dressing\",\"confident\":true,\"ingredients\":[{\"name\":\"oil\",\"level\":\"essential\"}],\"ratings\":[{\"allergen\":\"sesame\",\"rating\":\"unknown\",\"why\":\"recipe varies\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "House Dressing",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Sesame",
+        "reason": "Sesame may be hidden: Asian dressings often contain sesame oil."
+       },
+       {
+        "mark": "ask",
+        "kind": "variable",
+        "allergen": "",
+        "reason": "\"House Dressing\" changes from day to day or cook to cook (\"house\"), so no recipe can be trusted. Ask the kitchen what is in it today."
+       },
+       {
+        "mark": "ask",
+        "kind": "rated",
+        "allergen": "Sesame",
+        "reason": "Sesame: the cloud lookup could not say whether this dish contains it (recipe varies). Ask the kitchen."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C07-essential-ingredient",
+   "note": "allergen is an essential recipe ingredient -> Avoid",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Nut Brittle\",\"ingredients\":[]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Nut Brittle\",\"confident\":true,\"ingredients\":[{\"name\":\"peanuts\",\"level\":\"essential\"},{\"name\":\"sugar\",\"level\":\"essential\"}],\"ratings\":[{\"allergen\":\"peanut\",\"rating\":\"rarely\",\"why\":\"\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Nut Brittle",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Peanut",
+        "reason": "Peanut may be hidden: brittle is usually made with peanuts."
+       },
+       {
+        "mark": "avoid",
+        "kind": "typical",
+        "allergen": "Peanut",
+        "reason": "Peanut: peanuts is an essential part of a typical recipe for this dish."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C08-common-ingredient",
+   "note": "allergen is a common (not essential) recipe ingredient -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "milk"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Mashed Potatoes\",\"ingredients\":[]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Mashed Potatoes\",\"confident\":true,\"ingredients\":[{\"name\":\"potato\",\"level\":\"essential\"},{\"name\":\"butter\",\"level\":\"common\"}],\"ratings\":[{\"allergen\":\"milk\",\"rating\":\"rarely\",\"why\":\"\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Mashed Potatoes",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Milk",
+        "reason": "Milk may be hidden: mashed potato usually has milk and butter."
+       },
+       {
+        "mark": "ask",
+        "kind": "typical",
+        "allergen": "Milk",
+        "reason": "Milk: butter is commonly in this dish (a typical recipe, not the menu)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C09-possible-ingredient",
+   "note": "allergen is a possible ingredient -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "fish"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Fried Rice Bowl\",\"ingredients\":[]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Fried Rice Bowl\",\"confident\":true,\"ingredients\":[{\"name\":\"rice\",\"level\":\"essential\"},{\"name\":\"anchovy\",\"level\":\"possible\"}],\"ratings\":[{\"allergen\":\"fish\",\"rating\":\"rarely\",\"why\":\"\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Fried Rice Bowl",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "typical",
+        "allergen": "Fish",
+        "reason": "Fish: anchovy is sometimes in this dish (a typical recipe, not the menu)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C10-hidden-in-recipe",
+   "note": "hidden-source word inside the recipe -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Chicken Skewers\",\"ingredients\":[]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Chicken Skewers\",\"confident\":true,\"ingredients\":[{\"name\":\"chicken\",\"level\":\"essential\"},{\"name\":\"satay sauce\",\"level\":\"common\"}],\"ratings\":[{\"allergen\":\"peanut\",\"rating\":\"rarely\",\"why\":\"\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Chicken Skewers",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "typical",
+        "allergen": "Peanut",
+        "reason": "Peanut may be hidden: satay sauce is usually made with ground peanuts (found in a typical recipe: satay sauce)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C11-not-confident",
+   "note": "cloud does not know the dish -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "egg"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Zorblax Surprise\",\"ingredients\":[]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Zorblax Surprise\",\"confident\":false,\"ingredients\":[],\"ratings\":[]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Zorblax Surprise",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "unplaced",
+        "allergen": "",
+        "reason": "The typical recipe of this dish could not be worked out with confidence. Ask the kitchen what is in it."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C12-cloud-fails-no-ingredients",
+   "note": "cloud step fails, no printed ingredients -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "egg"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Chicken Curry\",\"ingredients\":[]}]}",
+   "cloudFails": true,
+   "expect": {
+    "dishes": [
+     {
+      "name": "Chicken Curry",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "unplaced",
+        "allergen": "",
+        "reason": "The cloud step failed (vector: cloud fails). The menu does not say what is in this dish. Ask the kitchen."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C13-cloud-fails-printed-clean",
+   "note": "cloud step fails, printed ingredients clean -> Ask the kitchen (a printed list can leave out sauces and garnishes)",
+   "list": {
+    "allergens": [
+     "egg"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Garden Salad\",\"ingredients\":[{\"text\":\"lettuce\",\"english\":\"lettuce\"},{\"text\":\"cucumber\",\"english\":\"cucumber\"},{\"text\":\"tomato\",\"english\":\"tomato\"}]}]}",
+   "cloudFails": true,
+   "expect": {
+    "dishes": [
+     {
+      "name": "Garden Salad",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "no_listed",
+        "kind": "placed",
+        "allergen": "",
+        "reason": "No allergen from your list appears in the menu text."
+       },
+       {
+        "mark": "ask",
+        "kind": "unplaced",
+        "allergen": "",
+        "reason": "The cloud step failed (vector: cloud fails). A printed ingredient list can leave out sauces and garnishes. Ask the kitchen."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C14-offline-printed-hidden",
+   "note": "no cloud, printed ingredient is a hidden source -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "fish"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Salad\",\"ingredients\":[{\"text\":\"lettuce\",\"english\":\"lettuce\"},{\"text\":\"caesar dressing\",\"english\":\"caesar dressing\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Salad",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Fish",
+        "reason": "Fish may be hidden: caesar dressing contains anchovy."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C15-untranslated-recipe",
+   "note": "cloud ingredient names the app cannot read -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"House Special\",\"ingredients\":[{\"text\":\"noodles\",\"english\":\"noodles\"}]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"House Special\",\"confident\":true,\"ingredients\":[{\"name\":\"麵\",\"level\":\"essential\"},{\"name\":\"醬\",\"level\":\"common\"}],\"ratings\":[{\"allergen\":\"peanut\",\"rating\":\"rarely\",\"why\":\"\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "House Special",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "variable",
+        "allergen": "",
+        "reason": "\"House Special\" changes from day to day or cook to cook (\"house\"), so no recipe can be trusted. Ask the kitchen what is in it today."
+       },
+       {
+        "mark": "ask",
+        "kind": "untranslated",
+        "allergen": "",
+        "reason": "The app could not translate \"麵\", \"醬\", so it cannot check it against your list. Ask the kitchen what is in this dish."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C16-all-rarely",
+   "note": "confident recipe, nothing from the list -> No listed allergen found",
+   "list": {
+    "allergens": [
+     "peanut",
+     "sesame"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Plain Rice\",\"ingredients\":[]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Plain Rice\",\"confident\":true,\"ingredients\":[{\"name\":\"rice\",\"level\":\"essential\"}],\"ratings\":[{\"allergen\":\"peanut\",\"rating\":\"rarely\",\"why\":\"\"},{\"allergen\":\"sesame\",\"rating\":\"rarely\",\"why\":\"\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Plain Rice",
+      "mark": "no_listed",
+      "findings": [
+       {
+        "mark": "no_listed",
+        "kind": "placed",
+        "allergen": "",
+        "reason": "No allergen from your list appears in the typical recipe."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C17-printed-never-lowered",
+   "note": "printed peanut stays Avoid even when the cloud says rarely",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Peanut Noodles\",\"ingredients\":[{\"text\":\"noodles\",\"english\":\"noodles\"},{\"text\":\"peanuts\",\"english\":\"peanuts\"}]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Peanut Noodles\",\"confident\":true,\"ingredients\":[{\"name\":\"noodles\",\"level\":\"essential\"}],\"ratings\":[{\"allergen\":\"peanut\",\"rating\":\"rarely\",\"why\":\"\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Peanut Noodles",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Peanut",
+        "reason": "Peanut is listed on the menu (\"peanut\" in the dish name)."
+       },
+       {
+        "mark": "no_listed",
+        "kind": "placed",
+        "allergen": "",
+        "reason": "No allergen from your list appears in the typical recipe."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C18-dish-missing-from-reply",
+   "note": "the cloud reply holds only one of two dishes; the other is Ask the kitchen",
+   "list": {
+    "allergens": [
+     "egg"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Plain Noodles\",\"ingredients\":[{\"text\":\"noodles\",\"english\":\"noodles\"}]},{\"name\":\"Omelette\",\"ingredients\":[]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Omelette\",\"confident\":true,\"ingredients\":[{\"name\":\"egg\",\"level\":\"essential\"}],\"ratings\":[{\"allergen\":\"egg\",\"rating\":\"usually\",\"why\":\"eggs\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Plain Noodles",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "no_listed",
+        "kind": "placed",
+        "allergen": "",
+        "reason": "No allergen from your list appears in the menu text."
+       },
+       {
+        "mark": "ask",
+        "kind": "unplaced",
+        "allergen": "",
+        "reason": "The cloud lookup could not work out the typical recipe of this dish, and a printed ingredient list may be incomplete. Ask the kitchen what is in it."
+       }
+      ]
+     },
+     {
+      "name": "Omelette",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Egg",
+        "reason": "Egg is listed on the menu (\"omelette\" in the dish name)."
+       },
+       {
+        "mark": "avoid",
+        "kind": "rated",
+        "allergen": "Egg",
+        "reason": "Egg: this dish usually contains it (eggs)."
+       },
+       {
+        "mark": "avoid",
+        "kind": "typical",
+        "allergen": "Egg",
+        "reason": "Egg: egg is an essential part of a typical recipe for this dish."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C19-tree-nut-often",
+   "note": "cloud \"often\" raises Ask for tree nuts",
+   "list": {
+    "allergens": [
+     "tree_nut"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Pesto Pasta\",\"ingredients\":[]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Pesto Pasta\",\"confident\":true,\"ingredients\":[{\"name\":\"basil\",\"level\":\"essential\"}],\"ratings\":[{\"allergen\":\"tree_nut\",\"rating\":\"often\",\"why\":\"pine nuts or walnuts\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Pesto Pasta",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Tree nuts",
+        "reason": "Tree nuts may be hidden: pesto is traditionally made with pine nuts."
+       },
+       {
+        "mark": "ask",
+        "kind": "rated",
+        "allergen": "Tree nuts",
+        "reason": "Tree nuts: common versions of this dish contain it (pine nuts or walnuts)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C20-shellfish-printed",
+   "note": "crustacean word in the printed ingredients -> Avoid",
+   "list": {
+    "allergens": [
+     "crustacean"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Fried Rice\",\"ingredients\":[{\"text\":\"rice\",\"english\":\"rice\"},{\"text\":\"shrimp\",\"english\":\"shrimp\"}]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Fried Rice\",\"confident\":true,\"ingredients\":[{\"name\":\"rice\",\"level\":\"essential\"}],\"ratings\":[{\"allergen\":\"crustacean\",\"rating\":\"often\",\"why\":\"shrimp\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Fried Rice",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Crustaceans",
+        "reason": "Crustaceans is listed on the menu (\"shrimp\" in the listed ingredient)."
+       },
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Crustaceans",
+        "reason": "Crustaceans may be hidden: fried rice sometimes contains shrimp."
+       },
+       {
+        "mark": "no_listed",
+        "kind": "placed",
+        "allergen": "",
+        "reason": "No allergen from your list appears in the typical recipe."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C21-two-listed-mixed",
+   "note": "three dishes, three marks, two allergens",
+   "list": {
+    "allergens": [
+     "peanut",
+     "milk"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"en\",\"dishes\":[{\"name\":\"Green Salad\",\"ingredients\":[{\"text\":\"lettuce\",\"english\":\"lettuce\"},{\"text\":\"tomato\",\"english\":\"tomato\"}]},{\"name\":\"Peanut Soup\",\"ingredients\":[{\"text\":\"peanuts\",\"english\":\"peanuts\"}]},{\"name\":\"Pad Thai\",\"ingredients\":[]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"Green Salad\",\"confident\":true,\"ingredients\":[{\"name\":\"lettuce\",\"level\":\"essential\"}],\"ratings\":[{\"allergen\":\"peanut\",\"rating\":\"rarely\",\"why\":\"\"},{\"allergen\":\"milk\",\"rating\":\"rarely\",\"why\":\"\"}]},{\"name\":\"Peanut Soup\",\"confident\":true,\"ingredients\":[{\"name\":\"peanuts\",\"level\":\"essential\"}],\"ratings\":[{\"allergen\":\"peanut\",\"rating\":\"usually\",\"why\":\"peanuts\"},{\"allergen\":\"milk\",\"rating\":\"rarely\",\"why\":\"\"}]},{\"name\":\"Pad Thai\",\"confident\":true,\"ingredients\":[{\"name\":\"noodles\",\"level\":\"essential\"},{\"name\":\"peanuts\",\"level\":\"common\"}],\"ratings\":[{\"allergen\":\"peanut\",\"rating\":\"often\",\"why\":\"topping\"},{\"allergen\":\"milk\",\"rating\":\"rarely\",\"why\":\"\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "Green Salad",
+      "mark": "no_listed",
+      "findings": [
+       {
+        "mark": "no_listed",
+        "kind": "placed",
+        "allergen": "",
+        "reason": "No allergen from your list appears in the menu text."
+       },
+       {
+        "mark": "no_listed",
+        "kind": "placed",
+        "allergen": "",
+        "reason": "No allergen from your list appears in the typical recipe."
+       }
+      ]
+     },
+     {
+      "name": "Peanut Soup",
+      "mark": "avoid",
+      "findings": [
+       {
+        "mark": "avoid",
+        "kind": "listed",
+        "allergen": "Peanut",
+        "reason": "Peanut is listed on the menu (\"peanut\" in the dish name)."
+       },
+       {
+        "mark": "avoid",
+        "kind": "rated",
+        "allergen": "Peanut",
+        "reason": "Peanut: this dish usually contains it (peanuts)."
+       },
+       {
+        "mark": "avoid",
+        "kind": "typical",
+        "allergen": "Peanut",
+        "reason": "Peanut: peanuts is an essential part of a typical recipe for this dish."
+       }
+      ]
+     },
+     {
+      "name": "Pad Thai",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Peanut",
+        "reason": "Peanut may be hidden: pad thai is usually topped with crushed peanuts."
+       },
+       {
+        "mark": "ask",
+        "kind": "rated",
+        "allergen": "Peanut",
+        "reason": "Peanut: common versions of this dish contain it (topping)."
+       },
+       {
+        "mark": "ask",
+        "kind": "typical",
+        "allergen": "Peanut",
+        "reason": "Peanut: peanuts is commonly in this dish (a typical recipe, not the menu)."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "C22-japanese-translated",
+   "note": "Japanese dish with English ingredient names, peanut in the recipe as common -> Ask the kitchen",
+   "list": {
+    "allergens": [
+     "peanut"
+    ],
+    "custom": []
+   },
+   "deviceReply": "{\"language\":\"ja\",\"dishes\":[{\"name\":\"担々麺\",\"nameEnglish\":\"Dan Dan Noodles\",\"ingredients\":[{\"text\":\"ラー油\",\"english\":\"chili oil\"}]}]}",
+   "cloudReply": "{\"dishes\":[{\"name\":\"担々麺\",\"confident\":true,\"ingredients\":[{\"name\":\"noodles\",\"level\":\"essential\"},{\"name\":\"peanut paste\",\"level\":\"common\"}],\"ratings\":[{\"allergen\":\"peanut\",\"rating\":\"often\",\"why\":\"sesame and peanut paste\"}]}]}",
+   "expect": {
+    "dishes": [
+     {
+      "name": "担々麺",
+      "mark": "ask",
+      "findings": [
+       {
+        "mark": "ask",
+        "kind": "hidden",
+        "allergen": "Peanut",
+        "reason": "Peanut may be hidden: dan dan sauce often uses peanut or sesame paste."
+       },
+       {
+        "mark": "ask",
+        "kind": "rated",
+        "allergen": "Peanut",
+        "reason": "Peanut: common versions of this dish contain it (sesame and peanut paste)."
+       },
+       {
+        "mark": "ask",
+        "kind": "typical",
+        "allergen": "Peanut",
+        "reason": "Peanut: peanut paste is commonly in this dish (a typical recipe, not the menu)."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
