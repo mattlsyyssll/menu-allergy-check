@@ -1,0 +1,255 @@
+{
+ "set": "kit/real-photos-fresh4",
+ "prompt": "v2",
+ "tot": {
+  "total": 248,
+  "strict": 229,
+  "tolerant": 239
+ },
+ "linesDropped": 9,
+ "usdPerMenu": 0.0053650166666666665,
+ "cloudSecPerMenu": 7.586833333333333,
+ "errors": [],
+ "perPhoto": [
+  {
+   "id": "Q01",
+   "language": "en",
+   "total": 35,
+   "tolerant": 35,
+   "strict": 34,
+   "dishesFinal": 35,
+   "stage": "done",
+   "persons": 0,
+   "faces": 0,
+   "ocrLines": 60,
+   "linesDropped": 0,
+   "charsSent": 2504,
+   "cloudMs": 6241,
+   "totalMs": 37901,
+   "usd": 0.0071517,
+   "fellBack": {
+    "local": false
+   }
+  },
+  {
+   "id": "Q02",
+   "language": "en",
+   "total": 6,
+   "tolerant": 6,
+   "strict": 6,
+   "dishesFinal": 11,
+   "stage": "done",
+   "persons": 2,
+   "faces": 0,
+   "ocrLines": 29,
+   "linesDropped": 0,
+   "charsSent": 490,
+   "cloudMs": 19750,
+   "totalMs": 26218,
+   "usd": 0.0025751999999999997,
+   "fellBack": {
+    "local": false
+   }
+  },
+  {
+   "id": "Q03",
+   "language": "en",
+   "total": 19,
+   "tolerant": 19,
+   "strict": 16,
+   "dishesFinal": 40,
+   "stage": "done",
+   "persons": 1,
+   "faces": 3,
+   "ocrLines": 38,
+   "linesDropped": 3,
+   "charsSent": 1290,
+   "cloudMs": 4376,
+   "totalMs": 24864,
+   "usd": 0.0050100000000000006,
+   "fellBack": {
+    "local": false
+   }
+  },
+  {
+   "id": "Q04",
+   "language": "zh",
+   "total": 43,
+   "tolerant": 42,
+   "strict": 42,
+   "dishesFinal": 47,
+   "stage": "done",
+   "persons": 0,
+   "faces": 10,
+   "ocrLines": 102,
+   "linesDropped": 1,
+   "charsSent": 3696,
+   "cloudMs": 7286,
+   "totalMs": 36241,
+   "usd": 0.0074988,
+   "fellBack": {
+    "local": false
+   }
+  },
+  {
+   "id": "Q05",
+   "language": "zh",
+   "total": 54,
+   "tolerant": 53,
+   "strict": 53,
+   "dishesFinal": 62,
+   "stage": "done",
+   "persons": 0,
+   "faces": 0,
+   "ocrLines": 122,
+   "linesDropped": 0,
+   "charsSent": 3454,
+   "cloudMs": 6288,
+   "totalMs": 36794,
+   "usd": 0.0086418,
+   "fellBack": {
+    "local": false
+   }
+  },
+  {
+   "id": "Q06",
+   "language": "zh",
+   "total": 36,
+   "tolerant": 36,
+   "strict": 34,
+   "dishesFinal": 56,
+   "stage": "done",
+   "persons": 0,
+   "faces": 0,
+   "ocrLines": 44,
+   "linesDropped": 0,
+   "charsSent": 769,
+   "cloudMs": 8143,
+   "totalMs": 23260,
+   "usd": 0.0082799,
+   "fellBack": {
+    "local": false
+   }
+  },
+  {
+   "id": "Q07",
+   "language": "ja",
+   "total": 11,
+   "tolerant": 9,
+   "strict": 8,
+   "dishesFinal": 21,
+   "stage": "done",
+   "persons": 0,
+   "faces": 0,
+   "ocrLines": 22,
+   "linesDropped": 0,
+   "charsSent": 305,
+   "cloudMs": 5439,
+   "totalMs": 14900,
+   "usd": 0.003247,
+   "fellBack": {
+    "local": false
+   }
+  },
+  {
+   "id": "Q08",
+   "language": "ja",
+   "total": 3,
+   "tolerant": 3,
+   "strict": 3,
+   "dishesFinal": 5,
+   "stage": "done",
+   "persons": 3,
+   "faces": 2,
+   "ocrLines": 23,
+   "linesDropped": 0,
+   "charsSent": 245,
+   "cloudMs": 5046,
+   "totalMs": 14432,
+   "usd": 0.0016458,
+   "fellBack": {
+    "local": false
+   }
+  },
+  {
+   "id": "Q09",
+   "language": "it",
+   "total": 12,
+   "tolerant": 12,
+   "strict": 12,
+   "dishesFinal": 88,
+   "stage": "done",
+   "persons": 0,
+   "faces": 0,
+   "ocrLines": 75,
+   "linesDropped": 0,
+   "charsSent": 1912,
+   "cloudMs": 8683,
+   "totalMs": 23919,
+   "usd": 0.0111815,
+   "fellBack": {
+    "local": false
+   }
+  },
+  {
+   "id": "Q10",
+   "language": "it",
+   "total": 15,
+   "tolerant": 13,
+   "strict": 13,
+   "dishesFinal": 16,
+   "stage": "done",
+   "persons": 0,
+   "faces": 0,
+   "ocrLines": 30,
+   "linesDropped": 0,
+   "charsSent": 1199,
+   "cloudMs": 5610,
+   "totalMs": 21186,
+   "usd": 0.0036617,
+   "fellBack": {
+    "local": false
+   }
+  },
+  {
+   "id": "Q11",
+   "language": "it",
+   "total": 3,
+   "tolerant": 3,
+   "strict": 3,
+   "dishesFinal": 5,
+   "stage": "done",
+   "persons": 0,
+   "faces": 0,
+   "ocrLines": 37,
+   "linesDropped": 0,
+   "charsSent": 760,
+   "cloudMs": 5622,
+   "totalMs": 17736,
+   "usd": 0.0019658999999999996,
+   "fellBack": {
+    "local": false
+   }
+  },
+  {
+   "id": "Q12",
+   "language": "en",
+   "total": 11,
+   "tolerant": 8,
+   "strict": 5,
+   "dishesFinal": 29,
+   "stage": "done",
+   "persons": 6,
+   "faces": 13,
+   "ocrLines": 5,
+   "linesDropped": 5,
+   "charsSent": 0,
+   "cloudMs": 8558,
+   "totalMs": 13130,
+   "usd": 0.0035209,
+   "fellBack": {
+    "local": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "P01": {
+  "W": 1920,
+  "H": 2560,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 183,
+  "ms_faces": 486
+ },
+ "P02": {
+  "W": 1920,
+  "H": 2560,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 185,
+  "ms_faces": 491
+ },
+ "P03": {
+  "W": 1920,
+  "H": 1446,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 148,
+  "ms_faces": 274
+ },
+ "P04": {
+  "W": 1920,
+  "H": 2560,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 188,
+  "ms_faces": 534
+ },
+ "P05": {
+  "W": 1920,
+  "H": 2550,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 174,
+  "ms_faces": 463
+ },
+ "P06": {
+  "W": 1920,
+  "H": 1440,
+  "persons": [
+   {
+    "left": 523,
+    "top": 1255,
+    "width": 812,
+    "height": 185
+   }
+  ],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 137,
+  "ms_faces": 271
+ },
+ "P07": {
+  "W": 1200,
+  "H": 800,
+  "persons": [
+   {
+    "left": 109,
+    "top": 601,
+    "width": 224,
+    "height": 197
+   }
+  ],
+  "faces": [
+   {
+    "left": 80,
+    "top": 587,
+    "width": 164,
+    "height": 213
+   },
+   {
+    "left": 244,
+    "top": 211,
+    "width": 58,
+    "height": 77
+   }
+  ],
+  "scores": [
+   0.93,
+   0.93,
+   0.93,
+   0.92,
+   0.92,
+   0.92,
+   0.92,
+   0.92,
+   0.91,
+   0.91,
+   0.91,
+   0.91
+  ],
+  "ms_persons": 134,
+  "ms_faces": 165
+ },
+ "P08": {
+  "W": 1920,
+  "H": 1440,
+  "persons": [
+   {
+    "left": 216,
+    "top": 936,
+    "width": 680,
+    "height": 497
+   }
+  ],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 138,
+  "ms_faces": 273
+ },
+ "P09": {
+  "W": 1920,
+  "H": 1440,
+  "persons": [
+   {
+    "left": 455,
+    "top": 776,
+    "width": 134,
+    "height": 313
+   },
+   {
+    "left": 329,
+    "top": 749,
+    "width": 58,
+    "height": 61
+   }
+  ],
+  "faces": [
+   {
+    "left": 551,
+    "top": 795,
+    "width": 44,
+    "height": 67
+   }
+  ],
+  "scores": [
+   0.66,
+   0.65,
+   0.65,
+   0.62,
+   0.62,
+   0.62,
+   0.59,
+   0.59,
+   0.58,
+   0.57,
+   0.55,
+   0.5
+  ],
+  "ms_persons": 135,
+  "ms_faces": 258
+ },
+ "P10": {
+  "W": 1695,
+  "H": 2560,
+  "persons": [],
+  "faces": [
+   {
+    "left": 1256,
+    "top": 1425,
+    "width": 83,
+    "height": 64
+   },
+   {
+    "left": 1163,
+    "top": 1115,
+    "width": 16,
+    "height": 21
+   }
+  ],
+  "scores": [
+   0.53,
+   0.51
+  ],
+  "ms_persons": 237,
+  "ms_faces": 470
+ },
+ "P11": {
+  "W": 1920,
+  "H": 2550,
+  "persons": [],
+  "faces": [
+   {
+    "left": 202,
+    "top": 81,
+    "width": 59,
+    "height": 89
+   }
+  ],
+  "scores": [
+   0.88,
+   0.88,
+   0.88,
+   0.87,
+   0.87,
+   0.87,
+   0.82,
+   0.78
+  ],
+  "ms_persons": 195,
+  "ms_faces": 468
+ },
+ "P12": {
+  "W": 1920,
+  "H": 1384,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 141,
+  "ms_faces": 263
+ }
+}

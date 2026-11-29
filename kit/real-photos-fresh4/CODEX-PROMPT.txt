@@ -1,0 +1,12 @@
+Task: independent check of an answer key for restaurant menu photos.
+
+The attached images are Q01.jpg to Q12.jpg, in that order. The file keys-to-check.md in the current folder lists, for each photo, the numbered dish names a person wrote down as printed (or handwritten) on that photo. "alt" lists other printed names of the same dish (another language or spelling). Entries marked "(marked uncertain)" were hard to read.
+
+Look at each photo carefully (zoom into regions as needed) and, for EVERY numbered entry, decide one of:
+- printed: the dish is on the photo and the name (and any alt) is spelled as printed (check accents, letters and Chinese or Japanese characters literally);
+- wrong spelling: the dish is there but the key spells it differently; give the printed spelling;
+- not a dish: a heading, drink, price, description, add-on or other non-dish;
+- unsure: you cannot tell from the photo.
+Then list MISSING dishes: dishes clearly printed or handwritten on the photo that the key does not list. Ignore drinks, optional add-ons, headings, prices, and ingredients mentioned only inside descriptions. A priced row that is only a list of ingredients under a heading counts as a dish. Do not count a correction also as missing.
+
+Output format, in Markdown. Start with one or two sentences on what you ignored. Then for each photo a block headed with the file name, containing a small table with rows "Key problems" (list entry numbers with the problem and the printed spelling, or "None."), "Missing dishes" (list them, or "None.") and "Counts" ("Checked N; confirmed N; problems N; missing N."). Entries not listed under key problems are taken as confirmed. End with one line: "TOTAL checked N, confirmed N, wrong N, not-a-dish N, missing N, unsure N." and one last line "Model: <your model name>".

@@ -1,0 +1,1 @@
+OR18: flash plan 16 calls, restarted y; v2 v1 read + image-only read merged; R/F/G v1 208/251=82.9% 409/435=94.0% 215/252=85.3% v2 221/251=88.0% 415/435=95.4% 224/252=88.9% (app scoring); set 3 199 dishes, hashed before y v1 84.9% v2 94.0%; cost v2 US$0.0052/menu; claim 90%+ y; tests TESTS

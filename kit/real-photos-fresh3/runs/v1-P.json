@@ -1,0 +1,86 @@
+{
+ "P01": {
+  "dishes": [
+   "MARGHERITA (pomodoro, mozzarella)",
+   "MARINARA (pomodoro, aglio)",
+   "NAPOLI (pomodoro, mozzarella, acciughe)",
+   "PROSCIUTTO (pomodoro, mozzarella, prosciutto cotto)",
+   "VEGETARIANA (pomodoro, mozzarella, verdure miste)",
+   "4 FORMAGGI (pomodoro, mozzarella, mix di formaggi)",
+   "CALABRESE (pomodoro, mozzarella, salame piccante)",
+   "CAPRESE (pomodoro fresco, mozzarella di bufala, basilico)",
+   "CRUDO (pomodoro, mozzarella, prosciutto crudo)",
+   "PROSCIUTTO E FUNGHI (pomodoro, mozzarella, prosciutto cotto, funghi)",
+   "FRODA (pomodoro, mozzarella, funghi porcini, pancetta)",
+   "BEBA (pomodoro, aglio, zucchine, rucola)",
+   "MICHI (pomodoro, mozzarella, gorgonzola, aglio, funghi)",
+   "TONNO E CIPOLLE (pomodoro, mozzarella, tonno, cipolle)",
+   "CALZONE (pomodoro, mozzarella, funghi, prosciutto cotto, uovo)",
+   "MASCARPONE E RUCOLA (pomodoro, mozzarella, mascarpone, rucola)",
+   "4 STAGIONI (pomodoro, mozzarella, carciofi, funghi, prosciutto cotto)",
+   "PIZZA BAMBINO (Margherita o prosciutto cotto)"
+  ],
+  "english": [
+   "Margherita (tomato, mozzarella)",
+   "Marinara (tomato, garlic)",
+   "Napoli (tomato, mozzarella, anchovies)",
+   "Prosciutto (tomato, mozzarella, cooked ham)",
+   "Vegetarian (tomato, mozzarella, mixed vegetables)",
+   "4 Cheeses (tomato, mozzarella, cheese mix)",
+   "Calabrese (tomato, mozzarella, spicy salami)",
+   "Caprese (fresh tomato, buffalo mozzarella, basil)",
+   "Crudo (tomato, mozzarella, raw ham)",
+   "Ham and Mushrooms (tomato, mozzarella, cooked ham, mushrooms)",
+   "Froda (tomato, mozzarella, porcini mushrooms, pancetta)",
+   "Beba (tomato, garlic, zucchini, arugula)",
+   "Michi (tomato, mozzarella, gorgonzola, garlic, mushrooms)",
+   "Tuna and Onions (tomato, mozzarella, tuna, onions)",
+   "Calzone (tomato, mozzarella, mushrooms, cooked ham, egg)",
+   "Mascarpone and Arugula (tomato, mozzarella, mascarpone, arugula)",
+   "4 Seasons (tomato, mozzarella, artichokes, mushrooms, cooked ham)",
+   "Kids Pizza (Margherita or cooked ham)"
+  ],
+  "ms": 10515,
+  "usage": {
+   "promptTokenCount": 1731,
+   "candidatesTokenCount": 856,
+   "thoughtsTokenCount": 0
+  },
+  "calls": 1
+ },
+ "P02": {
+  "dishes": [
+   "INSALATA DI GRANCHIO",
+   "POLENTA ALLA GRIGLIA",
+   "INSALATA DI POMODORI CON ACCIUGHE BIANCHI",
+   "INSALATA DI POLLO",
+   "PANINO DEL GIORNO - SANDWICH OF THE DAY",
+   "CACCIATORE DI CONIGLIO",
+   "FIOCCHI CON SALVIA E BURRO",
+   "BRACCIA DI VITELLO CON FUNGHI",
+   "PESCE ALLA GRIGLIA",
+   "RAVIOLI CON FUNGHI",
+   "PAPPARDELLE ALL' ANATRA"
+  ],
+  "english": [
+   "Crab Salad",
+   "Grilled Polenta",
+   "Tomato Salad with White Anchovies",
+   "Chicken Salad",
+   "Sandwich of the Day",
+   "Rabbit Cacciatore",
+   "Fiocchi with Sage and Butter",
+   "Veal Chop with Mushrooms",
+   "Grilled Fish",
+   "Ravioli with Mushrooms",
+   "Pappardelle with Duck"
+  ],
+  "ms": 4084,
+  "usage": {
+   "promptTokenCount": 1903,
+   "candidatesTokenCount": 401,
+   "thoughtsTokenCount": 0
+  },
+  "calls": 1
+ }
+}

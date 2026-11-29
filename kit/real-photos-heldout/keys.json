@@ -1,0 +1,658 @@
+{
+ "format": "real-photo-keys-v1",
+ "note": "Fresh held-out set H01-H10. Dish names read by a person (the AI session) from the photo, written and hashed BEFORE any run. No allergen facts. uncertain=true: partly hidden, cut off or hard to read; counted separately. Headings, prices, sides and drink-free text are not keyed.",
+ "menus": {
+  "H01": {
+   "language": "fr",
+   "photo": "oval chalkboard on a wall, three columns (starters, mains, desserts), handwriting, prices",
+   "source": {
+    "title": "File:Menu of Le Turbot, Dieppe 2026-05-09.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_Le_Turbot,_Dieppe_2026-05-09.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2026-05-09 18:54:40",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "6 huîtres"
+    },
+    {
+     "name": "12 huîtres"
+    },
+    {
+     "name": "6 huîtres chaudes à la crème de morilles"
+    },
+    {
+     "name": "Terrine du chef"
+    },
+    {
+     "name": "Bulots mayonnaises"
+    },
+    {
+     "name": "Foie gras (canard)"
+    },
+    {
+     "name": "Saumon fumé sauce gravlax"
+    },
+    {
+     "name": "Poêlée de St Jacques vinaigre balsamique"
+    },
+    {
+     "name": "Foie de lotte mariné"
+    },
+    {
+     "name": "Soupe de poissons"
+    },
+    {
+     "name": "Pot de harengs PDT tiède"
+    },
+    {
+     "name": "Gratin de moules et St Jacques"
+    },
+    {
+     "name": "Pavé de filet boeuf sauce poivre"
+    },
+    {
+     "name": "Fricassée de ris et rognon de veau aux morilles"
+    },
+    {
+     "name": "Creuille du pêcheur",
+     "uncertain": true
+    },
+    {
+     "name": "Aile de raie crème ou beurre câpres"
+    },
+    {
+     "name": "Duo turbot / St Jacques beurre langoustine"
+    },
+    {
+     "name": "Marmite sauce dieppoise"
+    },
+    {
+     "name": "Filets de turbot aux asperges"
+    },
+    {
+     "name": "St Jacques rôtis aux pleurotes"
+    },
+    {
+     "name": "Poêlée de St Jacques au balsamique"
+    },
+    {
+     "name": "St Jacques en gratin"
+    },
+    {
+     "name": "Filets de rougets barbets grillés à la provençale"
+    },
+    {
+     "name": "Mystère"
+    },
+    {
+     "name": "Baba au rhum"
+    },
+    {
+     "name": "Carpaccio d'ananas sirop verveine"
+    },
+    {
+     "name": "Profiteroles chocolat"
+    },
+    {
+     "name": "Tarte tatin"
+    },
+    {
+     "name": "Tarte citron spéculoos"
+    },
+    {
+     "name": "Trou normand"
+    },
+    {
+     "name": "Assiettes de 4 fromages normands"
+    },
+    {
+     "name": "Millefeuilles framboises"
+    }
+   ]
+  },
+  "H02": {
+   "language": "fr",
+   "photo": "A-frame chalkboard outside a shop, colour chalk, set of starters, mains and desserts, old writing ghosting on the board",
+   "source": {
+    "title": "File:Menu of Le Triple V, Caen 2025-03-28.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_Le_Triple_V,_Caen_2025-03-28.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2025-03-28 12:17:54",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Salade tricolore sauce citron tahin"
+    },
+    {
+     "name": "Tarte orientale"
+    },
+    {
+     "name": "Mijoté de blettes et oignons au beurre de cacahuètes"
+    },
+    {
+     "name": "Brookie"
+    },
+    {
+     "name": "Tartelette au citron"
+    },
+    {
+     "name": "Mousse au chocolat et cacahuètes caramélisées"
+    },
+    {
+     "name": "Cheesecake coco-framboise"
+    },
+    {
+     "name": "Sablé au beurre de cacahuètes"
+    }
+   ]
+  },
+  "H03": {
+   "language": "es",
+   "photo": "A-frame chalkboard seen from above at a slant, capital handwriting, menu of the day",
+   "source": {
+    "title": "File:Menu del dia Aupa.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_del_dia_Aupa.jpg",
+    "author": "Centenoyespelta",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "Taken on 30 November 2022",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Ensaladilla de puerros",
+     "uncertain": true
+    },
+    {
+     "name": "Revuelto de setas"
+    },
+    {
+     "name": "Pasta boloñesa"
+    },
+    {
+     "name": "Callos"
+    },
+    {
+     "name": "Secreto ibérico"
+    },
+    {
+     "name": "Dorada al horno"
+    }
+   ]
+  },
+  "H04": {
+   "language": "es",
+   "photo": "chalkboard menu of the day, large handwriting, last words cut off at the right edge",
+   "source": {
+    "title": "File:31 Spanish restaurant menu of the day (Menu del dia) in Madrid, Spain - blackboard menu sign.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:31_Spanish_restaurant_menu_of_the_day_(Menu_del_dia)_in_Madrid,_Spain_-_blackboard_menu_sign.jpg",
+    "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "date": "2009-09-06",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Ensalada mixta"
+    },
+    {
+     "name": "Espárragos a mayonesa",
+     "alt": "Espárragos con mayonesa"
+    },
+    {
+     "name": "Arroz a la cubana"
+    },
+    {
+     "name": "Calamares a la romana"
+    },
+    {
+     "name": "Dorada a la plancha"
+    },
+    {
+     "name": "Ciruta de lomo con patatas",
+     "uncertain": true
+    },
+    {
+     "name": "1/4 pollo a la brasa"
+    }
+   ]
+  },
+  "H05": {
+   "language": "en",
+   "photo": "chalkboard behind a counter, lower half hidden by a framed sign and cut off, handwriting",
+   "source": {
+    "title": "File:Malt Pier Bistro menu board, Newstead, Queensland.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Malt_Pier_Bistro_menu_board,_Newstead,_Queensland.jpg",
+    "author": "Kgbo",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2018-04-25 10:05:37",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Chef's omelette"
+    },
+    {
+     "name": "Housemade oven baked beans"
+    },
+    {
+     "name": "Sticky pork",
+     "uncertain": true
+    },
+    {
+     "name": "Housemade with grilled chicken",
+     "uncertain": true
+    }
+   ]
+  },
+  "H06": {
+   "language": "en",
+   "photo": "wide shot of a wall: small chalkboard with fine handwriting in four blocks (coffees, teas, snacks, drinks), much empty wall around it",
+   "source": {
+    "title": "File:Menu of Fitzalan Coffee Shop, Arundel Castle 2026-05-14.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_Fitzalan_Coffee_Shop,_Arundel_Castle_2026-05-14.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2026-05-14 10:41:37",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Americano"
+    },
+    {
+     "name": "Latte / Cappuccino"
+    },
+    {
+     "name": "Flat White"
+    },
+    {
+     "name": "Mocha"
+    },
+    {
+     "name": "Espresso"
+    },
+    {
+     "name": "Hot Chocolate"
+    },
+    {
+     "name": "English Breakfast"
+    },
+    {
+     "name": "Earl grey"
+    },
+    {
+     "name": "Decaf Breakfast"
+    },
+    {
+     "name": "Green tea"
+    },
+    {
+     "name": "Peppermint"
+    },
+    {
+     "name": "Raspberry parfait"
+    },
+    {
+     "name": "Chamomile",
+     "uncertain": true
+    },
+    {
+     "name": "Cake Slices"
+    },
+    {
+     "name": "Muffins"
+    },
+    {
+     "name": "Traybakes"
+    },
+    {
+     "name": "Shortbread"
+    },
+    {
+     "name": "Crisps"
+    },
+    {
+     "name": "Ice cream tubs"
+    },
+    {
+     "name": "Magnums"
+    },
+    {
+     "name": "Vegan Magnums"
+    },
+    {
+     "name": "Calippos"
+    },
+    {
+     "name": "Still water"
+    },
+    {
+     "name": "Sparkling water"
+    },
+    {
+     "name": "Folkingtons"
+    },
+    {
+     "name": "Coca cola"
+    },
+    {
+     "name": "Diet cola"
+    },
+    {
+     "name": "Kids juice"
+    }
+   ]
+  },
+  "H07": {
+   "language": "en",
+   "photo": "handwritten paper sheet taped to a chalkboard stand, crossed-out first line, bottom line cut off, plus two chalk labels",
+   "source": {
+    "title": "File:Menu of Kouzina, Brighton 2023-11-24.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_Kouzina,_Brighton_2023-11-24.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2023-11-24 13:21:46",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Frikase",
+     "uncertain": true
+    },
+    {
+     "name": "Kotosoupa"
+    },
+    {
+     "name": "Seftalia"
+    },
+    {
+     "name": "Pastitio"
+    },
+    {
+     "name": "Kouzina Wrap"
+    },
+    {
+     "name": "Moussaka"
+    },
+    {
+     "name": "Spanakopita"
+    },
+    {
+     "name": "Kolokefdethes"
+    },
+    {
+     "name": "Yahni"
+    },
+    {
+     "name": "Fakes"
+    },
+    {
+     "name": "Youvetsi",
+     "uncertain": true
+    },
+    {
+     "name": "Meze Plate"
+    },
+    {
+     "name": "Salad Bowl"
+    }
+   ]
+  },
+  "H08": {
+   "language": "zh (Traditional, Hong Kong Cantonese)",
+   "photo": "yellow handwritten price board in a street frame, photographed at a slant, two columns of dishes with prices",
+   "source": {
+    "title": "File:HK KTD 觀塘 Kwun Tong 駿業街 Tsun Yip Street restaurant food menu sign June 2021 SS2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_KTD_觀塘_Kwun_Tong_駿業街_Tsun_Yip_Street_restaurant_food_menu_sign_June_2021_SS2.jpg",
+    "author": "ShAfudi KWONGM",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2021-06-04 13:48:28",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "過橋肥牛生菜湯米",
+     "uncertain": true
+    },
+    {
+     "name": "XO醬肥牛炒意冬",
+     "uncertain": true
+    },
+    {
+     "name": "鹹魚雞粒炒飯"
+    },
+    {
+     "name": "炸雞脾拼薯條"
+    },
+    {
+     "name": "沙爹牛肉煎蛋公仔麵"
+    },
+    {
+     "name": "扎肉魚蛋蘿蔔米線"
+    },
+    {
+     "name": "水煮魚片湯薯粉",
+     "uncertain": true
+    },
+    {
+     "name": "切雞扎肉湯河粉"
+    },
+    {
+     "name": "乾炒牛肉河"
+    },
+    {
+     "name": "乾炒叉燒河"
+    },
+    {
+     "name": "星洲炒米粉"
+    },
+    {
+     "name": "廈門炒米粉"
+    },
+    {
+     "name": "楊州炒飯"
+    },
+    {
+     "name": "火腿蛋治",
+     "uncertain": true
+    },
+    {
+     "name": "蠔仔泡飯"
+    },
+    {
+     "name": "大獅啤酒特價",
+     "uncertain": true
+    }
+   ]
+  },
+  "H09": {
+   "language": "it+de",
+   "photo": "street scene: two painted boards beside a restaurant terrace, Italian dishes with German translations, people in the frame, boards small in the picture",
+   "source": {
+    "title": "File:Limone de garda3 0066 (5698179250).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Limone_de_garda3_0066_(5698179250).jpg",
+    "author": "gravitat-OFF from Germany",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "date": "Taken on 24 May 2006, 11:00",
+    "credit": "Limone de garda3 0066"
+   },
+   "dishes": [
+    {
+     "name": "Lasagne"
+    },
+    {
+     "name": "Cannelloni"
+    },
+    {
+     "name": "Ravioli"
+    },
+    {
+     "name": "Tris"
+    },
+    {
+     "name": "Zigeuner Schnitzel Pommes frites Salat"
+    },
+    {
+     "name": "Spaghetti Bella Vista"
+    },
+    {
+     "name": "Spaghetti al pomodoro"
+    },
+    {
+     "name": "Spaghetti alle vongole"
+    },
+    {
+     "name": "Würstel con patate fritte"
+    },
+    {
+     "name": "Spiedini alla griglia"
+    },
+    {
+     "name": "Cotoletta alla milanese"
+    },
+    {
+     "name": "Braciola"
+    },
+    {
+     "name": "Pollo con pommes"
+    },
+    {
+     "name": "Omelette natural"
+    },
+    {
+     "name": "Omelette con funghi o formaggio",
+     "uncertain": true
+    }
+   ]
+  },
+  "H10": {
+   "language": "en",
+   "photo": "three chalkboards on a wall (hot drinks, crêpes, galettes), handwriting in several colours, dense, prices",
+   "source": {
+    "title": "File:Menu of Oui Crêperie 2023-06-04.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_Oui_Crêperie_2023-06-04.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2023-06-04 12:31:41",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Espresso"
+    },
+    {
+     "name": "Macchiato"
+    },
+    {
+     "name": "Long Black (Americano)"
+    },
+    {
+     "name": "Cortado"
+    },
+    {
+     "name": "Flat White"
+    },
+    {
+     "name": "Latte"
+    },
+    {
+     "name": "Cappuccino"
+    },
+    {
+     "name": "Hot chocolate"
+    },
+    {
+     "name": "Mocha"
+    },
+    {
+     "name": "Tea"
+    },
+    {
+     "name": "Fresh Mint Tea"
+    },
+    {
+     "name": "Lemon & Sugar"
+    },
+    {
+     "name": "Suzette"
+    },
+    {
+     "name": "Cinnamon sugar & butter"
+    },
+    {
+     "name": "Beurre sucre / Jam"
+    },
+    {
+     "name": "Belgian chocolate"
+    },
+    {
+     "name": "Nutella"
+    },
+    {
+     "name": "Nutella & banana"
+    },
+    {
+     "name": "Strawberries & white chocolate"
+    },
+    {
+     "name": "Chocolate, banana, ice cream"
+    },
+    {
+     "name": "Biscoff spread + biscuits"
+    },
+    {
+     "name": "Salted caramel"
+    },
+    {
+     "name": "Maple syrup"
+    },
+    {
+     "name": "Grand Marnier & sugar or Calvados"
+    },
+    {
+     "name": "Mushrooms, cheddar, caramelised onions, spinach, toast garlic"
+    },
+    {
+     "name": "Veggie classic"
+    },
+    {
+     "name": "Goat's"
+    },
+    {
+     "name": "Vegan",
+     "uncertain": true
+    },
+    {
+     "name": "Classic"
+    },
+    {
+     "name": "Complète"
+    },
+    {
+     "name": "Funghi"
+    },
+    {
+     "name": "Chorizo"
+    },
+    {
+     "name": "The Boss"
+    }
+   ]
+  }
+ }
+}

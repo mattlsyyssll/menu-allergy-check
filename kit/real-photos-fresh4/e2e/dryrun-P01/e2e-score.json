@@ -1,0 +1,35 @@
+{
+ "set": "kit/real-photos-fresh3",
+ "prompt": "v2",
+ "tot": {
+  "total": 18,
+  "strict": 18,
+  "tolerant": 18
+ },
+ "linesDropped": 0,
+ "usdPerMenu": 0.0035440000000000003,
+ "cloudSecPerMenu": 4.291,
+ "errors": [],
+ "perPhoto": [
+  {
+   "id": "P01",
+   "language": "it",
+   "total": 18,
+   "tolerant": 18,
+   "strict": 18,
+   "dishesFinal": 18,
+   "stage": "done",
+   "persons": 0,
+   "faces": 0,
+   "ocrLines": 27,
+   "linesDropped": 0,
+   "charsSent": 1024,
+   "cloudMs": 4291,
+   "totalMs": 21688,
+   "usd": 0.0035440000000000003,
+   "fellBack": {
+    "local": false
+   }
+  }
+ ]
+}

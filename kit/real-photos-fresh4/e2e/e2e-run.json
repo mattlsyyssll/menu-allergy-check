@@ -1,0 +1,1281 @@
+{
+ "Q01": {
+  "totalMs": 37901,
+  "final": {
+   "stage": "done",
+   "warnings": [],
+   "readFlags": {
+    "shortRead": false,
+    "partsFailed": false,
+    "deviceFailed": false
+   },
+   "dishes": [
+    "CRACKLING PIG STICKS",
+    "PADRON PEPPERS",
+    "SICILIAN OLIVES",
+    "PIGS IN BLANKETS",
+    "ROASTED HARISSA AUBERGINE",
+    "HOUSE BAKED BREAD",
+    "THE GREYHOUND SCOTCH EGG",
+    "CRISPY SQUID & PRAWNS",
+    "CAMEMBERT & SAGE CROQUETTES",
+    "CHICKEN & MUSHROOM ARANCINI",
+    "THE FARMHOUSE",
+    "FISHERMAN'S BOARD",
+    "CORNISH FISH & CHIPS",
+    "SIRLOIN STEAK 10oz",
+    "WAGYU BEEF BURGER",
+    "THE GREYHOUND VEGAN BURGER",
+    "CHICKEN SCHNITZEL",
+    "PAN FRIED SEABASS",
+    "CONISBEE BUTCHER LAMB & MINT SAUSAGES",
+    "TAGLIATELLE CARBONARA",
+    "MIXED LEAF SALAD",
+    "TENDER STEM BROCOLLI",
+    "TOMATO & RED ONION SALAD",
+    "ONION RINGS",
+    "CHILLI & GARLIC GREEN BEANS",
+    "SMOKED GARLIC MASH",
+    "SKINNY FRIES",
+    "KOFFMANN'S HAND CUT CHIPS",
+    "BAKED VANILA CHEESECAKE",
+    "STICKY TOFFEE PUDDING",
+    "APPLE & CRUMBLE RHUBARB",
+    "THE GREYHOUND CHEESE SLATE",
+    "BISCOFF DOUGHNUTS",
+    "CHOCOLATE BROWNIE",
+    "TRIO OF DOUGHNUTS TO SHARE"
+   ]
+  },
+  "stats": {
+   "mode": "blur_image_text_cloud",
+   "ocrChars": 2504,
+   "ocrLines": 60,
+   "ocrMs": 30325,
+   "textSent": true,
+   "fellBackToLocal": false,
+   "personsBlurred": 0,
+   "facesBlurred": 0,
+   "ocrLinesDropped": 0,
+   "ocrCharsSent": 2504,
+   "imageSent": true,
+   "secondReadSent": true
+  },
+  "calls": [
+   {
+    "kind": "text+image",
+    "ms": 5694,
+    "usage": {
+     "promptTokenCount": 2144,
+     "candidatesTokenCount": 1176,
+     "totalTokenCount": 3320,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1102
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 1042
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   },
+   {
+    "kind": "image",
+    "ms": 6241,
+    "usage": {
+     "promptTokenCount": 1345,
+     "candidatesTokenCount": 1266,
+     "totalTokenCount": 2611,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1102
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 243
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   }
+  ],
+  "cloudMs": 6241,
+  "sentChars": 2504
+ },
+ "Q02": {
+  "totalMs": 26218,
+  "final": {
+   "stage": "done",
+   "warnings": [],
+   "readFlags": {
+    "shortRead": false,
+    "partsFailed": false,
+    "deviceFailed": false
+   },
+   "dishes": [
+    "FOUR SASHIMI",
+    "PUMPKIN AVACADO SALAD",
+    "TWICE COOKED ANGEL SHRIMP",
+    "CHARCOAL BURNT CRAB LEGS",
+    "RIB EYE STEAK",
+    "CHOCALATE PANNA COTTA",
+    "Japanese Tapas",
+    "Warm/Cold Sake",
+    "Craft Beer 'Hitachino'",
+    "Coffee / tea",
+    "Wine"
+   ]
+  },
+  "stats": {
+   "mode": "blur_image_text_cloud",
+   "ocrChars": 490,
+   "ocrLines": 29,
+   "ocrMs": 5346,
+   "textSent": true,
+   "fellBackToLocal": false,
+   "personsBlurred": 2,
+   "facesBlurred": 0,
+   "ocrLinesDropped": 0,
+   "ocrCharsSent": 490,
+   "imageSent": true,
+   "secondReadSent": true
+  },
+  "calls": [
+   {
+    "kind": "text+image",
+    "ms": 3519,
+    "usage": {
+     "promptTokenCount": 1477,
+     "candidatesTokenCount": 354,
+     "totalTokenCount": 1831,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 413
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   },
+   {
+    "kind": "image",
+    "ms": 19750,
+    "usage": {
+     "promptTokenCount": 1307,
+     "candidatesTokenCount": 342,
+     "totalTokenCount": 1649,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 243
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   }
+  ],
+  "cloudMs": 19750,
+  "sentChars": 490
+ },
+ "Q03": {
+  "totalMs": 24864,
+  "final": {
+   "stage": "done",
+   "warnings": [],
+   "readFlags": {
+    "shortRead": false,
+    "partsFailed": false,
+    "deviceFailed": false
+   },
+   "dishes": [
+    "Flaked sea salt edamame (ve)",
+    "Togarashi & flaked sea salt edamame (ve)",
+    "No waste house Kimchi (ve)",
+    "House Pickles (ve)",
+    "Yamu Fried Chicken",
+    "Shell-on king prawns, sake-miso butter",
+    "Pork gyoza, sesame soy dip",
+    "Shiitake mushroom gyoza, sesame soy dip (ve)",
+    "Crispy cauliflower, gochujang ginger glaze (ve)",
+    "Fried oyster mushrooms, sambal sweet chilli glaze (ve)",
+    "Miso aubergine, sticky ginger glaze, toasted walnuts (ve)",
+    "Tenderstem broccoli, chilli peanut relish (ve)",
+    "Twice-cooked crispy potatoes, crispy chilli oil, curry mayo (ve)",
+    "Korean fried Chicken bao, gochujang glaze, pickled cucumber",
+    "Korean fried Tofu bao, gochujang glaze, pickled cucumber (ve)",
+    "Teriyaki loaded fries, mayo, pickled onion, chilli peanuts (veo)",
+    "Kimchi loaded fries, Korean aioli, radish, kimchi, coriander (ve)",
+    "Chicken katsu curry",
+    "Tofu katsu curry, miso slaw, rice, house pickles (ve)",
+    "Steamed rice 3.5 (ve)",
+    "Extra sauce 1.5",
+    "Curry sauce 2,5 (ve)",
+    "House Pickles",
+    "Yamu Fried Chicken Karaage",
+    "Shell-on king prawns",
+    "Pork gyoza",
+    "Shiitake mushroom gyoza",
+    "Crispy cauliflower",
+    "Fried oyster mushrooms",
+    "Miso aubergine",
+    "Tenderstem broccoli",
+    "Twice-cooked crispy potatoes",
+    "Korean fried Chicken bao",
+    "Korean fried Tofu bao",
+    "Teriyaki loaded fries",
+    "Kimchi loaded fries",
+    "Tofu katsu curry",
+    "Steamed rice",
+    "Extra sauce",
+    "Curry sauce"
+   ]
+  },
+  "stats": {
+   "mode": "blur_image_text_cloud",
+   "ocrChars": 1297,
+   "ocrLines": 38,
+   "ocrMs": 19140,
+   "textSent": true,
+   "fellBackToLocal": false,
+   "personsBlurred": 1,
+   "facesBlurred": 3,
+   "ocrLinesDropped": 3,
+   "ocrCharsSent": 1290,
+   "imageSent": true,
+   "secondReadSent": true
+  },
+  "calls": [
+   {
+    "kind": "text+image",
+    "ms": 4307,
+    "usage": {
+     "promptTokenCount": 1755,
+     "candidatesTokenCount": 942,
+     "totalTokenCount": 2697,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 653
+      },
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1102
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   },
+   {
+    "kind": "image",
+    "ms": 4376,
+    "usage": {
+     "promptTokenCount": 1345,
+     "candidatesTokenCount": 690,
+     "totalTokenCount": 2035,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 243
+      },
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1102
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   }
+  ],
+  "cloudMs": 4376,
+  "sentChars": 1290
+ },
+ "Q04": {
+  "totalMs": 36241,
+  "final": {
+   "stage": "done",
+   "warnings": [],
+   "readFlags": {
+    "shortRead": false,
+    "partsFailed": false,
+    "deviceFailed": false
+   },
+   "dishes": [
+    "單拼小鍋米線",
+    "雙拼小鍋米線",
+    "三拼小鍋米線",
+    "四拼小鍋米線",
+    "單拼撈米線",
+    "雙拼撈米線",
+    "三拼撈米線",
+    "四拼撈米線",
+    "牛展",
+    "魚腐",
+    "海鮮魚卷",
+    "無骹骨",
+    "尤魚",
+    "金獎腩肉",
+    "豬頸肉",
+    "肥牛",
+    "魚蛋",
+    "海膽丸",
+    "生斤",
+    "臺灣貢丸",
+    "香甜蘿蔔",
+    "炸醬",
+    "魚皮餃",
+    "墨魚丸",
+    "腐竹",
+    "牛肝菌",
+    "鴨腎",
+    "豬潤",
+    "豬肚",
+    "雞中翼",
+    "豬皮",
+    "蟹粉蟹子丸",
+    "油菜",
+    "豬紅",
+    "芝士腸",
+    "冬菇",
+    "秀珍菇",
+    "黑木耳",
+    "豬大腸",
+    "紫菜",
+    "鹵水蛋",
+    "金菇",
+    "豆小",
+    "腐皮",
+    "海鮮",
+    "無錫骨",
+    "滷水蛋"
+   ]
+  },
+  "stats": {
+   "mode": "blur_image_text_cloud",
+   "ocrChars": 3707,
+   "ocrLines": 102,
+   "ocrMs": 27573,
+   "textSent": true,
+   "fellBackToLocal": false,
+   "personsBlurred": 0,
+   "facesBlurred": 10,
+   "ocrLinesDropped": 1,
+   "ocrCharsSent": 3696,
+   "imageSent": true,
+   "secondReadSent": true
+  },
+  "calls": [
+   {
+    "kind": "image",
+    "ms": 6851,
+    "usage": {
+     "promptTokenCount": 1307,
+     "candidatesTokenCount": 1220,
+     "totalTokenCount": 2527,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 243
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   },
+   {
+    "kind": "text+image",
+    "ms": 7286,
+    "usage": {
+     "promptTokenCount": 3014,
+     "candidatesTokenCount": 1261,
+     "totalTokenCount": 4275,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 1950
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   }
+  ],
+  "cloudMs": 7286,
+  "sentChars": 3696
+ },
+ "Q05": {
+  "totalMs": 36794,
+  "final": {
+   "stage": "done",
+   "warnings": [],
+   "readFlags": {
+    "shortRead": false,
+    "partsFailed": false,
+    "deviceFailed": false
+   },
+   "dishes": [
+    "吉列大蝦",
+    "吉列魚扒",
+    "芝士焗魚扒",
+    "火腿焗魚扒",
+    "海鮮大會",
+    "粟米魚扒",
+    "白菌魚扒",
+    "茄汁魚扒",
+    "白汁魚扒",
+    "吉列豬扒",
+    "法國豬扒",
+    "沙丹豬扒",
+    "俄羅斯豬扒",
+    "洋葱豬扒",
+    "薯仔燴豬扒",
+    "黑椒牛柳",
+    "白菌牛柳",
+    "T骨牛扒",
+    "英皇牛柳",
+    "西冷牛扒",
+    "洋葱牛扒",
+    "薯仔燴牛扒",
+    "馳名什扒",
+    "白菌燴牛脷",
+    "洋葱燴牛脷",
+    "薯仔燴牛脷",
+    "蕃茄燴牛脷",
+    "馬華特製雞扒",
+    "沙丹雞",
+    "燒雞火腿",
+    "焗葡國雞",
+    "白菌燴雞",
+    "薯仔燴雞",
+    "栗米雞翼",
+    "燒雞翼",
+    "白菌雞絲清湯",
+    "火腿雞絲清湯",
+    "粟米雞絲忌廉湯",
+    "白菌雞絲忌廉湯",
+    "火腿雞絲忌廉湯",
+    "周打魚湯",
+    "蕃茄忌廉湯",
+    "羅宋湯",
+    "焗洋葱湯",
+    "意大利菜湯",
+    "大蝦沙律",
+    "燒雞火腿沙律",
+    "火腿腸仔沙律",
+    "蛋沙律",
+    "蕃茄沙律",
+    "炸腰菓",
+    "炸蝦片",
+    "炸薯條",
+    "蒜茸或芝士焗青口",
+    "洋 蔥 豬 扒",
+    "洋 蔥 牛 扒",
+    "酹 名 什 扒",
+    "洋 蔥 燴 牛 脷",
+    "沙 丹 燴 雞",
+    "粟 米 雞",
+    "焗 洋 蔥 湯",
+    "炸 腰 果"
+   ]
+  },
+  "stats": {
+   "mode": "blur_image_text_cloud",
+   "ocrChars": 3454,
+   "ocrLines": 122,
+   "ocrMs": 29492,
+   "textSent": true,
+   "fellBackToLocal": false,
+   "personsBlurred": 0,
+   "facesBlurred": 0,
+   "ocrLinesDropped": 0,
+   "ocrCharsSent": 3454,
+   "imageSent": true,
+   "secondReadSent": true
+  },
+  "calls": [
+   {
+    "kind": "image",
+    "ms": 5084,
+    "usage": {
+     "promptTokenCount": 1307,
+     "candidatesTokenCount": 1267,
+     "totalTokenCount": 2574,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 243
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   },
+   {
+    "kind": "text+image",
+    "ms": 6288,
+    "usage": {
+     "promptTokenCount": 3024,
+     "candidatesTokenCount": 1670,
+     "totalTokenCount": 4694,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 1960
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   }
+  ],
+  "cloudMs": 6288,
+  "sentChars": 3454
+ },
+ "Q06": {
+  "totalMs": 23260,
+  "final": {
+   "stage": "done",
+   "warnings": [],
+   "readFlags": {
+    "shortRead": false,
+    "partsFailed": false,
+    "deviceFailed": false
+   },
+   "dishes": [
+    "鲍汁花菇扣鹅掌",
+    "客家手撕鸡",
+    "脆椒爆凤爪",
+    "椰菜回锅肉",
+    "尖椒酸菜炒大肠",
+    "黄皮焖猪尾",
+    "鲜沙姜焗鸽肾",
+    "一品全家福",
+    "豉汁凉瓜炒牛肉",
+    "砂锅花菜啫腩肉",
+    "豉汁蒸排骨",
+    "鸡蛋牛肉煮番茄",
+    "荷芹炒腊味",
+    "道窑肉丸蒸排骨",
+    "香菇四季豆焖鲍鱼仔",
+    "沙姜捞鹅什",
+    "上汤青瓜花",
+    "蒜茸炒树仔叶",
+    "山塘老水鱼",
+    "羊腩煲",
+    "缩骨大头鱼",
+    "大鱼头",
+    "桂花鱼",
+    "娃娃鱼",
+    "脆鳝",
+    "多宝鱼",
+    "珍珠斑",
+    "红立鱼",
+    "海鲜鱼",
+    "丁贵鱼",
+    "百花鲈",
+    "青立鱼",
+    "顺德炸牛奶",
+    "立鱼",
+    "鲈鱼",
+    "花鲈",
+    "贵妃鱼",
+    "鸡子",
+    "龙虾",
+    "明虾",
+    "九节虾",
+    "帝皇蟹",
+    "肉蟹",
+    "元贝",
+    "白贝",
+    "大花螺",
+    "牛娃",
+    "带壳生蚝",
+    "德食小炒皇",
+    "生蚝",
+    "鲍汁花菇扣鸭掌",
+    "一品金家福",
+    "道窖肉丸蒸排骨",
+    "百花鲩鱼",
+    "波龙",
+    "牛蛙"
+   ]
+  },
+  "stats": {
+   "mode": "blur_image_text_cloud",
+   "ocrChars": 769,
+   "ocrLines": 44,
+   "ocrMs": 13828,
+   "textSent": true,
+   "fellBackToLocal": false,
+   "personsBlurred": 0,
+   "facesBlurred": 0,
+   "ocrLinesDropped": 0,
+   "ocrCharsSent": 769,
+   "imageSent": true,
+   "secondReadSent": true
+  },
+  "calls": [
+   {
+    "kind": "image",
+    "ms": 6817,
+    "usage": {
+     "promptTokenCount": 1307,
+     "candidatesTokenCount": 1390,
+     "totalTokenCount": 2697,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 243
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   },
+   {
+    "kind": "text+image",
+    "ms": 8143,
+    "usage": {
+     "promptTokenCount": 2001,
+     "candidatesTokenCount": 1525,
+     "totalTokenCount": 3526,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 937
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   }
+  ],
+  "cloudMs": 8143,
+  "sentChars": 769
+ },
+ "Q07": {
+  "totalMs": 14900,
+  "final": {
+   "stage": "done",
+   "warnings": [],
+   "readFlags": {
+    "shortRead": false,
+    "partsFailed": false,
+    "deviceFailed": false
+   },
+   "dishes": [
+    "生マグロ刺",
+    "天然ぶり刺",
+    "ヤリイカ刺",
+    "活姫アワビ(2コ)",
+    "赤身利",
+    "イクラ醤油漬",
+    "ヤリイカバター",
+    "サバー夜干し",
+    "脂イワシ丸干し(2本)",
+    "胡麻マグロ",
+    "胡麻ぶり",
+    "豚ツカがめ煮",
+    "黒毛和牛 タン",
+    "ホルモンキムチ",
+    "地鶏 塩焼",
+    "豚",
+    "自家製野",
+    "黒毛和牛",
+    "活姫アワビ(23)",
+    "本赤身刺",
+    "博多がめ煮"
+   ]
+  },
+  "stats": {
+   "mode": "blur_image_text_cloud",
+   "ocrChars": 305,
+   "ocrLines": 22,
+   "ocrMs": 8097,
+   "textSent": true,
+   "fellBackToLocal": false,
+   "personsBlurred": 0,
+   "facesBlurred": 0,
+   "ocrLinesDropped": 0,
+   "ocrCharsSent": 305,
+   "imageSent": true,
+   "secondReadSent": true
+  },
+  "calls": [
+   {
+    "kind": "text+image",
+    "ms": 5272,
+    "usage": {
+     "promptTokenCount": 1558,
+     "candidatesTokenCount": 566,
+     "totalTokenCount": 2124,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 494
+      },
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   },
+   {
+    "kind": "image",
+    "ms": 5439,
+    "usage": {
+     "promptTokenCount": 1307,
+     "candidatesTokenCount": 389,
+     "totalTokenCount": 1696,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 243
+      },
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   }
+  ],
+  "cloudMs": 5439,
+  "sentChars": 305
+ },
+ "Q08": {
+  "totalMs": 14432,
+  "final": {
+   "stage": "done",
+   "warnings": [],
+   "readFlags": {
+    "shortRead": false,
+    "partsFailed": false,
+    "deviceFailed": false
+   },
+   "dishes": [
+    "濃厚醤油ラーメン",
+    "ヴィーガン味噌ラーメン",
+    "汁なしまぜそば",
+    "サッポロ瓶ビール",
+    "緑茶"
+   ]
+  },
+  "stats": {
+   "mode": "blur_image_text_cloud",
+   "ocrChars": 245,
+   "ocrLines": 23,
+   "ocrMs": 7977,
+   "textSent": true,
+   "fellBackToLocal": false,
+   "personsBlurred": 3,
+   "facesBlurred": 2,
+   "ocrLinesDropped": 0,
+   "ocrCharsSent": 245,
+   "imageSent": true,
+   "secondReadSent": true
+  },
+  "calls": [
+   {
+    "kind": "image",
+    "ms": 3953,
+    "usage": {
+     "promptTokenCount": 1307,
+     "candidatesTokenCount": 168,
+     "totalTokenCount": 1475,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 243
+      },
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   },
+   {
+    "kind": "text+image",
+    "ms": 5046,
+    "usage": {
+     "promptTokenCount": 1379,
+     "candidatesTokenCount": 168,
+     "totalTokenCount": 1547,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 315
+      },
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   }
+  ],
+  "cloudMs": 5046,
+  "sentChars": 245
+ },
+ "Q09": {
+  "totalMs": 23919,
+  "final": {
+   "stage": "done",
+   "warnings": [],
+   "readFlags": {
+    "shortRead": false,
+    "partsFailed": false,
+    "deviceFailed": false
+   },
+   "dishes": [
+    "ANTIPASTI/HORS D'OEUVRES",
+    "ANTIPASTO DELLA CASA",
+    "PROSCIUTTO E MELONE",
+    "BRESAOLA, RUCOLA E PARMIGIANO",
+    "SALMONE",
+    "INSALATA DI MARE",
+    "ANTIPASTI VEGETALI",
+    "CROSTINI",
+    "BRUSCHETTE",
+    "PRIMI PIATTI / FIRST COURSES",
+    "PENNETTE all' arrabbiata",
+    "SPAGHETTI alla bolognese",
+    "SPAGHETTI alla carbonara",
+    "SPAGHETTI alla matriciana",
+    "PENNETTE al tonno",
+    "LASAGNE al forno",
+    "CANNELLONI \"Romanella\"",
+    "RAVIOLI O TORTELLINI",
+    "RISOTTO ai funghi porcini",
+    "RISOTTO alla pescatora",
+    "SPAGHETTI alle vongole",
+    "ZUPPA DI VERDURE",
+    "RISOTTO alla crema di scampi",
+    "GNOCCHI al pesto",
+    "SPAGHETTI al gusto",
+    "SECONDI PIATTI/SECOND COURSES",
+    "VITELLA AL FORNO",
+    "LOMBATA AI FERRI",
+    "BISTECCA DI MANZO AI FERRI",
+    "FILETTO DI BUE AI FERRI",
+    "AGNELLO ALLA SCOTTAKITO",
+    "SALTIMBOCCA ALLA ROMANA",
+    "SCALOPPINE A PIACERE",
+    "POLPETTE \"ROMANELLA\"",
+    "POLLO ARROSTO",
+    "BRACIOLA DI MAIALE",
+    "Omelette a piacere",
+    "COTOLETTA ALLA MILANESE",
+    "OSSOBUCO ALLA ROMANA",
+    "SPIGOLA DI MARE AL FORNO",
+    "GAMBERI AI FERRI",
+    "FRITTO CALAMARI E GAMBERI",
+    "SOUTE' DI VONGOLE",
+    "FORMAGGI ASSORTITI",
+    "Spaghetti",
+    "Lasagna",
+    "Cannelloni",
+    "Pizza a piacere",
+    "Minestrone",
+    "Insalata",
+    "Patate",
+    "Arrosto di vitella",
+    "Scaloppine",
+    "1/4 pollo arrosto",
+    "Cotoletta",
+    "PIZZA",
+    "MINESTRA",
+    "INSALATA PATATE",
+    "SFAGHETTI",
+    "LARGE NOODLES",
+    "BREITE NUDEL",
+    "BIG MACARON",
+    "NUDEL TEIGROHREN",
+    "KUCHEN",
+    "SUPPE",
+    "ARROSTO VITELLA",
+    "KALBSBRATEN",
+    "SMALL VEAL-STEAKS",
+    "KLEINE KALBSSCHNITTEN",
+    "OMOLETTE",
+    "1/4 POLLO",
+    "1/4 CHICKEN",
+    "1/4 HUHN",
+    "SALAD or POTATOES",
+    "SALAT ODER KARTOFFEL",
+    "SPACHETTI VONCOLE",
+    "PENNETTE SALMONE",
+    "GEBACHENE TINTEN FISHES",
+    "PENNETTE al SALMONE",
+    "SOUP",
+    "ROAST VEAL",
+    "OMELETTE",
+    "SPAGHETTI with CLAMOS",
+    "PENNETTE with SALMON",
+    "FRIED SQUIDS and CRAW",
+    "SALAD",
+    "SPAGHETTI mit VENUSMUSCHLEN",
+    "SALAT"
+   ]
+  },
+  "stats": {
+   "mode": "blur_image_text_cloud",
+   "ocrChars": 1912,
+   "ocrLines": 75,
+   "ocrMs": 14191,
+   "textSent": true,
+   "fellBackToLocal": false,
+   "personsBlurred": 0,
+   "facesBlurred": 0,
+   "ocrLinesDropped": 0,
+   "ocrCharsSent": 1912,
+   "imageSent": true,
+   "secondReadSent": true
+  },
+  "calls": [
+   {
+    "kind": "image",
+    "ms": 5420,
+    "usage": {
+     "promptTokenCount": 1307,
+     "candidatesTokenCount": 1215,
+     "totalTokenCount": 2522,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 243
+      },
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   },
+   {
+    "kind": "text+image",
+    "ms": 8683,
+    "usage": {
+     "promptTokenCount": 2123,
+     "candidatesTokenCount": 2846,
+     "totalTokenCount": 4969,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 1059
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   }
+  ],
+  "cloudMs": 8683,
+  "sentChars": 1912
+ },
+ "Q10": {
+  "totalMs": 21186,
+  "final": {
+   "stage": "done",
+   "warnings": [],
+   "readFlags": {
+    "shortRead": false,
+    "partsFailed": false,
+    "deviceFailed": false
+   },
+   "dishes": [
+    "ROASTBEEF ALL'INGLESE",
+    "LASAGNA DI CARNE",
+    "GRIGLIATA MISTA con POLENTA",
+    "COTOLETTA alla MILANESE con PATATINE FRITTE",
+    "HAMBURGER di ANGUS",
+    "FORMAGGIO DOBBIACO alla Piastra e Polenta Grigliata",
+    "GALLETTO PICCANTINO con POLENTA e Salsa Tartara",
+    "PIATTO BABY",
+    "COUS COUS SICILIANO",
+    "COUS COUS GRECO",
+    "COUS COUS VEGANO",
+    "PATATINE FRITTE",
+    "CAVOLO CAPPUCCIO",
+    "FAGIOLI con CIPOLLA di TROPEA",
+    "POLENTA",
+    "GALLETTO PICCANTINO"
+   ]
+  },
+  "stats": {
+   "mode": "blur_image_text_cloud",
+   "ocrChars": 1199,
+   "ocrLines": 30,
+   "ocrMs": 14231,
+   "textSent": true,
+   "fellBackToLocal": false,
+   "personsBlurred": 0,
+   "facesBlurred": 0,
+   "ocrLinesDropped": 0,
+   "ocrCharsSent": 1199,
+   "imageSent": true,
+   "secondReadSent": true
+  },
+  "calls": [
+   {
+    "kind": "text+image",
+    "ms": 5118,
+    "usage": {
+     "promptTokenCount": 1744,
+     "candidatesTokenCount": 554,
+     "totalTokenCount": 2298,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1102
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 642
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   },
+   {
+    "kind": "image",
+    "ms": 5610,
+    "usage": {
+     "promptTokenCount": 1345,
+     "candidatesTokenCount": 540,
+     "totalTokenCount": 1885,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1102
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 243
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   }
+  ],
+  "cloudMs": 5610,
+  "sentChars": 1199
+ },
+ "Q11": {
+  "totalMs": 17736,
+  "final": {
+   "stage": "done",
+   "warnings": [],
+   "readFlags": {
+    "shortRead": false,
+    "partsFailed": false,
+    "deviceFailed": false
+   },
+   "dishes": [
+    "Pane tradizionale Sardo con lievito madre",
+    "Formaggi, Ricotte e Salumi Sardi",
+    "Bottarga di Muggine",
+    "Vini, Olio, Miele e Prodotti tipici Sardi",
+    "Panini imbottiti e Bibite fresche"
+   ]
+  },
+  "stats": {
+   "mode": "blur_image_text_cloud",
+   "ocrChars": 760,
+   "ocrLines": 37,
+   "ocrMs": 10787,
+   "textSent": true,
+   "fellBackToLocal": false,
+   "personsBlurred": 0,
+   "facesBlurred": 0,
+   "ocrLinesDropped": 0,
+   "ocrCharsSent": 760,
+   "imageSent": true,
+   "secondReadSent": true
+  },
+  "calls": [
+   {
+    "kind": "text+image",
+    "ms": 4655,
+    "usage": {
+     "promptTokenCount": 1596,
+     "candidatesTokenCount": 213,
+     "totalTokenCount": 1809,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 532
+      },
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   },
+   {
+    "kind": "image",
+    "ms": 5622,
+    "usage": {
+     "promptTokenCount": 1307,
+     "candidatesTokenCount": 225,
+     "totalTokenCount": 1532,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 243
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   }
+  ],
+  "cloudMs": 5622,
+  "sentChars": 760
+ },
+ "Q12": {
+  "totalMs": 13130,
+  "final": {
+   "stage": "done",
+   "warnings": [],
+   "readFlags": {
+    "shortRead": false,
+    "partsFailed": false,
+    "deviceFailed": false
+   },
+   "dishes": [
+    "Tandoori Fish Kabab",
+    "Boneless Chicken Breast",
+    "Chicken Burrin-Kabab",
+    "Qubuli Palau",
+    "Mantu",
+    "Vegetable Combo",
+    "Lamb Kabab",
+    "Chappli Kabab",
+    "Kabuli Palau",
+    "Sambosa",
+    "Gyro Platter",
+    "Dal",
+    "Shami Kabab",
+    "Beef Tikka Kabab",
+    "Palau",
+    "Kabab Salad",
+    "Super Combination 1",
+    "Falafel Platter",
+    "Shrimp Fried Rice",
+    "Chicken Karahi",
+    "Lamb Chop",
+    "Gyro Sandwich",
+    "Chicken Tikka",
+    "Kabab Combination",
+    "Chicken Kabab",
+    "Chicken Burani w/Kabab",
+    "Flame Combination",
+    "Lamb Chops",
+    "Aushak"
+   ]
+  },
+  "stats": {
+   "mode": "blur_image_text_cloud",
+   "ocrChars": 43,
+   "ocrLines": 5,
+   "ocrMs": 3521,
+   "textSent": true,
+   "fellBackToLocal": false,
+   "personsBlurred": 6,
+   "facesBlurred": 13,
+   "ocrLinesDropped": 5,
+   "ocrCharsSent": 0,
+   "imageSent": true,
+   "secondReadSent": true
+  },
+  "calls": [
+   {
+    "kind": "text+image",
+    "ms": 4812,
+    "usage": {
+     "promptTokenCount": 1271,
+     "candidatesTokenCount": 661,
+     "totalTokenCount": 1932,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 207
+      },
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   },
+   {
+    "kind": "image",
+    "ms": 8558,
+    "usage": {
+     "promptTokenCount": 1307,
+     "candidatesTokenCount": 438,
+     "totalTokenCount": 1745,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 243
+      },
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   }
+  ],
+  "cloudMs": 8558,
+  "sentChars": 0
+ }
+}

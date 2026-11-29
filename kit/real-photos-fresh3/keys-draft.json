@@ -1,0 +1,1031 @@
+{
+ "format": "real-photo-keys-v1+alt-list",
+ "note": "Dish names read by a person from the photo (certain dishes only counted; drinks left out; for hard text only lines that could be read without doubt). No allergen facts. uncertain=true: partly hidden, cut off or hard to read; counted separately. Set P (fresh3). Written BEFORE any model read.",
+ "menus": {
+  "P01": {
+   "language": "it",
+   "photo": "laminated A4 printed pizza list \"Le nostre pizze\" in a wooden holder, Italian, prices in Swiss francs",
+   "source": {
+    "title": "File:Menù Pizza Ristorante Froda Gerra Verzasca.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Men%C3%B9_Pizza_Ristorante_Froda_Gerra_Verzasca.jpg",
+    "author": "Astrometallico",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2025-10-10 12:25:39"
+   },
+   "dishes": [
+    {
+     "name": "Margherita"
+    },
+    {
+     "name": "Marinara"
+    },
+    {
+     "name": "Napoli"
+    },
+    {
+     "name": "Prosciutto"
+    },
+    {
+     "name": "Vegetariana"
+    },
+    {
+     "name": "4 Formaggi"
+    },
+    {
+     "name": "Calabrese"
+    },
+    {
+     "name": "Caprese"
+    },
+    {
+     "name": "Crudo"
+    },
+    {
+     "name": "Prosciutto e Funghi"
+    },
+    {
+     "name": "Froda"
+    },
+    {
+     "name": "Beba"
+    },
+    {
+     "name": "Michi"
+    },
+    {
+     "name": "Tonno e Cipolle"
+    },
+    {
+     "name": "Calzone"
+    },
+    {
+     "name": "Mascarpone e Rúcola"
+    },
+    {
+     "name": "4 Stagioni"
+    },
+    {
+     "name": "Pizza Bambino"
+    }
+   ]
+  },
+  "P02": {
+   "language": "it+en",
+   "photo": "framed printed daily-specials menu of an Italian restaurant, Italian dish names in bold with English descriptions, glare, pages of the regular menu visible at the left edge",
+   "source": {
+    "title": "File:Della Santina's Trattoria - February 2025 - Sarah Stierch 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Della_Santina%27s_Trattoria_-_February_2025_-_Sarah_Stierch_01.jpg",
+    "author": "Missvain",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "Taken on 16 February 2025"
+   },
+   "dishes": [
+    {
+     "name": "Insalata di Granchio"
+    },
+    {
+     "name": "Polenta alla Griglia"
+    },
+    {
+     "name": "Insalata di Pomodori con Acciughe Bianchi"
+    },
+    {
+     "name": "Insalata di Pollo"
+    },
+    {
+     "name": "Panino del Giorno",
+     "alt": [
+      "Panino del Giorno - Sandwich of the Day",
+      "Sandwich of the Day"
+     ]
+    },
+    {
+     "name": "Cacciatore di Coniglio"
+    },
+    {
+     "name": "Fiocchi con Salvia e Burro"
+    },
+    {
+     "name": "Braccia di Vitello con Funghi"
+    },
+    {
+     "name": "Pesce alla Griglia"
+    },
+    {
+     "name": "Ravioli con Funghi"
+    },
+    {
+     "name": "Pappardelle all' Anatra"
+    },
+    {
+     "name": "Petrale Sole Doré",
+     "uncertain": true
+    }
+   ]
+  },
+  "P03": {
+   "language": "en+vi",
+   "photo": "large printed A3 menu of a Vietnamese restaurant lying on a table, English dish names with Vietnamese names after a bar, three columns, small type; the curry, rice bowl, wok-fried and vermicelli rows (protein variants without own names) are not keyed",
+   "source": {
+    "title": "File:Menu of Pho 2025-05-04.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_Pho_2025-05-04.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2025-05-04 19:27:15"
+   },
+   "dishes": [
+    {
+     "name": "Crispy spring rolls",
+     "alt": [
+      "Chả giò",
+      "Crispy spring rolls | Chả giò"
+     ]
+    },
+    {
+     "name": "Summer rolls",
+     "alt": [
+      "Gỏi cuốn",
+      "Summer rolls | Gỏi cuốn"
+     ]
+    },
+    {
+     "name": "Chicken wings",
+     "alt": [
+      "Cánh gà",
+      "Chicken wings | Cánh gà"
+     ]
+    },
+    {
+     "name": "Pork & lemongrass meatballs",
+     "alt": [
+      "Nem nướng",
+      "Pork & lemongrass meatballs | Nem nướng"
+     ]
+    },
+    {
+     "name": "Baby squid",
+     "alt": [
+      "Mực chiên giòn",
+      "Baby squid | Mực chiên giòn"
+     ]
+    },
+    {
+     "name": "Seafood spring roll",
+     "alt": [
+      "Nem hải sản",
+      "Seafood spring roll | Nem hải sản"
+     ]
+    },
+    {
+     "name": "Beef betel",
+     "alt": [
+      "Bò lá lốt",
+      "Beef betel | Bò lá lốt"
+     ]
+    },
+    {
+     "name": "Morning Glory",
+     "alt": [
+      "Rau muống xào",
+      "Morning Glory | Rau muống xào"
+     ]
+    },
+    {
+     "name": "Stir fried Chinese leaf",
+     "alt": [
+      "Cải thảo xào",
+      "Stir fried Chinese leaf | Cải thảo xào"
+     ]
+    },
+    {
+     "name": "Vietnamese pancake",
+     "alt": [
+      "Bánh xèo",
+      "Vietnamese pancake | Bánh xèo"
+     ]
+    },
+    {
+     "name": "Chicken salad",
+     "alt": [
+      "Gỏi gà",
+      "Chicken salad | Gỏi gà"
+     ]
+    },
+    {
+     "name": "Veggie salad",
+     "alt": [
+      "Gỏi chay",
+      "Veggie salad | Gỏi chay"
+     ]
+    },
+    {
+     "name": "Green papaya salad",
+     "alt": [
+      "Gỏi đu đủ",
+      "Green papaya salad | Gỏi đu đủ"
+     ]
+    },
+    {
+     "name": "Mango salad",
+     "alt": [
+      "Gỏi xoài",
+      "Mango salad | Gỏi xoài"
+     ]
+    },
+    {
+     "name": "Prawn & pomelo salad",
+     "alt": [
+      "Gỏi bưởi",
+      "Prawn & pomelo salad | Gỏi bưởi"
+     ]
+    },
+    {
+     "name": "Prawn or Prawnless crackers",
+     "alt": [
+      "Bánh phồng tôm",
+      "Bánh phồng chay"
+     ]
+    },
+    {
+     "name": "Beef brisket",
+     "alt": [
+      "Phở chín",
+      "Beef brisket | Phở chín"
+     ]
+    },
+    {
+     "name": "Steak",
+     "alt": [
+      "Phở tái",
+      "Steak | Phở tái"
+     ]
+    },
+    {
+     "name": "Steak with garlic",
+     "alt": [
+      "Phở tái lăn",
+      "Steak with garlic | Phở tái lăn"
+     ]
+    },
+    {
+     "name": "Beef combo",
+     "alt": [
+      "Phở bò combo",
+      "Beef combo | Phở bò combo"
+     ]
+    },
+    {
+     "name": "Chicken",
+     "alt": [
+      "Phở gà",
+      "Chicken | Phở gà"
+     ]
+    },
+    {
+     "name": "King prawns",
+     "alt": [
+      "Phở tôm",
+      "King prawns | Phở tôm"
+     ]
+    },
+    {
+     "name": "Tofu & button mushrooms",
+     "alt": [
+      "Phở chay",
+      "Tofu & button mushrooms | Phở chay"
+     ]
+    },
+    {
+     "name": "3 Mushrooms",
+     "alt": [
+      "Phở nấm rơm",
+      "3 Mushrooms | Phở nấm rơm"
+     ]
+    },
+    {
+     "name": "Hot & spicy chicken",
+     "alt": [
+      "Bún gà Huế",
+      "Hot & spicy chicken | Bún gà Huế"
+     ]
+    },
+    {
+     "name": "Hot & spicy beef brisket",
+     "alt": [
+      "Bún bò Huế",
+      "Hot & spicy beef brisket | Bún bò Huế"
+     ]
+    },
+    {
+     "name": "Hot & spicy king prawn",
+     "alt": [
+      "Bún tôm Huế",
+      "Hot & spicy king prawn | Bún tôm Huế"
+     ]
+    },
+    {
+     "name": "Hot & spicy THIS isn't chicken",
+     "alt": [
+      "Bún gà chay Huế",
+      "Hot & spicy THIS isn't chicken | Bún gà chay Huế"
+     ]
+    },
+    {
+     "name": "Hot & spicy tofu & mushroom",
+     "alt": [
+      "Bún chay Huế",
+      "Hot & spicy tofu & mushroom | Bún chay Huế"
+     ]
+    },
+    {
+     "name": "Hot & spicy 3 mushrooms",
+     "alt": [
+      "Bún nấm rơm Huế",
+      "Hot & spicy 3 mushrooms | Bún nấm rơm Huế"
+     ]
+    },
+    {
+     "name": "Super Green",
+     "alt": [
+      "'Super Green'"
+     ]
+    },
+    {
+     "name": "Spicy Green",
+     "alt": [
+      "'Spicy Green'"
+     ]
+    },
+    {
+     "name": "Brisket & mushroom",
+     "alt": [
+      "Phở bò nấm trúng",
+      "Brisket & mushroom | Phở bò nấm trúng"
+     ]
+    },
+    {
+     "name": "Crab noodle soup",
+     "alt": [
+      "Bún riêu",
+      "Crab noodle soup | Bún riêu"
+     ]
+    },
+    {
+     "name": "Phở house",
+     "alt": [
+      "Phở đặc biệt",
+      "Phở house | Phở đặc biệt"
+     ]
+    },
+    {
+     "name": "Chả cá Lã Vọng"
+    }
+   ]
+  },
+  "P04": {
+   "language": "zh-Hant+ja",
+   "photo": "printed order sheet on a clipboard in a ramen shop, every line printed in Traditional Chinese and Japanese (shown with a slash), pad of sheets, tilted, drinks (items 16-18) not keyed",
+   "source": {
+    "title": "File:菜單 (16229388000) (6).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E8%8F%9C%E5%96%AE_%2816229388000%29_%286%29.jpg",
+    "author": "Richard, enjoy my life!",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "date": "2014-12-17 19:30"
+   },
+   "dishes": [
+    {
+     "name": "東京醬油らーめん",
+     "alt": [
+      "東京醬油拉麵"
+     ]
+    },
+    {
+     "name": "東京醬油叉燒麵",
+     "alt": [
+      "チャーシュー麺"
+     ]
+    },
+    {
+     "name": "蔥拉麵",
+     "alt": [
+      "ネギらーめん"
+     ]
+    },
+    {
+     "name": "日本海苔叉燒麵",
+     "alt": [
+      "のりらーめん"
+     ]
+    },
+    {
+     "name": "拉麵",
+     "alt": [
+      "らーめん"
+     ]
+    },
+    {
+     "name": "濃湯コッテリ醬油らーめん"
+    },
+    {
+     "name": "濃湯醬油叉燒麵",
+     "alt": [
+      "チャーシュー麺"
+     ]
+    },
+    {
+     "name": "濃湯蔥叉燒麵",
+     "alt": [
+      "ネギらーめん"
+     ]
+    },
+    {
+     "name": "濃湯海苔叉燒麵",
+     "alt": [
+      "のりらーめん"
+     ]
+    },
+    {
+     "name": "蘭丸SP"
+    },
+    {
+     "name": "日本拌麵",
+     "alt": [
+      "油そば"
+     ]
+    },
+    {
+     "name": "叉燒小盤",
+     "alt": [
+      "特製叉燒盛り合わせ"
+     ]
+    },
+    {
+     "name": "辣筍竿",
+     "alt": [
+      "ピリ辛メンマ"
+     ]
+    },
+    {
+     "name": "白飯",
+     "alt": [
+      "ご飯"
+     ]
+    },
+    {
+     "name": "叉燒飯"
+    }
+   ]
+  },
+  "P05": {
+   "language": "en",
+   "photo": "wall of chalkboards in a crêperie cafe: crêpes, galettes, specials; coffee, tea and drinks boards not keyed; handwriting with overwritten headings",
+   "source": {
+    "title": "File:Menu of Oui Crêperie 2025-08-22.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_Oui_Cr%C3%AAperie_2025-08-22.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2025-08-22 14:49:11"
+   },
+   "dishes": [
+    {
+     "name": "Lemon & sugar"
+    },
+    {
+     "name": "Beurre sucre"
+    },
+    {
+     "name": "Cinnamon sugar + butter"
+    },
+    {
+     "name": "Suzette"
+    },
+    {
+     "name": "Grand Marnier"
+    },
+    {
+     "name": "Breakfast"
+    },
+    {
+     "name": "Nutella"
+    },
+    {
+     "name": "Nutella & banana"
+    },
+    {
+     "name": "Belgian chocolate"
+    },
+    {
+     "name": "Dark chocolate & cherries"
+    },
+    {
+     "name": "White chocolate & strawberries"
+    },
+    {
+     "name": "Le Grecque",
+     "alt": [
+      "Le Greque"
+     ]
+    },
+    {
+     "name": "Ice cream"
+    },
+    {
+     "name": "Biscoff"
+    },
+    {
+     "name": "Salted caramel"
+    },
+    {
+     "name": "Maple syrup"
+    },
+    {
+     "name": "Biscoff X"
+    },
+    {
+     "name": "Amaretto"
+    },
+    {
+     "name": "Classic"
+    },
+    {
+     "name": "Complète"
+    },
+    {
+     "name": "Funghi"
+    },
+    {
+     "name": "Chorizo"
+    },
+    {
+     "name": "The Boss"
+    },
+    {
+     "name": "Marseillaise"
+    },
+    {
+     "name": "Forestière"
+    },
+    {
+     "name": "Veggie classic"
+    },
+    {
+     "name": "Chèvre"
+    },
+    {
+     "name": "Roquefort & Walnuts"
+    },
+    {
+     "name": "Vegan"
+    },
+    {
+     "name": "Nutella & cream",
+     "uncertain": true
+    },
+    {
+     "name": "Nutella & strawberries",
+     "uncertain": true
+    },
+    {
+     "name": "Nutella & sprinkles",
+     "uncertain": true
+    },
+    {
+     "name": "Caramelised apples",
+     "uncertain": true
+    },
+    {
+     "name": "Smoked salmon",
+     "uncertain": true
+    },
+    {
+     "name": "King prawns",
+     "uncertain": true
+    }
+   ]
+  },
+  "P06": {
+   "language": "en",
+   "photo": "two-page laminated printed menu of a Thai restaurant held open by a hand (fingers visible), cream paper, glare",
+   "source": {
+    "title": "File:Food menu of Unithai.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Food_menu_of_Unithai.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2023-02-06 13:34:56"
+   },
+   "dishes": [
+    {
+     "name": "Pad Thai",
+     "alt": [
+      "Pad Thai (n)"
+     ]
+    },
+    {
+     "name": "Pad Se-uw"
+    },
+    {
+     "name": "Massaman Curry"
+    },
+    {
+     "name": "Singapore Fried Noodles"
+    },
+    {
+     "name": "Chow Mien"
+    },
+    {
+     "name": "Kuay-tiew Nam Moo Sab",
+     "alt": [
+      "Kuay-tiew Nam Moo Sab (n)"
+     ]
+    },
+    {
+     "name": "Kuay-tiew Rua"
+    },
+    {
+     "name": "Kuay-tiew Tomyum Nam-Khon"
+    },
+    {
+     "name": "Kao Rad Kaeng"
+    },
+    {
+     "name": "Kao Rad Kaeng Kiaw"
+    },
+    {
+     "name": "Kao Rad Pad Kra-pao"
+    },
+    {
+     "name": "Kao Rad Na Pad Khing"
+    },
+    {
+     "name": "Kao Rad Na Pad Priaw Wan"
+    },
+    {
+     "name": "Kao Rad Na Pad Med Mamuang",
+     "alt": [
+      "Kao Rad Na Pad Med Mamuang (n)"
+     ]
+    }
+   ]
+  },
+  "P07": {
+   "language": "zh-Hant",
+   "photo": "white wall board in a Taiwanese rice shop, Traditional Chinese in blue vinyl letters written in vertical columns, one item covered by red paper, a woman at the left edge, glare",
+   "source": {
+    "title": "File:Wu Deng Jiang menu on the wall 20170130.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wu_Deng_Jiang_menu_on_the_wall_20170130.jpg",
+    "author": "羽諾 諾咪",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "date": "2017-01-30 20:33:10"
+   },
+   "dishes": [
+    {
+     "name": "豬腳便當"
+    },
+    {
+     "name": "魯肉飯便當"
+    },
+    {
+     "name": "魯肉飯"
+    },
+    {
+     "name": "白飯"
+    },
+    {
+     "name": "青菜"
+    },
+    {
+     "name": "滷蛋"
+    },
+    {
+     "name": "油豆腐"
+    },
+    {
+     "name": "豬腳"
+    },
+    {
+     "name": "湯",
+     "uncertain": true
+    }
+   ]
+  },
+  "P08": {
+   "language": "zh-Hant",
+   "photo": "wall of about 50 dark wooden plaques with vertical calligraphy in green and orange on a white wall in a Taiwanese shop, orange plaques are section headings, a person (girl) from behind at the bottom, low resolution and blur",
+   "source": {
+    "title": "File:Formosa Chang menu 20140727.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Formosa_Chang_menu_20140727.jpg",
+    "author": "李季霖",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "date": "2014-07-27 12:57:42"
+   },
+   "dishes": [
+    {
+     "name": "老皮嫩肉"
+    },
+    {
+     "name": "薏仁綠豆湯"
+    },
+    {
+     "name": "銀耳蓮子湯"
+    },
+    {
+     "name": "極品仙梅湯"
+    },
+    {
+     "name": "時令青菜"
+    },
+    {
+     "name": "水耕A菜"
+    },
+    {
+     "name": "白飯",
+     "alt": [
+      "白飯小"
+     ]
+    },
+    {
+     "name": "雞肉飯",
+     "alt": [
+      "雞肉飯小"
+     ]
+    },
+    {
+     "name": "魯肉飯",
+     "alt": [
+      "魯肉飯小"
+     ]
+    },
+    {
+     "name": "豬腳禮盒"
+    },
+    {
+     "name": "中秋烤肉禮盒"
+    },
+    {
+     "name": "石板鹹豬肉"
+    },
+    {
+     "name": "椒麻雞"
+    },
+    {
+     "name": "唐山排骨"
+    },
+    {
+     "name": "豬腳"
+    },
+    {
+     "name": "豬腳麵線禮盒"
+    },
+    {
+     "name": "貢丸湯"
+    },
+    {
+     "name": "菜頭湯"
+    },
+    {
+     "name": "四神湯"
+    },
+    {
+     "name": "綠竹筍雞湯"
+    },
+    {
+     "name": "苦瓜排骨湯"
+    },
+    {
+     "name": "苦瓜鳳梨雞湯"
+    },
+    {
+     "name": "蒜味香腸",
+     "uncertain": true
+    },
+    {
+     "name": "唐山豬肉吁",
+     "uncertain": true
+    },
+    {
+     "name": "靖魚一夜干",
+     "uncertain": true
+    },
+    {
+     "name": "蔘棗烏雞禮盒",
+     "uncertain": true
+    },
+    {
+     "name": "玉米濃湯",
+     "uncertain": true
+    },
+    {
+     "name": "筍紙骨",
+     "uncertain": true
+    },
+    {
+     "name": "白菜骨",
+     "uncertain": true
+    },
+    {
+     "name": "豬膝",
+     "uncertain": true
+    }
+   ]
+  },
+  "P09": {
+   "language": "zh-Hant",
+   "photo": "acrylic lunch board outside a Hong Kong cafe, nine Traditional Chinese dishes in blue vertical columns with prices, photographed at an angle, a man visible through the glass",
+   "source": {
+    "title": "File:HK Sheung Wan 德釗記茶餐廳 Tak Chiu Kee Restaurant Menu 01.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_Sheung_Wan_%E5%BE%B7%E9%87%97%E8%A8%98%E8%8C%B6%E9%A4%90%E5%BB%B3_Tak_Chiu_Kee_Restaurant_Menu_01.JPG",
+    "author": "Hoicelatina",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2010-06-06 19:08:52"
+   },
+   "dishes": [
+    {
+     "name": "涼瓜牛河"
+    },
+    {
+     "name": "雪菜肉絲炆米"
+    },
+    {
+     "name": "粟米班腩飯"
+    },
+    {
+     "name": "豉椒排骨飯"
+    },
+    {
+     "name": "魚香茄子飯"
+    },
+    {
+     "name": "原汁牛腩飯"
+    },
+    {
+     "name": "叉燒煎蛋飯"
+    },
+    {
+     "name": "及第湯飯"
+    },
+    {
+     "name": "鯪魚球撈麵"
+    }
+   ]
+  },
+  "P10": {
+   "language": "zh-Hant",
+   "photo": "yellow printed shop sign of a Taiwanese curry house with eleven Traditional Chinese dishes and prices, street photo from below",
+   "source": {
+    "title": "File:Food Menu beside Door of Qian Qian Curry House 20160505.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Food_Menu_beside_Door_of_Qian_Qian_Curry_House_20160505.jpg",
+    "author": "玄史生",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2016-05-05 12:05:55"
+   },
+   "dishes": [
+    {
+     "name": "煎黃魚定食"
+    },
+    {
+     "name": "麻油雞飯(麵線)"
+    },
+    {
+     "name": "煎鯖魚定食"
+    },
+    {
+     "name": "炸雞腿定食"
+    },
+    {
+     "name": "燒牛肉定食"
+    },
+    {
+     "name": "炸豬排定食"
+    },
+    {
+     "name": "炸蝦排定食"
+    },
+    {
+     "name": "炸白身魚定食"
+    },
+    {
+     "name": "紅燒牛腩飯"
+    },
+    {
+     "name": "海鮮烏龍麵"
+    },
+    {
+     "name": "蛋包飯"
+    }
+   ]
+  },
+  "P11": {
+   "language": "en",
+   "photo": "handwritten A3 paper menu taped over a cafe chalkboard sign on the pavement, Greek dish names in capitals with English descriptions",
+   "source": {
+    "title": "File:Menu of Kouzina, Brighton 2025-01-27.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_Kouzina%2C_Brighton_2025-01-27.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2025-01-27 15:41:37"
+   },
+   "dishes": [
+    {
+     "name": "Lemonado"
+    },
+    {
+     "name": "Yahni"
+    },
+    {
+     "name": "Fakes"
+    },
+    {
+     "name": "Imam"
+    },
+    {
+     "name": "Spanakopita"
+    },
+    {
+     "name": "Kolokithiokeftedes"
+    },
+    {
+     "name": "Moussaka"
+    },
+    {
+     "name": "Seftalia"
+    },
+    {
+     "name": "Pastito"
+    },
+    {
+     "name": "Kouzina Wrap"
+    }
+   ]
+  },
+  "P12": {
+   "language": "de+es",
+   "photo": "blue printed banner board of a bar in Mallorca, white and orange type: pizzas (Spanish and Italian names), drinks, wines and beers (drinks not keyed), a dark shadow at the bottom",
+   "source": {
+    "title": "File:752 Speisekarte eines Restaurants in Cala Millor.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:752_Speisekarte_eines_Restaurants_in_Cala_Millor.jpg",
+    "author": "Usien",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2012-06-06"
+   },
+   "dishes": [
+    {
+     "name": "Margarita"
+    },
+    {
+     "name": "Napolitana"
+    },
+    {
+     "name": "Jamon"
+    },
+    {
+     "name": "Salami"
+    },
+    {
+     "name": "Funghi"
+    },
+    {
+     "name": "Caciatore"
+    },
+    {
+     "name": "Paisanela"
+    },
+    {
+     "name": "4 Stagioni"
+    },
+    {
+     "name": "Caprichosa"
+    },
+    {
+     "name": "4 Quesos"
+    },
+    {
+     "name": "Tonno"
+    },
+    {
+     "name": "Hawai"
+    },
+    {
+     "name": "Vegetal"
+    },
+    {
+     "name": "Fruto di Mare"
+    },
+    {
+     "name": "Ofenfrische Lasagne"
+    }
+   ]
+  }
+ }
+}

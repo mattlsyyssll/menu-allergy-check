@@ -1,0 +1,1436 @@
+{
+ "format": "real-photo-keys-v1+alt-list",
+ "note": "Dish names read by a person from the photo (certain dishes only counted; drinks left out; for hard text only lines that could be read without doubt). No allergen facts. uncertain=true: partly hidden, cut off or hard to read; counted separately. Set Q (fresh4). Written BEFORE any model read, OCR or blur run on these photos. Final after Codex check and reconcile (RECONCILE.md).",
+ "menus": {
+  "Q01": {
+   "language": "en",
+   "photo": "printed A4 pub menu on a wooden table, English, prices in pounds, short descriptions under bold names; a knife handle at the left edge",
+   "source": {
+    "title": "File:Menu of The Greyhound, Kew Green, London 2025-05-14.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_The_Greyhound,_Kew_Green,_London_2025-05-14.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2025-05-14 18:21:50"
+   },
+   "dishes": [
+    {
+     "name": "Crackling Pig Sticks"
+    },
+    {
+     "name": "Padron Peppers"
+    },
+    {
+     "name": "Sicilian Olives"
+    },
+    {
+     "name": "Pigs in Blankets"
+    },
+    {
+     "name": "Roasted Harissa Aubergine"
+    },
+    {
+     "name": "House Baked Bread"
+    },
+    {
+     "name": "The Greyhound Scotch Egg"
+    },
+    {
+     "name": "Crispy Squid & Prawns"
+    },
+    {
+     "name": "Camembert & Sage Croquettes"
+    },
+    {
+     "name": "Chicken & Mushroom Arancini"
+    },
+    {
+     "name": "The Farmhouse"
+    },
+    {
+     "name": "Fisherman's Board"
+    },
+    {
+     "name": "Cornish Fish & Chips"
+    },
+    {
+     "name": "Sirloin Steak 10oz"
+    },
+    {
+     "name": "Wagyu Beef Burger"
+    },
+    {
+     "name": "The Greyhound Vegan Burger"
+    },
+    {
+     "name": "Chicken Schnitzel"
+    },
+    {
+     "name": "Pan Fried Seabass"
+    },
+    {
+     "name": "Conisbee Butcher Lamb & Mint Sausages"
+    },
+    {
+     "name": "Tagliatelle Carbonara"
+    },
+    {
+     "name": "Mixed Leaf Salad"
+    },
+    {
+     "name": "Tender Stem Brocolli"
+    },
+    {
+     "name": "Tomato & Red Onion Salad"
+    },
+    {
+     "name": "Onion Rings"
+    },
+    {
+     "name": "Chilli & Garlic Green Beans"
+    },
+    {
+     "name": "Smoked Garlic Mash"
+    },
+    {
+     "name": "Skinny Fries"
+    },
+    {
+     "name": "Koffmann's Hand Cut Chips"
+    },
+    {
+     "name": "Baked Vanilla Cheesecake"
+    },
+    {
+     "name": "Sticky Toffee Pudding"
+    },
+    {
+     "name": "Apple & Crumble Rhubarb"
+    },
+    {
+     "name": "The Greyhound Cheese Slate"
+    },
+    {
+     "name": "Biscoff Doughnuts"
+    },
+    {
+     "name": "Chocolate Brownie"
+    },
+    {
+     "name": "Trio of Doughnuts to Share"
+    }
+   ]
+  },
+  "Q02": {
+   "language": "en",
+   "photo": "two chalkboards leaning against a shuttered window at night, chalk handwriting, English; blurred seated people behind the window slats; the left board lists only a category line and drinks",
+   "source": {
+    "title": "File:HK Sheung Wan Pound Lane Po Hing Fong night Tabibito restaurant food menu Feb-2016 visitors customers.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_Sheung_Wan_Pound_Lane_Po_Hing_Fong_night_Tabibito_restaurant_food_menu_Feb-2016_visitors_customers.JPG",
+    "author": "Jusperdehoahola",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2016-02-05 21:45:30"
+   },
+   "dishes": [
+    {
+     "name": "Four Sashimi"
+    },
+    {
+     "name": "Pumpkin Avacado Salad"
+    },
+    {
+     "name": "Twice Cooked Angel Shrimp"
+    },
+    {
+     "name": "Charcoal Burnt Crab Legs"
+    },
+    {
+     "name": "Rib Eye Steak"
+    },
+    {
+     "name": "Chocalate Panna Cotta"
+    }
+   ]
+  },
+  "Q03": {
+   "language": "en",
+   "photo": "printed A4 menu held in a hand (thumb at left), English, monospace type, prices in pounds",
+   "source": {
+    "title": "File:Menu of Yamu Yamu 2026-07-23.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_Yamu_Yamu_2026-07-23.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2026-07-23 18:53:28"
+   },
+   "dishes": [
+    {
+     "name": "Flaked sea salt edamame"
+    },
+    {
+     "name": "Togarashi & flaked sea salt edamame"
+    },
+    {
+     "name": "No waste house Kimchi"
+    },
+    {
+     "name": "House Pickles"
+    },
+    {
+     "name": "Yamu Fried Chicken Karaage",
+     "alt": [
+      "Yamu Fried Chicken Karaage, hot honey mayo, cucumber pickles"
+     ]
+    },
+    {
+     "name": "Shell-on king prawns",
+     "alt": [
+      "Shell-on king prawns, sake-miso butter"
+     ]
+    },
+    {
+     "name": "Pork gyoza",
+     "alt": [
+      "Pork gyoza, sesame soy dip"
+     ]
+    },
+    {
+     "name": "Shiitake mushroom gyoza",
+     "alt": [
+      "Shiitake mushroom gyoza, sesame soy dip"
+     ]
+    },
+    {
+     "name": "Crispy cauliflower",
+     "alt": [
+      "Crispy cauliflower, gochujang ginger glaze"
+     ]
+    },
+    {
+     "name": "Fried oyster mushrooms",
+     "alt": [
+      "Fried oyster mushrooms, sambal sweet chilli glaze"
+     ]
+    },
+    {
+     "name": "Miso aubergine",
+     "alt": [
+      "Miso aubergine, sticky ginger glaze, toasted walnuts"
+     ]
+    },
+    {
+     "name": "Tenderstem broccoli",
+     "alt": [
+      "Tenderstem broccoli, chilli peanut relish"
+     ]
+    },
+    {
+     "name": "Twice-cooked crispy potatoes",
+     "alt": [
+      "Twice-cooked crispy potatoes, crispy chilli oil, curry mayo"
+     ]
+    },
+    {
+     "name": "Korean fried Chicken bao",
+     "alt": [
+      "Korean fried Chicken bao, gochujang glaze, pickled cucumber"
+     ]
+    },
+    {
+     "name": "Korean fried Tofu bao",
+     "alt": [
+      "Korean fried Tofu bao, gochujang glaze, pickled cucumber"
+     ]
+    },
+    {
+     "name": "Teriyaki loaded fries",
+     "alt": [
+      "Teriyaki loaded fries, mayo, pickled onion, chilli peanuts"
+     ]
+    },
+    {
+     "name": "Kimchi loaded fries",
+     "alt": [
+      "Kimchi loaded fries, Korean aioli, radish, kimchi, coriander"
+     ]
+    },
+    {
+     "name": "Chicken katsu curry",
+     "alt": [
+      "Chicken katsu curry, miso slaw, rice, house pickles"
+     ]
+    },
+    {
+     "name": "Tofu katsu curry",
+     "alt": [
+      "Tofu katsu curry, miso slaw, rice, house pickles"
+     ]
+    }
+   ]
+  },
+  "Q04": {
+   "language": "zh",
+   "photo": "printed laminated rice-vermicelli menu card on a wall, Traditional Chinese with English under each name: a priced set list (8 rows) and a grid of 35 add-on ingredients with photos",
+   "source": {
+    "title": "File:HK Central 威靈頓街 Wellington Street restaurant menu October 2021 SS2 03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_Central_%E5%A8%81%E9%9D%88%E9%A0%93%E8%A1%97_Wellington_Street_restaurant_menu_October_2021_SS2_03.jpg",
+    "author": "Weizshaum KIAMZOU 300",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2021-10-16 09:52:15"
+   },
+   "dishes": [
+    {
+     "name": "牛展",
+     "alt": [
+      "Beef Shank slices"
+     ]
+    },
+    {
+     "name": "魚腐",
+     "alt": [
+      "Fried Tofu"
+     ]
+    },
+    {
+     "name": "海鮮魚卷",
+     "alt": [
+      "Octopus Roll"
+     ]
+    },
+    {
+     "name": "無錫骨",
+     "alt": [
+      "Sweet and Sour Ribs"
+     ]
+    },
+    {
+     "name": "尤魚",
+     "alt": [
+      "Squid"
+     ]
+    },
+    {
+     "name": "金獎腩肉",
+     "alt": [
+      "Pork Belly slices"
+     ]
+    },
+    {
+     "name": "豬頸肉",
+     "alt": [
+      "Pork Neck / Shoulder slices"
+     ]
+    },
+    {
+     "name": "肥牛",
+     "alt": [
+      "Fat Beef Slices"
+     ]
+    },
+    {
+     "name": "魚蛋",
+     "alt": [
+      "Minced Fish Balls"
+     ]
+    },
+    {
+     "name": "海膽丸",
+     "alt": [
+      "Sea Urchin Meat Balls"
+     ]
+    },
+    {
+     "name": "生斤",
+     "alt": [
+      "Fried Gluten"
+     ]
+    },
+    {
+     "name": "臺灣貢丸",
+     "alt": [
+      "Taiwanese (pork) Meat Balls"
+     ]
+    },
+    {
+     "name": "香甜蘿蔔",
+     "alt": [
+      "White Radish"
+     ]
+    },
+    {
+     "name": "炸醬",
+     "alt": [
+      "Mince Pork"
+     ]
+    },
+    {
+     "name": "魚皮餃",
+     "alt": [
+      "Fish Dumplings"
+     ]
+    },
+    {
+     "name": "墨魚丸",
+     "alt": [
+      "Cuttlefish Balls"
+     ]
+    },
+    {
+     "name": "腐竹",
+     "alt": [
+      "Bean Curd (Tofu) Skins"
+     ]
+    },
+    {
+     "name": "牛肝菌",
+     "alt": [
+      "Boletaceae Mushroom slices"
+     ]
+    },
+    {
+     "name": "鴨腎",
+     "alt": [
+      "Duck's Kidney slices"
+     ]
+    },
+    {
+     "name": "豬潤",
+     "alt": [
+      "Pork Liver"
+     ]
+    },
+    {
+     "name": "豬肚",
+     "alt": [
+      "Pork Tripe"
+     ]
+    },
+    {
+     "name": "雞中翼",
+     "alt": [
+      "Chicken Wings"
+     ]
+    },
+    {
+     "name": "豬皮",
+     "alt": [
+      "Pig Skins"
+     ]
+    },
+    {
+     "name": "蟹粉蟹子丸",
+     "alt": [
+      "Minced Crabmeat Balls"
+     ]
+    },
+    {
+     "name": "油菜",
+     "alt": [
+      "Greens (leaf vegetable)"
+     ]
+    },
+    {
+     "name": "豬紅",
+     "alt": [
+      "Pig' Blood"
+     ]
+    },
+    {
+     "name": "芝士腸",
+     "alt": [
+      "Cocktail Sausages with Cheese"
+     ]
+    },
+    {
+     "name": "冬菇",
+     "alt": [
+      "Shitake Mushrooms"
+     ]
+    },
+    {
+     "name": "秀珍菇",
+     "alt": [
+      "Oyster Mushroom slices"
+     ]
+    },
+    {
+     "name": "黑木耳",
+     "alt": [
+      "Black Fungus / Judas's ear fungus"
+     ]
+    },
+    {
+     "name": "豬大腸",
+     "alt": [
+      "Pig Intestine slices"
+     ]
+    },
+    {
+     "name": "紫菜",
+     "alt": [
+      "Seaweed"
+     ]
+    },
+    {
+     "name": "鹵水蛋",
+     "alt": [
+      "Salt Brown Egg"
+     ]
+    },
+    {
+     "name": "金菇",
+     "alt": [
+      "Enokitake Mushrooms"
+     ]
+    },
+    {
+     "name": "豆卜",
+     "alt": [
+      "Fried Bean Curd (Tofu)"
+     ]
+    },
+    {
+     "name": "單拼小鍋米線",
+     "alt": [
+      "Rice Vermicelli in Soup One dish"
+     ]
+    },
+    {
+     "name": "雙拼小鍋米線",
+     "alt": [
+      "Rice Vermicelli in Soup Two dishes"
+     ]
+    },
+    {
+     "name": "三拼小鍋米線",
+     "alt": [
+      "Rice Vermicelli in Soup Three dishes"
+     ]
+    },
+    {
+     "name": "四拼小鍋米線",
+     "alt": [
+      "Rice Vermicelli in Soup Four dishes"
+     ]
+    },
+    {
+     "name": "單拼撈米線",
+     "alt": [
+      "Rice Vermicelli without Soup One dish"
+     ]
+    },
+    {
+     "name": "雙拼撈米線",
+     "alt": [
+      "Rice Vermicelli without Soup Two dishes"
+     ]
+    },
+    {
+     "name": "三拼撈米線",
+     "alt": [
+      "Rice Vermicelli without Soup Three dishes"
+     ]
+    },
+    {
+     "name": "四拼撈米線",
+     "alt": [
+      "Rice Vermicelli without Soup Four dishes"
+     ]
+    }
+   ]
+  },
+  "Q05": {
+   "language": "zh",
+   "photo": "open printed restaurant menu book photographed at an angle, Traditional Chinese with English under each name, numbered 33 to 86 over two pages, prices in HK dollars; a thumb at the bottom edge",
+   "source": {
+    "title": "File:HK YTM 佐敦道 12 Jordan Road 耀棠閣 Glory Court shop 馬華餐廳 Malaysian Chinese Restaurant menu September 2022 Px3 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_YTM_%E4%BD%90%E6%95%A6%E9%81%93_12_Jordan_Road_%E8%80%80%E6%A3%A0%E9%96%A3_Glory_Court_shop_%E9%A6%AC%E8%8F%AF%E9%A4%90%E5%BB%B3_Malaysian_Chinese_Restaurant_menu_September_2022_Px3_01.jpg",
+    "author": "WaikalAMPO Cheiasah 30",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2022-09-10 15:39:29"
+   },
+   "dishes": [
+    {
+     "name": "吉列大蝦",
+     "alt": [
+      "Prawn Cutlet"
+     ]
+    },
+    {
+     "name": "吉列魚扒",
+     "alt": [
+      "Cutlet Fish"
+     ]
+    },
+    {
+     "name": "芝士焗魚扒",
+     "alt": [
+      "Baked Fish with Cheese"
+     ]
+    },
+    {
+     "name": "火腿焗魚扒",
+     "alt": [
+      "Baked Fish with Ham"
+     ]
+    },
+    {
+     "name": "海鮮大會",
+     "alt": [
+      "Seafood Combination"
+     ]
+    },
+    {
+     "name": "粟米魚扒",
+     "alt": [
+      "Stewed Fish with Sweet Corn"
+     ]
+    },
+    {
+     "name": "白菌魚扒",
+     "alt": [
+      "Stewed Fish with Mushroom"
+     ]
+    },
+    {
+     "name": "茄汁魚扒",
+     "alt": [
+      "Stewed Fish with Tomato Sauce"
+     ]
+    },
+    {
+     "name": "白汁魚扒",
+     "alt": [
+      "Stewed Fish with White Sauce"
+     ]
+    },
+    {
+     "name": "吉列豬扒",
+     "alt": [
+      "Pork Chop Cutlet"
+     ]
+    },
+    {
+     "name": "法國豬扒",
+     "alt": [
+      "Pork Chop a la France"
+     ]
+    },
+    {
+     "name": "沙丹豬扒",
+     "alt": [
+      "Pork Chop Suddan"
+     ]
+    },
+    {
+     "name": "俄羅斯豬扒",
+     "alt": [
+      "Pork Chop a la Russia"
+     ]
+    },
+    {
+     "name": "洋蔥豬扒",
+     "alt": [
+      "Pork Chop with Onion"
+     ]
+    },
+    {
+     "name": "薯仔燴豬扒",
+     "alt": [
+      "Stewed Pork Chop with Potatoes"
+     ]
+    },
+    {
+     "name": "黑椒牛柳",
+     "alt": [
+      "Black Pepper Fillet Steak"
+     ]
+    },
+    {
+     "name": "白菌牛柳",
+     "alt": [
+      "Mushroom Fillet Steak"
+     ]
+    },
+    {
+     "name": "T骨牛扒",
+     "alt": [
+      "T Bone Steak"
+     ]
+    },
+    {
+     "name": "英皇牛柳",
+     "alt": [
+      "Fillet Steak a la King"
+     ]
+    },
+    {
+     "name": "西冷牛扒",
+     "alt": [
+      "Sirloin Steak"
+     ]
+    },
+    {
+     "name": "洋蔥牛扒",
+     "alt": [
+      "Steak & Onion"
+     ]
+    },
+    {
+     "name": "薯仔燴牛扒",
+     "alt": [
+      "Stewed Steak & Potatoes"
+     ]
+    },
+    {
+     "name": "馳名什扒",
+     "alt": [
+      "Special Mixed Grills"
+     ]
+    },
+    {
+     "name": "白菌燴牛脷",
+     "alt": [
+      "Stewed Ox-tongue & Mushroom"
+     ]
+    },
+    {
+     "name": "洋蔥燴牛脷",
+     "alt": [
+      "Stewed Ox-tongue & Onion"
+     ]
+    },
+    {
+     "name": "薯仔燴牛脷",
+     "alt": [
+      "Stewed Ox-tongue & Potatoes"
+     ]
+    },
+    {
+     "name": "蕃茄燴牛脷",
+     "alt": [
+      "Stewed Ox-tongue & Tomatos"
+     ]
+    },
+    {
+     "name": "馬華特製雞扒",
+     "alt": [
+      "Chicken a la Malaysian Chinese"
+     ]
+    },
+    {
+     "name": "沙丹燴雞",
+     "alt": [
+      "Suddan Chicken"
+     ]
+    },
+    {
+     "name": "燒雞火腿",
+     "alt": [
+      "Roast Chicken & Ham"
+     ]
+    },
+    {
+     "name": "焗葡國雞",
+     "alt": [
+      "Baked Chicken Portuguese Style"
+     ]
+    },
+    {
+     "name": "白菌燴雞",
+     "alt": [
+      "Stewed Chicken with Mushroom"
+     ]
+    },
+    {
+     "name": "薯仔燴雞",
+     "alt": [
+      "Stewed Chicken with Potatoes"
+     ]
+    },
+    {
+     "name": "粟米雞翼",
+     "alt": [
+      "Chicken Wing with Sweet Corn"
+     ]
+    },
+    {
+     "name": "燒雞翼",
+     "alt": [
+      "Roast Chicken Wings"
+     ]
+    },
+    {
+     "name": "白菌雞絲清湯",
+     "alt": [
+      "Consomme of Mushroom with Sliced Chicken Soup"
+     ]
+    },
+    {
+     "name": "火腿雞絲清湯",
+     "alt": [
+      "Consomme of Ham with Sliced Chicken Soup"
+     ]
+    },
+    {
+     "name": "粟米雞絲忌廉湯",
+     "alt": [
+      "Cream of Chicken with Corn Soup"
+     ]
+    },
+    {
+     "name": "白菌雞絲忌廉湯",
+     "alt": [
+      "Cream of Chicken & Mushroom Soup"
+     ]
+    },
+    {
+     "name": "火腿雞絲忌廉湯",
+     "alt": [
+      "Cream of Chicken with Ham Soup"
+     ]
+    },
+    {
+     "name": "周打魚湯",
+     "alt": [
+      "Fish Chowder Soup"
+     ]
+    },
+    {
+     "name": "蕃茄忌廉湯",
+     "alt": [
+      "Cream of Tomato Soup"
+     ]
+    },
+    {
+     "name": "羅宋湯",
+     "alt": [
+      "Russian Broth Soup"
+     ]
+    },
+    {
+     "name": "焗洋蔥湯",
+     "alt": [
+      "Baked Onion Soup"
+     ]
+    },
+    {
+     "name": "意大利菜湯",
+     "alt": [
+      "Minestone Italian Soup"
+     ]
+    },
+    {
+     "name": "大蝦沙律",
+     "alt": [
+      "Prawn Salad"
+     ]
+    },
+    {
+     "name": "燒雞火腿沙律",
+     "alt": [
+      "Roast Chicken & Ham Salad"
+     ]
+    },
+    {
+     "name": "火腿腸仔沙律",
+     "alt": [
+      "Ham & Sausage Salad"
+     ]
+    },
+    {
+     "name": "蛋沙律",
+     "alt": [
+      "Eggs Salad"
+     ]
+    },
+    {
+     "name": "蕃茄沙律",
+     "alt": [
+      "Tomato Salad"
+     ]
+    },
+    {
+     "name": "炸腰菓",
+     "alt": [
+      "Fried Cashewnuts"
+     ]
+    },
+    {
+     "name": "炸蝦片",
+     "alt": [
+      "Fried Prawn Cracker"
+     ]
+    },
+    {
+     "name": "炸薯條",
+     "alt": [
+      "French Fried Potatoes"
+     ]
+    },
+    {
+     "name": "蒜茸或芝士焗青口",
+     "alt": [
+      "Baked Mussels in Garlic Sauce or Cheese Sauce"
+     ]
+    }
+   ]
+  },
+  "Q06": {
+   "language": "zh",
+   "photo": "night photo of a restaurant front in Guangdong: a lit sign with a printed Simplified Chinese list (14 dishes and prices), a handwritten whiteboard of fish and seafood by weight, two lit photo panels with captions",
+   "source": {
+    "title": "File:GD 廣東 Guangdong 虎門大寧路 Humen Daning Road shop 德食軒酒家 Deshixuan Restaurant food menu January 2024 R12S.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E8%99%8E%E9%96%80%E5%A4%A7%E5%AF%A7%E8%B7%AF_Humen_Daning_Road_shop_%E5%BE%B7%E9%A3%9F%E8%BB%92%E9%85%92%E5%AE%B6_Deshixuan_Restaurant_food_menu_January_2024_R12S.jpg",
+    "author": "Lau Hau Yatyue Tiger",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2024-01-21 18:06:20"
+   },
+   "dishes": [
+    {
+     "name": "客家手撕鸡"
+    },
+    {
+     "name": "脆椒爆凤亦"
+    },
+    {
+     "name": "椰菜回锅肉"
+    },
+    {
+     "name": "尖椒酸菜炒大肠"
+    },
+    {
+     "name": "黄皮焖猪尾"
+    },
+    {
+     "name": "鲜沙姜焗鸽肾"
+    },
+    {
+     "name": "豉汁凉瓜炒牛肉"
+    },
+    {
+     "name": "砂锅花菜啫腩肉"
+    },
+    {
+     "name": "鸡蛋牛肉煮蕃茄"
+    },
+    {
+     "name": "荷芹炒腊味"
+    },
+    {
+     "name": "道窖肉丸蒸排骨",
+     "alt": [
+      "道窑肉丸蒸排骨"
+     ]
+    },
+    {
+     "name": "沙姜捞鹅什"
+    },
+    {
+     "name": "上汤青瓜花"
+    },
+    {
+     "name": "蒜茸炒树仔叶"
+    },
+    {
+     "name": "豉汁蒸排骨",
+     "uncertain": true
+    },
+    {
+     "name": "青立鱼",
+     "uncertain": true
+    },
+    {
+     "name": "百花鲈",
+     "uncertain": true
+    },
+    {
+     "name": "丁贵鱼",
+     "uncertain": true
+    },
+    {
+     "name": "海鲈鱼",
+     "uncertain": true
+    },
+    {
+     "name": "红立鱼"
+    },
+    {
+     "name": "珍珠斑"
+    },
+    {
+     "name": "多宝鱼"
+    },
+    {
+     "name": "脆鳝",
+     "uncertain": true,
+     "alt": [
+      "脆鱔"
+     ]
+    },
+    {
+     "name": "娃娃鱼",
+     "uncertain": true
+    },
+    {
+     "name": "桂花鱼"
+    },
+    {
+     "name": "大鱼头"
+    },
+    {
+     "name": "缩骨大头",
+     "uncertain": true
+    },
+    {
+     "name": "山塘老水鱼"
+    },
+    {
+     "name": "带壳生蚝"
+    },
+    {
+     "name": "牛蛙"
+    },
+    {
+     "name": "大花螺"
+    },
+    {
+     "name": "白贝"
+    },
+    {
+     "name": "元贝"
+    },
+    {
+     "name": "肉蟹"
+    },
+    {
+     "name": "帝皇蟹"
+    },
+    {
+     "name": "九节虾"
+    },
+    {
+     "name": "明虾"
+    },
+    {
+     "name": "波龙"
+    },
+    {
+     "name": "鸡子",
+     "uncertain": true
+    },
+    {
+     "name": "羊腩煲"
+    },
+    {
+     "name": "顺德炸牛奶"
+    },
+    {
+     "name": "德食小炒皇"
+    },
+    {
+     "name": "鲍汁花菇扣鹅掌"
+    },
+    {
+     "name": "一品全家福"
+    },
+    {
+     "name": "香菇四季豆焖鲍鱼仔"
+    }
+   ]
+  },
+  "Q07": {
+   "language": "ja",
+   "photo": "handwritten whiteboard on a wall in an izakaya (red and black marker), photographed from below at a steep angle; a strip of toy banknotes on the ceiling; the next board at the right edge is cut off",
+   "source": {
+    "title": "File:Goma buri, yakitori, and sour at yamachan, hakata, nakasu (54203630995).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Goma_buri,_yakitori,_and_sour_at_yamachan,_hakata,_nakasu_(54203630995).jpg",
+    "author": "nakashi from Chofu, Tokyo, JAPAN",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "date": "13 December 2024, 23:48"
+   },
+   "dishes": [
+    {
+     "name": "生マグロ刺",
+     "alt": [
+      "マグロ刺"
+     ]
+    },
+    {
+     "name": "天然ぶり刺",
+     "alt": [
+      "ぶり刺"
+     ]
+    },
+    {
+     "name": "ヤリイカ刺",
+     "alt": [
+      "やりイカ刺"
+     ]
+    },
+    {
+     "name": "活姫アワビ"
+    },
+    {
+     "name": "赤身刺",
+     "uncertain": true
+    },
+    {
+     "name": "イクラ醤油漬"
+    },
+    {
+     "name": "ヤリイカバター"
+    },
+    {
+     "name": "サバ一夜干し"
+    },
+    {
+     "name": "イワシ丸干し",
+     "alt": [
+      "脂イワシ丸干し"
+     ]
+    },
+    {
+     "name": "胡麻マグロ"
+    },
+    {
+     "name": "胡麻ぶり"
+    },
+    {
+     "name": "博多がめ煮"
+    },
+    {
+     "name": "黒毛和牛タン",
+     "uncertain": true
+    },
+    {
+     "name": "ホルモンキムチ",
+     "uncertain": true
+    },
+    {
+     "name": "地鶏塩",
+     "uncertain": true
+    },
+    {
+     "name": "焼豚",
+     "uncertain": true
+    }
+   ]
+  },
+  "Q08": {
+   "language": "ja",
+   "photo": "printed A4 sheet taped to a yellow A-frame stand at a food festival, Japanese with English under each dish and a QR code; a hand holding a phone at the right and people in the background",
+   "source": {
+    "title": "File:Ramen Tomoharu Menu at CAMERA JAPAN Markt, FENIX Plein, Rotterdam.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ramen_Tomoharu_Menu_at_CAMERA_JAPAN_Markt,_FENIX_Plein,_Rotterdam.jpg",
+    "author": "Stck w",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2025-09-28 13:36:24"
+   },
+   "dishes": [
+    {
+     "name": "濃厚醤油ラーメン",
+     "alt": [
+      "Rich Shoyu Ramen"
+     ]
+    },
+    {
+     "name": "ヴィーガン味噌ラーメン",
+     "alt": [
+      "Vegan Miso Ramen"
+     ]
+    },
+    {
+     "name": "汁なしまぜそば",
+     "alt": [
+      "Brothless Mazesoba"
+     ]
+    }
+   ]
+  },
+  "Q09": {
+   "language": "it",
+   "photo": "hand-painted street board in three columns (Italian, English, German) with three price tiers, a typed restaurant sheet and a small printed \"Menu Speciale\" card pinned on top; slightly blurred",
+   "source": {
+    "title": "File:Speisekarte.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Speisekarte.jpg",
+    "author": "User:Yoshi",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "date": "2003-10-23"
+   },
+   "dishes": [
+    {
+     "name": "Spaghetti"
+    },
+    {
+     "name": "Lasagna",
+     "alt": [
+      "Large Noodles",
+      "Breite Nudel"
+     ]
+    },
+    {
+     "name": "Cannelloni",
+     "alt": [
+      "Big Macaron",
+      "Nudel Teigrohren"
+     ]
+    },
+    {
+     "name": "Pizza",
+     "alt": [
+      "Kuchen"
+     ]
+    },
+    {
+     "name": "Minestra",
+     "alt": [
+      "Soup",
+      "Suppe"
+     ]
+    },
+    {
+     "name": "Arrosto di Vitella",
+     "alt": [
+      "Roast Veal",
+      "Kalbsbraten"
+     ]
+    },
+    {
+     "name": "Scaloppine",
+     "alt": [
+      "Small Veal-Steaks",
+      "Kleine Kalbsschnitten"
+     ]
+    },
+    {
+     "name": "Omelette"
+    },
+    {
+     "name": "1/4 Pollo",
+     "alt": [
+      "1/4 Chicken",
+      "1/4 Huhn"
+     ]
+    },
+    {
+     "name": "Spaghetti alle Vongole",
+     "alt": [
+      "Spaghetti with Clamos",
+      "Spaghetti mit Venusmuschlen"
+     ]
+    },
+    {
+     "name": "Pennette al Salmone",
+     "alt": [
+      "Pennette with Salmon"
+     ]
+    },
+    {
+     "name": "Fritto Calamari e Camberi",
+     "alt": [
+      "Fried Squids and Craw",
+      "Gebachene Tinten Fishes"
+     ]
+    }
+   ]
+  },
+  "Q10": {
+   "language": "it",
+   "photo": "printed pink A4 order slip on a green cloth, Italian, with tick boxes, prices in euros",
+   "source": {
+    "title": "File:Menù del Gipsy Bar & Grill.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Men%C3%B9_del_Gipsy_Bar_%26_Grill.jpg",
+    "author": "Adfc",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2026-05-03 18:35:08"
+   },
+   "dishes": [
+    {
+     "name": "Roastbeef all'Inglese"
+    },
+    {
+     "name": "Lasagna di Carne"
+    },
+    {
+     "name": "Grigliata Mista con Polenta"
+    },
+    {
+     "name": "Cotoletta alla Milanese con Patatine Fritte"
+    },
+    {
+     "name": "Hamburger di Angus"
+    },
+    {
+     "name": "Formaggio Dobbiaco alla Piastra e Polenta Grigliata"
+    },
+    {
+     "name": "Galletto Piccantino con Polenta"
+    },
+    {
+     "name": "Piatto Baby: Wurstel, Pollo e Patatine Fritte"
+    },
+    {
+     "name": "Cous Cous Siciliano"
+    },
+    {
+     "name": "Cous Cous Greco"
+    },
+    {
+     "name": "Cous Cous Vegano"
+    },
+    {
+     "name": "Patatine Fritte"
+    },
+    {
+     "name": "Cavolo Cappuccio"
+    },
+    {
+     "name": "Fagioli con Cipolla di Tropea"
+    },
+    {
+     "name": "Polenta"
+    }
+   ]
+  },
+  "Q11": {
+   "language": "it",
+   "photo": "chalkboard A-frame stand outside a shop, white and pink chalk handwriting, Italian, five product lines (a shop board, not a dish list)",
+   "source": {
+    "title": "File:Panneau-menu Mercato di Alghero en juillet 2018.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Panneau-menu_Mercato_di_Alghero_en_juillet_2018.jpg",
+    "author": "Benoît Prieur",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2018-07-04 14:52:02"
+   },
+   "dishes": [
+    {
+     "name": "Pane Tradizionale Sardo con Lievito Madre"
+    },
+    {
+     "name": "Formaggi, Ricotte e Salumi Sardi",
+     "uncertain": true
+    },
+    {
+     "name": "Bottarga di Muggine"
+    },
+    {
+     "name": "Panini Imbottiti",
+     "alt": [
+      "Panini Imbottiti e Bibite Fresche"
+     ]
+    }
+   ]
+  },
+  "Q12": {
+   "language": "en",
+   "photo": "wide photo of a kabob counter with an overhead picture menu board (small English captions), customers and staff in front; numbers 1 to 18 plus a side panel",
+   "source": {
+    "title": "File:Counter, menu, and customers, Flame Kabob.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Counter,_menu,_and_customers,_Flame_Kabob.jpg",
+    "author": "Ser_Amantio_di_Nicolao",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2019-03-15 20:29:25"
+   },
+   "dishes": [
+    {
+     "name": "Lamb Kabob"
+    },
+    {
+     "name": "Boneless Chicken Breast"
+    },
+    {
+     "name": "Chicken Bone-in Kabob"
+    },
+    {
+     "name": "Lamb Chops"
+    },
+    {
+     "name": "Qaubili Palau"
+    },
+    {
+     "name": "Aushak"
+    },
+    {
+     "name": "Mantu"
+    },
+    {
+     "name": "Kabob Salad"
+    },
+    {
+     "name": "Steak Kabob"
+    },
+    {
+     "name": "Ground Chicken Kabob"
+    },
+    {
+     "name": "Super Combination I",
+     "alt": [
+      "Super Combination 1"
+     ]
+    },
+    {
+     "name": "Kubidah Kabob",
+     "uncertain": true
+    },
+    {
+     "name": "Chapslee Kabob",
+     "uncertain": true
+    },
+    {
+     "name": "Flame Combo I",
+     "uncertain": true
+    },
+    {
+     "name": "Flame Combo II",
+     "uncertain": true
+    },
+    {
+     "name": "Flame Combo III",
+     "uncertain": true
+    },
+    {
+     "name": "Gyro Platter",
+     "uncertain": true
+    },
+    {
+     "name": "Super Combination II",
+     "uncertain": true,
+     "alt": [
+      "Super Combination 2"
+     ]
+    },
+    {
+     "name": "Salmon Fish Kabob",
+     "uncertain": true
+    },
+    {
+     "name": "Falafel Platter",
+     "uncertain": true
+    },
+    {
+     "name": "Vegetable Combo",
+     "uncertain": true
+    },
+    {
+     "name": "Coconut Shrimp Platter",
+     "uncertain": true
+    },
+    {
+     "name": "Gyro Sandwich",
+     "uncertain": true
+    }
+   ]
+  }
+ }
+}

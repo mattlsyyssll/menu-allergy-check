@@ -1,0 +1,92 @@
+{
+ "P01": {
+  "totalMs": 21688,
+  "final": {
+   "stage": "done",
+   "warnings": [],
+   "readFlags": {
+    "shortRead": false,
+    "partsFailed": false,
+    "deviceFailed": false
+   },
+   "dishes": [
+    "MARGHERITA",
+    "MARINARA",
+    "NAPOLI",
+    "PROSCIUTTO",
+    "VEGETARIANA",
+    "4 FORMAGGI",
+    "CALABRESE",
+    "CAPRESE",
+    "CRUDO",
+    "PROSCIUTTO E FUNGHI",
+    "FRODA",
+    "BEBA",
+    "MICHI",
+    "TONNO E CIPOLLE",
+    "CALZONE",
+    "MASCARPONE E RUCOLA",
+    "4 STAGIONI",
+    "PIZZA BAMBINO"
+   ]
+  },
+  "stats": {
+   "mode": "blur_image_text_cloud",
+   "ocrChars": 1024,
+   "ocrLines": 27,
+   "ocrMs": 16026,
+   "textSent": true,
+   "fellBackToLocal": false,
+   "personsBlurred": 0,
+   "facesBlurred": 0,
+   "ocrLinesDropped": 0,
+   "ocrCharsSent": 1024,
+   "imageSent": true,
+   "secondReadSent": true
+  },
+  "calls": [
+   {
+    "kind": "text+image",
+    "ms": 4262,
+    "usage": {
+     "promptTokenCount": 1698,
+     "candidatesTokenCount": 516,
+     "totalTokenCount": 2214,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 634
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   },
+   {
+    "kind": "image",
+    "ms": 4291,
+    "usage": {
+     "promptTokenCount": 1307,
+     "candidatesTokenCount": 541,
+     "totalTokenCount": 1848,
+     "promptTokensDetails": [
+      {
+       "modality": "IMAGE",
+       "tokenCount": 1064
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 243
+      }
+     ],
+     "serviceTier": "standard"
+    }
+   }
+  ],
+  "cloudMs": 4291,
+  "sentChars": 1024
+ }
+}
