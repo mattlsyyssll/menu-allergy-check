@@ -111,5 +111,13 @@ jobs:
           cache-dependency-path: app/package-lock.json
       - run: node --version
       - run: npm ci
+      - name: Download the text, blur and model files (pinned SHA-256)
+        run: npm run fetch-assets
       - run: npm test
       - run: npm run build
+      # OR38: the shared test vectors (app/tests/vectors/vectors-v1.json) run again in a real browser on the BUILT page: desktop size and a 375x812 touch
+      # phone size. No secrets, no model call: every request to another origin is blocked by the tests, and the build has no Firebase keys.
+      - name: Install Chromium for the browser tests
+        run: npx playwright install --with-deps chromium
+      - name: Shared vectors in Chromium (built page, desktop and 375x812 touch phone)
+        run: npx playwright test
