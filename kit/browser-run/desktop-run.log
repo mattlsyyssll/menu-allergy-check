@@ -1,0 +1,47 @@
+Q01 desktop dishes 35 person 0 face 0 ms 87082 reqs 10
+Q03 desktop dishes 39 person 1 face 3 ms 80014 reqs 10
+Q04 desktop ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4173/
+Call log:
+  - navigating to "http://localhost:4173/", waiting until "networkidle"
+
+Q05 desktop ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4173/
+Call log:
+  - navigating to "http://localhost:4173/", waiting until "networkidle"
+
+Q06 desktop ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4173/
+Call log:
+  - navigating to "http://localhost:4173/", waiting until "networkidle"
+
+Q07 desktop ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4173/
+Call log:
+  - navigating to "http://localhost:4173/", waiting until "networkidle"
+
+Q08 desktop ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4173/
+Call log:
+  - navigating to "http://localhost:4173/", waiting until "networkidle"
+
+Q09 desktop ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4173/
+Call log:
+  - navigating to "http://localhost:4173/", waiting until "networkidle"
+
+Q10 desktop ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4173/
+Call log:
+  - navigating to "http://localhost:4173/", waiting until "networkidle"
+
+Q11 desktop ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4173/
+Call log:
+  - navigating to "http://localhost:4173/", waiting until "networkidle"
+
+Q12 desktop ERROR page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:4173/
+Call log:
+  - navigating to "http://localhost:4173/", waiting until "networkidle"
+
+Q04 desktop dishes 48 person 0 face 9 ms 77490 reqs 11
+Q05 desktop dishes 61 person 0 face 0 ms 104823 reqs 13
+Q06 desktop dishes 52 person 0 face 0 ms 55616 reqs 12
+Q07 desktop dishes 14 person 0 face 0 ms 40604 reqs 7
+Q08 desktop dishes 5 person 3 face 1 ms 35599 reqs 6
+Q09 desktop dishes 74 person 0 face 0 ms 80413 reqs 15
+Q10 desktop dishes 16 person 0 face 0 ms 56294 reqs 7
+Q11 desktop dishes 5 person 0 face 0 ms 30695 reqs 6
+Q12 desktop dishes 32 person 6 face 11 ms 34727 reqs 9

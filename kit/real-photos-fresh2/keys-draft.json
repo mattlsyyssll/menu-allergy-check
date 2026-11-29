@@ -1,0 +1,1169 @@
+{
+ "format": "real-photo-keys-v1+alt-list",
+ "note": "Dish names read by a person from the photo (certain dishes only counted; drinks left out; for hard handwriting only lines that could be read without doubt). No allergen facts. uncertain=true: partly hidden, cut off or hard to read; counted separately. Set G (fresh2). Written BEFORE any model read.",
+ "menus": {
+  "G01": {
+   "language": "en",
+   "photo": "wall of nine chalkboards in a barbecue shop, white chalk on black, wooden frames, tape labels",
+   "source": {
+    "title": "File:Dayne's Craft Barbecue Chalkboard Menu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dayne's_Craft_Barbecue_Chalkboard_Menu.jpg",
+    "author": "Aspensmonster",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2024-05-11 12:13:44"
+   },
+   "dishes": [
+    {
+     "name": "Brisket"
+    },
+    {
+     "name": "Pork Spare Ribs"
+    },
+    {
+     "name": "Sausage"
+    },
+    {
+     "name": "Turkey Breast"
+    },
+    {
+     "name": "Pulled Pork"
+    },
+    {
+     "name": "Bacon Brisket"
+    },
+    {
+     "name": "Beef Bologna"
+    },
+    {
+     "name": "Beef Ribs"
+    },
+    {
+     "name": "Mac and Cheese"
+    },
+    {
+     "name": "Loaded Red Potato Salad"
+    },
+    {
+     "name": "Flamin' Hot Street Corn"
+    },
+    {
+     "name": "Crisp Apple Slaw"
+    },
+    {
+     "name": "Frito Pie Beans"
+    },
+    {
+     "name": "Trinity Platter"
+    },
+    {
+     "name": "Fort Worth The Wait"
+    },
+    {
+     "name": "You Can't Have Any Pudding If You Don't Eat Your Meat"
+    },
+    {
+     "name": "OG Burger"
+    },
+    {
+     "name": "Brisket or Bacon Brisket",
+     "uncertain": true
+    },
+    {
+     "name": "Pulled Pork, Turkey, Sausage, or Bologna",
+     "uncertain": true
+    },
+    {
+     "name": "Banana Bourbon Delight"
+    },
+    {
+     "name": "Chocolate Lasagna"
+    },
+    {
+     "name": "Cake, Pie, Cheesecake",
+     "uncertain": true
+    },
+    {
+     "name": "Berry Gouda",
+     "uncertain": true
+    },
+    {
+     "name": "Burnt Ends",
+     "uncertain": true
+    }
+   ]
+  },
+  "G02": {
+   "language": "en",
+   "photo": "printed menu sign above a smoker counter, a lamp hides part of the Meats box; two staff members visible (one from behind, one face)",
+   "source": {
+    "title": "File:Menu board and food service personnel at Red White and Que restaurant in New Jersey.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_board_and_food_service_personnel_at_Red_White_and_Que_restaurant_in_New_Jersey.jpg",
+    "author": "Tomwsulcer",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2017-04-11 12:21:19"
+   },
+   "dishes": [
+    {
+     "name": "Carolina Pulled Pork"
+    },
+    {
+     "name": "St. Louis Cut Ribs"
+    },
+    {
+     "name": "Brisket"
+    },
+    {
+     "name": "Smoked Chicken"
+    },
+    {
+     "name": "Locally Made Sausages",
+     "alt": [
+      "Jalepeno Cheddar Pork Sausage",
+      "Beef Sausage",
+      "Chicken Sausage"
+     ]
+    },
+    {
+     "name": "Smoked Buffalo Wings"
+    },
+    {
+     "name": "Fried Smokehouse Pickles"
+    },
+    {
+     "name": "Jalepeno Cheese Cornbread",
+     "alt": [
+      "Jalapeno Cheese Cornbread"
+     ]
+    },
+    {
+     "name": "Pulled Pork Sandwich"
+    },
+    {
+     "name": "Brisket Sandwich"
+    },
+    {
+     "name": "Pulled Chicken Sandwich"
+    },
+    {
+     "name": "Mac & Cheese",
+     "alt": [
+      "Mac&Cheese"
+     ]
+    },
+    {
+     "name": "Smoked BBQ Baked Beans"
+    },
+    {
+     "name": "Collard Greens With Ham Hock"
+    },
+    {
+     "name": "Vinegar Coleslaw"
+    },
+    {
+     "name": "Country Style Potato Salad"
+    },
+    {
+     "name": "Banana Pudding with 'Nilla Wafers"
+    }
+   ]
+  },
+  "G03": {
+   "language": "en",
+   "photo": "two-page printed menu held open in a hand (fingers at left), glossy paper, a wine list behind",
+   "source": {
+    "title": "File:Menu of Bengal Bertie's, Montague Street, Worthing 2025-12-15.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_Bengal_Bertie's,_Montague_Street,_Worthing_2025-12-15.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2025-12-15 20:37:21"
+   },
+   "dishes": [
+    {
+     "name": "Onion Bhajia"
+    },
+    {
+     "name": "Malai Chicken Tikka"
+    },
+    {
+     "name": "Pani Puri"
+    },
+    {
+     "name": "Bertie's House Chat"
+    },
+    {
+     "name": "Punjabi Samosas"
+    },
+    {
+     "name": "Kofta Kebab"
+    },
+    {
+     "name": "Pau Shaji"
+    },
+    {
+     "name": "Bertie's Vada Pau"
+    },
+    {
+     "name": "Kebab Slider"
+    },
+    {
+     "name": "Mumbai Calamari"
+    },
+    {
+     "name": "Lamb Momo"
+    },
+    {
+     "name": "Chicken Momo"
+    },
+    {
+     "name": "Chicken Chatt"
+    },
+    {
+     "name": "Chicken Biriyani"
+    },
+    {
+     "name": "Lamb Biriyani"
+    },
+    {
+     "name": "King Prawn Biriyani"
+    },
+    {
+     "name": "Vegetable Biriyani"
+    },
+    {
+     "name": "Tarka Dhall"
+    },
+    {
+     "name": "Saag Aloo"
+    },
+    {
+     "name": "Saag Paneer"
+    },
+    {
+     "name": "Bombay Aloo"
+    },
+    {
+     "name": "Malai Masala"
+    },
+    {
+     "name": "Nawabi Korma"
+    },
+    {
+     "name": "Madrasi Jalfrezi"
+    },
+    {
+     "name": "Karachi Karahi"
+    },
+    {
+     "name": "Railway Lamb"
+    },
+    {
+     "name": "Dansak"
+    },
+    {
+     "name": "Malavari Prawn"
+    },
+    {
+     "name": "Keralan Fish Seabass"
+    },
+    {
+     "name": "Paneer Aloo Tikka Massala"
+    },
+    {
+     "name": "Curry"
+    },
+    {
+     "name": "Madras"
+    },
+    {
+     "name": "Bhuna"
+    },
+    {
+     "name": "Vindaloo"
+    },
+    {
+     "name": "Phall"
+    },
+    {
+     "name": "Rogan Josh"
+    },
+    {
+     "name": "Saag"
+    },
+    {
+     "name": "Poppadom"
+    },
+    {
+     "name": "Onion Salad"
+    },
+    {
+     "name": "Chutney Tray"
+    },
+    {
+     "name": "Fries"
+    },
+    {
+     "name": "Masala Fries"
+    },
+    {
+     "name": "House Spicy Sauce"
+    },
+    {
+     "name": "Mint Sauce"
+    },
+    {
+     "name": "Tzatziki Raita"
+    },
+    {
+     "name": "Basmati Rice"
+    },
+    {
+     "name": "Pilau Rice"
+    },
+    {
+     "name": "Onion Fried Rice"
+    },
+    {
+     "name": "Egg Fried Rice"
+    },
+    {
+     "name": "Mushroom Fried Rice"
+    },
+    {
+     "name": "Bombay Bread"
+    },
+    {
+     "name": "Parata"
+    },
+    {
+     "name": "Chappati"
+    }
+   ]
+  },
+  "G04": {
+   "language": "zh-Hans",
+   "photo": "two whiteboards on the pavement outside a restaurant, handwritten Simplified Chinese in blue and red marker",
+   "source": {
+    "title": "File:SZ 深圳 Shenzhen 南山 Nanshan 科技園區 Keji Science and Technology Park 科技南路 Keji South Road January 2024 R12S 307 Shunde Man Lao Restaurant.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E7%A7%91%E6%8A%80%E5%9C%92%E5%8D%80_Keji_Science_and_Technology_Park_%E7%A7%91%E6%8A%80%E5%8D%97%E8%B7%AF_Keji_South_Road_January_2024_R12S_307_Shunde_Man_Lao_Restaurant.jpg",
+    "author": "NAnuMORE KWANA Simonz",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2024-01-05 17:47:48"
+   },
+   "dishes": [
+    {
+     "name": "凉拌木耳"
+    },
+    {
+     "name": "客家猪肉汤"
+    },
+    {
+     "name": "红烧乳鸽"
+    },
+    {
+     "name": "均安煎鱼饼"
+    },
+    {
+     "name": "煎酿苏饼",
+     "uncertain": true
+    },
+    {
+     "name": "养生黑豆腐"
+    },
+    {
+     "name": "顺德小炒皇"
+    },
+    {
+     "name": "潮汕浸全鹅拼盘",
+     "uncertain": true
+    },
+    {
+     "name": "炭烤牛肋骨"
+    },
+    {
+     "name": "顺德煎焗鲜鱼",
+     "uncertain": true
+    },
+    {
+     "name": "蒜蓉粉丝蒸元贝"
+    },
+    {
+     "name": "沙姜焗鲍鱼仔"
+    },
+    {
+     "name": "茶香基围虾"
+    },
+    {
+     "name": "豉汁炒圣子皇"
+    },
+    {
+     "name": "生蚝"
+    },
+    {
+     "name": "白蚬"
+    },
+    {
+     "name": "水鱼"
+    },
+    {
+     "name": "东星斑"
+    },
+    {
+     "name": "红烧茄子饭"
+    },
+    {
+     "name": "凉瓜炒蛋饭"
+    },
+    {
+     "name": "麻婆豆腐饭"
+    },
+    {
+     "name": "辣炒外婆菜饭"
+    },
+    {
+     "name": "酸辣鸡杂饭"
+    },
+    {
+     "name": "剁椒蒸江团鱼饭"
+    },
+    {
+     "name": "葱油白切鸡饭"
+    },
+    {
+     "name": "凉瓜炒牛肉饭"
+    },
+    {
+     "name": "卤水拼盘饭"
+    }
+   ]
+  },
+  "G05": {
+   "language": "zh-Hans",
+   "photo": "red paper breakfast price list on a white wall, Simplified Chinese, notices and switches around it",
+   "source": {
+    "title": "File:SZ 深圳 Shenzhen 龍崗 Longgang 布沙路 Busha Road 大芬油畫村 Dafen Oil Painting Village 仟味腸粉 food shop menu night October 2023 R12S.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E5%B4%97_Longgang_%E5%B8%83%E6%B2%99%E8%B7%AF_Busha_Road_%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%95%AB%E6%9D%91_Dafen_Oil_Painting_Village_%E4%BB%9F%E5%91%B3%E8%85%B8%E7%B2%89_food_shop_menu_night_October_2023_R12S.jpg",
+    "author": "ZHUOOSANGMEI SKY BLUE",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2023-10-26 18:26:36"
+   },
+   "dishes": [
+    {
+     "name": "斋肠"
+    },
+    {
+     "name": "蛋肠"
+    },
+    {
+     "name": "肉肠"
+    },
+    {
+     "name": "火腿肠"
+    },
+    {
+     "name": "蛋肉肠"
+    },
+    {
+     "name": "双蛋肠"
+    },
+    {
+     "name": "双肉双蛋"
+    },
+    {
+     "name": "蒸米粉"
+    },
+    {
+     "name": "现磨豆浆",
+     "uncertain": true
+    },
+    {
+     "name": "双肉肠"
+    },
+    {
+     "name": "火腿蛋肠"
+    },
+    {
+     "name": "火腿肉肠"
+    },
+    {
+     "name": "双蛋肉肠"
+    }
+   ]
+  },
+  "G06": {
+   "language": "zh-Hant+en",
+   "photo": "printed afternoon-tea menu board in a frame, bilingual Traditional Chinese and English, two blacked-out items, glare, a person at the left edge",
+   "source": {
+    "title": "File:HK MK 旺角 Mongkok 山東街 Shan Tung Street Sweet Heart Garden Restaurant menu October 2025 N13P.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_MK_%E6%97%BA%E8%A7%92_Mongkok_%E5%B1%B1%E6%9D%B1%E8%A1%97_Shan_Tung_Street_Sweet_Heart_Garden_Restaurant_menu_October_2025_N13P.jpg",
+    "author": "FHSING MAgasdk",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2025-10-11 13:12:35"
+   },
+   "dishes": [
+    {
+     "name": "芝士焗吞拿魚火腿天使麵",
+     "alt": [
+      "Capellini with Bake Parmesan Cheese Tuna & Ham"
+     ]
+    },
+    {
+     "name": "京燒豬軟骨飯",
+     "alt": [
+      "Porcine Cartilage Rice"
+     ]
+    },
+    {
+     "name": "泰式豬頸肉煎蛋飯",
+     "alt": [
+      "Thai Style Porkneck & Egg with Rice"
+     ]
+    },
+    {
+     "name": "紅酒焗牛脷",
+     "alt": [
+      "Baked Ox Tongue in Red Wine"
+     ]
+    },
+    {
+     "name": "芝士焗西蘭花吞拿魚天使麵",
+     "alt": [
+      "Parmesan Cheese Baked Tuna & Broccoli with Capellini"
+     ]
+    },
+    {
+     "name": "芝士焗海鮮",
+     "alt": [
+      "Baked Seafood with Parmesan Cheese"
+     ]
+    },
+    {
+     "name": "芝士焗肉醬魚柳",
+     "alt": [
+      "Baked Fish Fillet & Bolognaise with Cheese"
+     ]
+    },
+    {
+     "name": "黑椒牛柳絲炒烏冬",
+     "alt": [
+      "Stir Fried Udon with Beef & Black Pepper"
+     ]
+    },
+    {
+     "name": "馬來炒貴刁",
+     "alt": [
+      "Stir Fried Malay Kwai Dew"
+     ]
+    },
+    {
+     "name": "蒜蓉蜆肉煙肉炒拉麵",
+     "alt": [
+      "Stir Fried Ramen with Bacon & Clam"
+     ]
+    },
+    {
+     "name": "黑椒牛扒",
+     "alt": [
+      "Grilled Beef with Black Pepper Sauce"
+     ]
+    },
+    {
+     "name": "鮮蝦雞粒炒飯",
+     "alt": [
+      "Shrimp & Chicken Cartilage Fried Rice"
+     ]
+    },
+    {
+     "name": "乾炒蝦醬牛河",
+     "alt": [
+      "Stir-fried Beef Rice Noodles with Shrimp Paste"
+     ]
+    },
+    {
+     "name": "炸豬扒湯",
+     "alt": [
+      "Fried Porkchop"
+     ]
+    },
+    {
+     "name": "醬燒豬軟骨",
+     "alt": [
+      "Teriyaki Grilled Porcine Cartilage"
+     ]
+    },
+    {
+     "name": "照燒雞扒",
+     "alt": [
+      "Fried Chicken Breast"
+     ]
+    },
+    {
+     "name": "洋蔥豬扒",
+     "alt": [
+      "Pork Chop in Onion Sauce"
+     ]
+    },
+    {
+     "name": "蒜蓉雞扒",
+     "alt": [
+      "Chicken with Garlic Sauce"
+     ]
+    },
+    {
+     "name": "咖喱牛腩飯",
+     "alt": [
+      "咖哩牛腩飯",
+      "Beef Brisket Curry with Rice"
+     ]
+    },
+    {
+     "name": "美國肥牛喇沙",
+     "alt": [
+      "Beef Laksa"
+     ]
+    },
+    {
+     "name": "海南雞",
+     "alt": [
+      "Hainanese Chicken"
+     ]
+    },
+    {
+     "name": "香茅雞中翼",
+     "alt": [
+      "Lemongrass Chicken Wings"
+     ]
+    },
+    {
+     "name": "吉列魚柳",
+     "alt": [
+      "Cutlet Fish Fillet"
+     ]
+    },
+    {
+     "name": "法式西多士",
+     "alt": [
+      "Deep Fried French Toast"
+     ]
+    },
+    {
+     "name": "雙拼三文治"
+    }
+   ]
+  },
+  "G07": {
+   "language": "ja",
+   "photo": "handwritten brush menu banner above a noodle shop counter, tilted, two staff members visible at the bottom (one face in profile)",
+   "source": {
+    "title": "File:お品がき (15532484222).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%81%8A%E5%93%81%E3%81%8C%E3%81%8D_(15532484222).jpg",
+    "author": "Manabu Itoh",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "date": "2014-10-11 13:53"
+   },
+   "dishes": [
+    {
+     "name": "せいろ"
+    },
+    {
+     "name": "田舎そば"
+    },
+    {
+     "name": "変りそば"
+    },
+    {
+     "name": "天せいろ"
+    },
+    {
+     "name": "野菜天せいろ"
+    },
+    {
+     "name": "三色天もり"
+    },
+    {
+     "name": "三色野菜天もり"
+    },
+    {
+     "name": "かけそば"
+    },
+    {
+     "name": "天ぷらそば"
+    },
+    {
+     "name": "野菜天そば"
+    },
+    {
+     "name": "もりうどん"
+    },
+    {
+     "name": "天もりうどん"
+    },
+    {
+     "name": "かけうどん"
+    },
+    {
+     "name": "天ぷらうどん"
+    },
+    {
+     "name": "野菜天もりうどん"
+    },
+    {
+     "name": "野菜天うどん"
+    },
+    {
+     "name": "野菜天ぷら",
+     "uncertain": true
+    },
+    {
+     "name": "そばがき",
+     "uncertain": true
+    },
+    {
+     "name": "焼みそ",
+     "uncertain": true
+    }
+   ]
+  },
+  "G08": {
+   "language": "ja",
+   "photo": "handwritten marker lunch menu sheet in a plastic sleeve held in a hand (fingers at left edge), prices in orange",
+   "source": {
+    "title": "File:JP 日本 Japan 沖繩 OKINAWA 那霸市 388-6 Naha 安里 Asato 魚屋直營食堂 Fisher Restaurant Febuary 2026 N13p 06.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E6%B2%96%E7%B9%A9_OKINAWA_%E9%82%A3%E9%9C%B8%E5%B8%82_388-6_Naha_%E5%AE%89%E9%87%8C_Asato_%E9%AD%9A%E5%B1%8B%E7%9B%B4%E7%87%9F%E9%A3%9F%E5%A0%82_Fisher_Restaurant_Febuary_2026_N13p_06.jpg",
+    "author": "NORTLAUKAU 26088 JP",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2026-02-07 12:06:32"
+   },
+   "dishes": [
+    {
+     "name": "クレーミーバイ"
+    },
+    {
+     "name": "チューマチ",
+     "uncertain": true
+    },
+    {
+     "name": "ハル・タマン"
+    },
+    {
+     "name": "海鮮とろろ丼"
+    },
+    {
+     "name": "イカスミ汁定食"
+    },
+    {
+     "name": "魚汁定食"
+    },
+    {
+     "name": "トロホッケ定食"
+    },
+    {
+     "name": "魚脂身タルタル南蛮定食",
+     "uncertain": true
+    },
+    {
+     "name": "マカジキ刺身"
+    },
+    {
+     "name": "アカマチ刺身"
+    },
+    {
+     "name": "島ダコ刺身"
+    },
+    {
+     "name": "ツブ貝のうま煮"
+    },
+    {
+     "name": "チャンジャ"
+    },
+    {
+     "name": "タコウニ"
+    },
+    {
+     "name": "イカスミ汁"
+    },
+    {
+     "name": "白子ぽんず"
+    },
+    {
+     "name": "キハダマグロ握り"
+    },
+    {
+     "name": "アカマチ握り"
+    },
+    {
+     "name": "マクブ握り"
+    },
+    {
+     "name": "中とろ握り"
+    },
+    {
+     "name": "島ダコ握り"
+    },
+    {
+     "name": "コハダ巻き",
+     "uncertain": true
+    },
+    {
+     "name": "穴子1本握り"
+    }
+   ]
+  },
+  "G09": {
+   "language": "fr",
+   "photo": "printed folding menu held in a hand, French, three panels (waffles, tartines, salads, brunch, pancakes, desserts, ice cream, drinks); same seven names repeat in three sections",
+   "source": {
+    "title": "File:Menu of Ginette, Rouen 2025-03-22.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_Ginette,_Rouen_2025-03-22.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2025-03-22 13:43:34"
+   },
+   "dishes": [
+    {
+     "name": "Giulia",
+     "alt": [
+      "Gaufre Giulia"
+     ]
+    },
+    {
+     "name": "Ginette",
+     "alt": [
+      "Gaufre Ginette"
+     ]
+    },
+    {
+     "name": "Maya",
+     "alt": [
+      "Gaufre Maya"
+     ]
+    },
+    {
+     "name": "Pablito",
+     "alt": [
+      "Gaufre Pablito"
+     ]
+    },
+    {
+     "name": "René",
+     "alt": [
+      "Gaufre René"
+     ]
+    },
+    {
+     "name": "Brigitte",
+     "alt": [
+      "Gaufre Brigitte"
+     ]
+    },
+    {
+     "name": "Freya",
+     "alt": [
+      "Gaufre Freya"
+     ]
+    },
+    {
+     "name": "Giulia",
+     "alt": [
+      "Tartine Giulia"
+     ]
+    },
+    {
+     "name": "Ginette",
+     "alt": [
+      "Tartine Ginette"
+     ]
+    },
+    {
+     "name": "Maya",
+     "alt": [
+      "Tartine Maya"
+     ]
+    },
+    {
+     "name": "Pablito",
+     "alt": [
+      "Tartine Pablito"
+     ]
+    },
+    {
+     "name": "René",
+     "alt": [
+      "Tartine René"
+     ]
+    },
+    {
+     "name": "Brigitte",
+     "alt": [
+      "Tartine Brigitte"
+     ]
+    },
+    {
+     "name": "Freya",
+     "alt": [
+      "Tartine Freya"
+     ]
+    },
+    {
+     "name": "Giulia",
+     "alt": [
+      "Salade Giulia"
+     ]
+    },
+    {
+     "name": "Ginette",
+     "alt": [
+      "Salade Ginette"
+     ]
+    },
+    {
+     "name": "Maya",
+     "alt": [
+      "Salade Maya"
+     ]
+    },
+    {
+     "name": "René",
+     "alt": [
+      "Salade René"
+     ]
+    },
+    {
+     "name": "Brigitte",
+     "alt": [
+      "Salade Brigitte"
+     ]
+    },
+    {
+     "name": "Freya",
+     "alt": [
+      "Salade Freya"
+     ]
+    },
+    {
+     "name": "Au sirop d'érable",
+     "alt": [
+      "Pancakes au sirop d'érable"
+     ]
+    },
+    {
+     "name": "Banane Nutella"
+    },
+    {
+     "name": "Choco chock"
+    },
+    {
+     "name": "Fruits rouges"
+    },
+    {
+     "name": "Bol de fruits"
+    },
+    {
+     "name": "Brioche Perdue"
+    },
+    {
+     "name": "Milkshake"
+    }
+   ]
+  },
+  "G10": {
+   "language": "es",
+   "photo": "chalkboard menu of the day, pink and white chalk on black, orange wall, a yellow sheet partly visible at the right",
+   "source": {
+    "title": "File:Menú del día con doña Marta.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Men%C3%BA_del_d%C3%ADa_con_do%C3%B1a_Marta.jpg",
+    "author": "Isaacvp",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "Taken on 12 February 2016 13:4"
+   },
+   "dishes": [
+    {
+     "name": "Arroz rojo"
+    },
+    {
+     "name": "Sopa de tornillo"
+    },
+    {
+     "name": "Chiles chipotle rellenos de atún y queso"
+    },
+    {
+     "name": "Pechugas rellenas de champiñón y manchego"
+    },
+    {
+     "name": "Enchiladas rojas y verdes"
+    }
+   ]
+  },
+  "G11": {
+   "language": "es",
+   "photo": "small chalkboard menu on a stand photographed at a steep diagonal angle, pastel chalk, a wine bucket in front, a copyright caption at the bottom",
+   "source": {
+    "title": "File:«Menú» - Restaurante-Bar «Lalola» de Casas Ibáñez - panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%C2%ABMen%C3%BA%C2%BB_-_Restaurante-Bar_%C2%ABLalola%C2%BB_de_Casas_Ib%C3%A1%C3%B1ez_-_panoramio.jpg",
+    "author": "DnTrotaMundos ☮",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "date": "Taken on 21 February 2012"
+   },
+   "dishes": [
+    {
+     "name": "Arroz caldoso verdura"
+    },
+    {
+     "name": "Tallarín boloñesa"
+    },
+    {
+     "name": "Ensalada gulas"
+    },
+    {
+     "name": "Ensalada atún"
+    },
+    {
+     "name": "Ensalada fresas queso",
+     "uncertain": true
+    },
+    {
+     "name": "Revuelto jamón"
+    },
+    {
+     "name": "Bacalao patata",
+     "uncertain": true
+    },
+    {
+     "name": "Solomillo pimienta negro"
+    },
+    {
+     "name": "Entrecot ternera"
+    },
+    {
+     "name": "Muslo pollo"
+    }
+   ]
+  },
+  "G12": {
+   "language": "ja",
+   "photo": "handwritten whiteboard of daily specials in a bar kitchen, black and red marker, a person head in the foreground and other menu sheets at both edges",
+   "source": {
+    "title": "File:Izakaya menu (55081191655).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Izakaya_menu_(55081191655).jpg",
+    "author": "Ryohei Noda from Tokyo, Japan",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "date": "2026-02-05 20:03"
+   },
+   "dishes": [
+    {
+     "name": "白子ポン酢"
+    },
+    {
+     "name": "あん肝ポン酢"
+    },
+    {
+     "name": "生ガキポン酢"
+    },
+    {
+     "name": "なまこみぞれ酢"
+    },
+    {
+     "name": "白子はるまき"
+    },
+    {
+     "name": "白子の天ぷら"
+    },
+    {
+     "name": "白子昆布焼"
+    },
+    {
+     "name": "目光の唐揚げ"
+    },
+    {
+     "name": "揚げ出汁豆腐"
+    },
+    {
+     "name": "ニ丁貝の塩蒸",
+     "alt": [
+      "二丁貝の塩蒸"
+     ]
+    },
+    {
+     "name": "れんこんまんじゅう"
+    },
+    {
+     "name": "キンメダイ"
+    },
+    {
+     "name": "カサゴ"
+    },
+    {
+     "name": "寒ブリ"
+    },
+    {
+     "name": "アジ"
+    },
+    {
+     "name": "メジナ"
+    },
+    {
+     "name": "スズキ"
+    },
+    {
+     "name": "本日のおまかせお刺身盛り合せ"
+    },
+    {
+     "name": "自家製浅漬"
+    },
+    {
+     "name": "小松菜ピリ辛浅漬"
+    },
+    {
+     "name": "春菊と菊菜のあん肝和え"
+    },
+    {
+     "name": "カキと青菜の松前漬"
+    },
+    {
+     "name": "ホタルイカと青菜の生姜和え"
+    },
+    {
+     "name": "うるいとじゃこのラー油和え"
+    },
+    {
+     "name": "マグロカツ"
+    },
+    {
+     "name": "揚げれんこん、ズワイガニ餡",
+     "uncertain": true
+    },
+    {
+     "name": "鶏ひき肉あん卵味噌焼",
+     "uncertain": true
+    },
+    {
+     "name": "サンノジ唐揚げ",
+     "uncertain": true
+    },
+    {
+     "name": "芋の餡",
+     "uncertain": true
+    },
+    {
+     "name": "天然本マグロ中トロ刺身",
+     "uncertain": true
+    },
+    {
+     "name": "本マグロの赤身刺身",
+     "uncertain": true
+    }
+   ]
+  }
+ }
+}

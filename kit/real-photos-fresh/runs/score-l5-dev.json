@@ -1,0 +1,156 @@
+{
+ "l5": {
+  "set": "dev",
+  "tot": {
+   "total": 251,
+   "strict": 192,
+   "tolerant": 203
+  },
+  "rowsAll": 312,
+  "rowsMatched": 224,
+  "rates": [
+   {
+    "id": "R01",
+    "total": 3,
+    "strict": 3,
+    "tolerant": 3,
+    "legacy": 3
+   },
+   {
+    "id": "R02",
+    "total": 14,
+    "strict": 8,
+    "tolerant": 12,
+    "legacy": 12
+   },
+   {
+    "id": "R03",
+    "total": 12,
+    "strict": 9,
+    "tolerant": 12,
+    "legacy": 12
+   },
+   {
+    "id": "R04",
+    "total": 9,
+    "strict": 2,
+    "tolerant": 5,
+    "legacy": 6
+   },
+   {
+    "id": "R05",
+    "total": 4,
+    "strict": 4,
+    "tolerant": 4,
+    "legacy": 4
+   },
+   {
+    "id": "R06",
+    "total": 29,
+    "strict": 25,
+    "tolerant": 25,
+    "legacy": 28
+   },
+   {
+    "id": "R07",
+    "total": 21,
+    "strict": 20,
+    "tolerant": 20,
+    "legacy": 20
+   },
+   {
+    "id": "R08",
+    "total": 14,
+    "strict": 14,
+    "tolerant": 14,
+    "legacy": 14
+   },
+   {
+    "id": "R09",
+    "total": 4,
+    "strict": 3,
+    "tolerant": 3,
+    "legacy": 4
+   },
+   {
+    "id": "R10",
+    "total": 31,
+    "strict": 30,
+    "tolerant": 30,
+    "legacy": 30
+   },
+   {
+    "id": "R11",
+    "total": 45,
+    "strict": 27,
+    "tolerant": 27,
+    "legacy": 35
+   },
+   {
+    "id": "R12",
+    "total": 22,
+    "strict": 22,
+    "tolerant": 22,
+    "legacy": 22
+   },
+   {
+    "id": "R13",
+    "total": 9,
+    "strict": 7,
+    "tolerant": 8,
+    "legacy": 9
+   },
+   {
+    "id": "R14",
+    "total": 34,
+    "strict": 18,
+    "tolerant": 18,
+    "legacy": 19
+   }
+  ],
+  "perLang": {
+   "fr": {
+    "total": 83,
+    "strict": 49,
+    "tolerant": 59
+   },
+   "es": {
+    "total": 33,
+    "strict": 29,
+    "tolerant": 29
+   },
+   "en": {
+    "total": 39,
+    "strict": 37,
+    "tolerant": 37
+   },
+   "zh": {
+    "total": 74,
+    "strict": 55,
+    "tolerant": 56
+   },
+   "it": {
+    "total": 22,
+    "strict": 22,
+    "tolerant": 22
+   }
+  },
+  "rowsRead": {
+   "R01": 4,
+   "R02": 14,
+   "R03": 14,
+   "R04": 9,
+   "R05": 8,
+   "R06": 31,
+   "R07": 49,
+   "R08": 25,
+   "R09": 7,
+   "R10": 37,
+   "R11": 42,
+   "R12": 26,
+   "R13": 10,
+   "R14": 36
+  },
+  "secPerPhoto": 4.551357142857143
+ }
+}

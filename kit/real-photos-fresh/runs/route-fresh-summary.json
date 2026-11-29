@@ -1,0 +1,98 @@
+{
+ "k": 9.5,
+ "rows": [
+  {
+   "id": "F01",
+   "escalated": false,
+   "flash_done": false,
+   "cost": 0.0024659,
+   "ms": 5092
+  },
+  {
+   "id": "F02",
+   "escalated": true,
+   "flash_done": false,
+   "cost": 0.0022393,
+   "ms": 4073
+  },
+  {
+   "id": "F03",
+   "escalated": false,
+   "flash_done": false,
+   "cost": 0.0054781000000000005,
+   "ms": 7215
+  },
+  {
+   "id": "F04",
+   "escalated": false,
+   "flash_done": false,
+   "cost": 0.0016623,
+   "ms": 3884
+  },
+  {
+   "id": "F05",
+   "escalated": false,
+   "flash_done": false,
+   "cost": 0.0020423,
+   "ms": 4447
+  },
+  {
+   "id": "F06",
+   "escalated": true,
+   "flash_done": false,
+   "cost": 0.0049602,
+   "ms": 5084
+  },
+  {
+   "id": "F07",
+   "escalated": false,
+   "flash_done": false,
+   "cost": 0.0030249,
+   "ms": 5122
+  },
+  {
+   "id": "F08",
+   "escalated": false,
+   "flash_done": false,
+   "cost": 0.0019922,
+   "ms": 4596
+  },
+  {
+   "id": "F09",
+   "escalated": true,
+   "flash_done": false,
+   "cost": 0.0025134000000000003,
+   "ms": 3997
+  },
+  {
+   "id": "F10",
+   "escalated": false,
+   "flash_done": false,
+   "cost": 0.0062231000000000005,
+   "ms": 7224
+  },
+  {
+   "id": "F11",
+   "escalated": false,
+   "flash_done": false,
+   "cost": 0.0145395,
+   "ms": 12611
+  },
+  {
+   "id": "F12",
+   "escalated": true,
+   "flash_done": false,
+   "cost": 0.0018331999999999999,
+   "ms": 3487
+  }
+ ],
+ "flash_calls": 0,
+ "escalated": [
+  "F02",
+  "F06",
+  "F09",
+  "F12"
+ ],
+ "avg_cost": 0.004081199999999999,
+ "avg_s": 5.569333333333333
+}

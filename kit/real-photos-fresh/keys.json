@@ -1,0 +1,1321 @@
+{
+ "format": "real-photo-keys-v1",
+ "note": "Dish names read by a person from the photo (certain dishes only; drinks left out; for very dense boards only the lines that could be read without doubt). No allergen facts. uncertain=true: partly hidden, cut off or hard to read; counted separately.",
+ "menus": {
+  "F01": {
+   "language": "ja",
+   "photo": "printed sushi order slip held on a table, Japanese, two columns, with a tilt and a shadow behind",
+   "source": {
+    "title": "File:JP 日本 Japan 沖繩 OKINAWA 那霸 Naha 魚屋海鮮 Izakaya 居酒屋食堂 Japanese seafood restaurant menu February 2026 N13P 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E6%B2%96%E7%B9%A9_OKINAWA_%E9%82%A3%E9%9C%B8_Naha_%E9%AD%9A%E5%B1%8B%E6%B5%B7%E9%AE%AE_Izakaya_%E5%B1%85%E9%85%92%E5%B1%8B%E9%A3%9F%E5%A0%82_Japanese_seafood_restaurant_menu_February_2026_N13P_01.jpg",
+    "author": "NORTLAUKAU 26088 JP",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2026-02-05 11:40:29",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "まぐろ"
+    },
+    {
+     "name": "玉子"
+    },
+    {
+     "name": "いか"
+    },
+    {
+     "name": "サーモン"
+    },
+    {
+     "name": "たこ"
+    },
+    {
+     "name": "蒸しエビ"
+    },
+    {
+     "name": "赤エビ"
+    },
+    {
+     "name": "アジ"
+    },
+    {
+     "name": "カンパチ"
+    },
+    {
+     "name": "アナゴ"
+    },
+    {
+     "name": "うなぎ"
+    },
+    {
+     "name": "イクラ"
+    },
+    {
+     "name": "ホタテ"
+    },
+    {
+     "name": "つぶ貝"
+    },
+    {
+     "name": "ウニ"
+    },
+    {
+     "name": "本鮪 赤身"
+    },
+    {
+     "name": "本鮪 中トロ"
+    },
+    {
+     "name": "本鮪 大トロ"
+    },
+    {
+     "name": "鉄火巻"
+    },
+    {
+     "name": "かっぱ巻"
+    },
+    {
+     "name": "山ごぼう巻"
+    },
+    {
+     "name": "梅しそ巻"
+    },
+    {
+     "name": "納豆巻"
+    },
+    {
+     "name": "かんぴょう巻"
+    },
+    {
+     "name": "お新香巻"
+    },
+    {
+     "name": "トロタク巻"
+    },
+    {
+     "name": "ネギトロ巻"
+    },
+    {
+     "name": "太巻き"
+    }
+   ]
+  },
+  "F02": {
+   "language": "en",
+   "photo": "printed A4 menu held in a hand (fingers visible at the left edge), English with Japanese dish names, light glare",
+   "source": {
+    "title": "File:Menu of Kusaki (1).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_Kusaki_(1).jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2023-06-01 19:05:47",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Edamame"
+    },
+    {
+     "name": "Wasabi Peas"
+    },
+    {
+     "name": "Miso Soup"
+    },
+    {
+     "name": "Chilli Rice Crackers"
+    },
+    {
+     "name": "Bento Box"
+    },
+    {
+     "name": "Kiro Curry"
+    },
+    {
+     "name": "Momoiro Curry"
+    },
+    {
+     "name": "Suika Suteki"
+    },
+    {
+     "name": "Aubergine Dengaku"
+    },
+    {
+     "name": "Dashi Tofu"
+    },
+    {
+     "name": "Karifurawa Teriyaki"
+    },
+    {
+     "name": "Pakuchoi"
+    },
+    {
+     "name": "Bang Bang Tenderstem"
+    },
+    {
+     "name": "Gyoza"
+    },
+    {
+     "name": "Tempura"
+    },
+    {
+     "name": "Karaage Oyster Mushroom"
+    },
+    {
+     "name": "Uramaki"
+    },
+    {
+     "name": "Kusaki Nigiri"
+    },
+    {
+     "name": "Makizushi"
+    },
+    {
+     "name": "Inari Sushi"
+    },
+    {
+     "name": "Sharing Platter"
+    }
+   ]
+  },
+  "F03": {
+   "language": "zh-Hans",
+   "photo": "printed red paper price list pinned on a wall, Simplified Chinese, two dense columns of about 58 dishes, slightly tilted",
+   "source": {
+    "title": "File:SZ 深圳 Shenzhen 光明新區 Guangming 松白路 Songbai Road restaurant menu October 2024 R12S 06.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E6%96%B0%E5%8D%80_Guangming_%E6%9D%BE%E7%99%BD%E8%B7%AF_Songbai_Road_restaurant_menu_October_2024_R12S_06.jpg",
+    "author": "LemAIEOPLLY 223 Liuam",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2024-10-14 13:25:57",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "外婆菜蛋炒饭"
+    },
+    {
+     "name": "手撕包菜"
+    },
+    {
+     "name": "油麦菜"
+    },
+    {
+     "name": "酸辣白菜"
+    },
+    {
+     "name": "酸辣土豆丝"
+    },
+    {
+     "name": "土豆丝炒肉"
+    },
+    {
+     "name": "麻婆豆腐"
+    },
+    {
+     "name": "番茄炒蛋"
+    },
+    {
+     "name": "韭菜炒蛋"
+    },
+    {
+     "name": "丝瓜炒蛋"
+    },
+    {
+     "name": "苦瓜炒蛋"
+    },
+    {
+     "name": "白萝卜丝炒肉"
+    },
+    {
+     "name": "酸豆角炒肉"
+    },
+    {
+     "name": "攸县香干炒肉"
+    },
+    {
+     "name": "四季豆肉沫"
+    },
+    {
+     "name": "土豆片炒肉"
+    },
+    {
+     "name": "苦瓜炒肉"
+    },
+    {
+     "name": "腐竹炒肉"
+    },
+    {
+     "name": "烟笋炒肉"
+    },
+    {
+     "name": "酸菜小笋"
+    },
+    {
+     "name": "蒜台炒肉"
+    },
+    {
+     "name": "莴笋炒肉"
+    },
+    {
+     "name": "花菜炒肉"
+    },
+    {
+     "name": "西兰花炒肉"
+    },
+    {
+     "name": "毛豆炒肉"
+    },
+    {
+     "name": "酸菜小笋炒肉"
+    },
+    {
+     "name": "茄子肉沫"
+    },
+    {
+     "name": "茄子豆角"
+    },
+    {
+     "name": "老干妈荷包蛋"
+    },
+    {
+     "name": "农家小炒肉"
+    },
+    {
+     "name": "干豆角炒肉"
+    },
+    {
+     "name": "青椒河虾"
+    },
+    {
+     "name": "韭菜河虾"
+    },
+    {
+     "name": "油豆腐拆骨肉"
+    },
+    {
+     "name": "青椒拆骨肉"
+    },
+    {
+     "name": "酸辣鸡杂"
+    },
+    {
+     "name": "四季豆回锅肉"
+    },
+    {
+     "name": "青椒回锅肉"
+    },
+    {
+     "name": "土豆回锅肉"
+    },
+    {
+     "name": "香干回锅肉"
+    },
+    {
+     "name": "蒜台回锅肉"
+    },
+    {
+     "name": "口味鸡"
+    },
+    {
+     "name": "辣子鸡"
+    },
+    {
+     "name": "香干炒腊肉"
+    },
+    {
+     "name": "莴笋炒腊肉"
+    },
+    {
+     "name": "烟笋炒腊肉"
+    },
+    {
+     "name": "酸菜小笋炒腊肉"
+    },
+    {
+     "name": "干豆角腊肉"
+    },
+    {
+     "name": "四季豆炒腊肉"
+    },
+    {
+     "name": "青椒腊肉"
+    },
+    {
+     "name": "农家一碗香"
+    },
+    {
+     "name": "红烧鱼块"
+    },
+    {
+     "name": "拆骨肉荷包蛋"
+    },
+    {
+     "name": "腐竹红烧肉"
+    },
+    {
+     "name": "油豆腐红烧肉"
+    },
+    {
+     "name": "土豆红烧肉"
+    },
+    {
+     "name": "紫苏片蛙"
+    }
+   ]
+  },
+  "F04": {
+   "language": "es",
+   "photo": "one wall chalkboard, handwritten Spanish with abbreviations (psdo, c/), photographed at an angle with flash",
+   "source": {
+    "title": "File:Menu Levaggi 09052010.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_Levaggi_09052010.jpg",
+    "author": "Dtarazona",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2010-05-09",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Gnocchi"
+    },
+    {
+     "name": "Jamón c/espárragos"
+    },
+    {
+     "name": "Causa rellena con langostinos"
+    },
+    {
+     "name": "Tacu Tacu + lomo saltado"
+    },
+    {
+     "name": "Raviolis c/salsa de nueces y asado"
+    },
+    {
+     "name": "Strudel de manzana o piña"
+    },
+    {
+     "name": "Relámpagos"
+    },
+    {
+     "name": "Piononos"
+    },
+    {
+     "name": "Conitos de manjar"
+    },
+    {
+     "name": "Ceviche de pescado",
+     "uncertain": true
+    },
+    {
+     "name": "Tiradito de pescado",
+     "uncertain": true
+    },
+    {
+     "name": "Pescado a la menier",
+     "uncertain": true
+    },
+    {
+     "name": "Fettuccini + pechuga en salsa de champiñones",
+     "uncertain": true
+    }
+   ]
+  },
+  "F05": {
+   "language": "it",
+   "photo": "laminated A4 printed menu clipped on a wooden post, Italian with German headings, sun and shadows",
+   "source": {
+    "title": "File:Menù Ristorante Froda Gerra Verzasca.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Men%C3%B9_Ristorante_Froda_Gerra_Verzasca.jpg",
+    "author": "Astrometallico",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2025-10-10 12:25:47",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Insalata verde"
+    },
+    {
+     "name": "Insalata mista"
+    },
+    {
+     "name": "Insalata caprese"
+    },
+    {
+     "name": "Pomodoro e cipolle"
+    },
+    {
+     "name": "Affettato misto"
+    },
+    {
+     "name": "Bruschetta al pomodoro"
+    },
+    {
+     "name": "Formaggio della Valle"
+    },
+    {
+     "name": "Spaghetti al pomodoro"
+    },
+    {
+     "name": "Spaghetti alla carbonara"
+    },
+    {
+     "name": "Spaghetti aglio, olio e peperoncino"
+    },
+    {
+     "name": "Penne Amatriciana"
+    },
+    {
+     "name": "Gnocchi gorgonzola, pere e noci"
+    },
+    {
+     "name": "Lasagne fatte in casa"
+    },
+    {
+     "name": "Brasato di manzo con polenta"
+    },
+    {
+     "name": "Filetto di manzo con contorno"
+    },
+    {
+     "name": "Impanata alla milanese con patate fritte"
+    },
+    {
+     "name": "Cordon bleu di maiale con patate fritte"
+    },
+    {
+     "name": "Dessert della casa",
+     "uncertain": true
+    }
+   ]
+  },
+  "F06": {
+   "language": "es",
+   "photo": "printed restaurant menu book photographed at a steep angle, Spanish with long descriptions, left and right pages cut off",
+   "source": {
+    "title": "File:Menú de un Restaurante Panamá, Mazatlán, 28 de junio de 2023.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Men%C3%BA_de_un_Restaurante_Panam%C3%A1,_Mazatl%C3%A1n,_28_de_junio_de_2023.jpg",
+    "author": "El Nuevo Doge",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2023-06-28 16:05:25",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Hamburguesa Brava"
+    },
+    {
+     "name": "Hamburguesa Especial"
+    },
+    {
+     "name": "Crunchy Lover Burger"
+    },
+    {
+     "name": "Dobladita de pollo poblana"
+    },
+    {
+     "name": "Pechuga Crispy"
+    },
+    {
+     "name": "Pechuga Victoria"
+    },
+    {
+     "name": "Pechuga Texana"
+    },
+    {
+     "name": "Pechuguitas al brasero"
+    },
+    {
+     "name": "Pechuga Cordon Blue"
+    },
+    {
+     "name": "Fettuccine Alfredo"
+    },
+    {
+     "name": "Volcán de pierna al carbón"
+    },
+    {
+     "name": "Papa loca de top sirloin"
+    },
+    {
+     "name": "Pellizcada sinaloense"
+    },
+    {
+     "name": "Tacos encostrados de top sirloin"
+    },
+    {
+     "name": "Súper trío Panamá"
+    },
+    {
+     "name": "Carne asada al carbón estilo Habal"
+    },
+    {
+     "name": "Bistec ranchero"
+    },
+    {
+     "name": "Hígado encebollado o ranchero"
+    },
+    {
+     "name": "Machaca de res"
+    },
+    {
+     "name": "Arrachera a la panameña"
+    },
+    {
+     "name": "Bistec capitán ranchero con camarones"
+    },
+    {
+     "name": "Chilacas Paisano de camarón y top sirloin"
+    },
+    {
+     "name": "Al son de la tambora"
+    },
+    {
+     "name": "Carne en su jugo"
+    },
+    {
+     "name": "Ensalada Griega"
+    },
+    {
+     "name": "Consomé oriental mixto",
+     "uncertain": true
+    },
+    {
+     "name": "Steak de pollo a las brasas",
+     "uncertain": true
+    },
+    {
+     "name": "Tacos de hongos al ajillo",
+     "uncertain": true
+    },
+    {
+     "name": "Pochole Panamá",
+     "uncertain": true
+    },
+    {
+     "name": "Asado a la plaza de res o pollo",
+     "uncertain": true
+    },
+    {
+     "name": "Enchiladas mexicanas, suizas o verdes",
+     "uncertain": true
+    },
+    {
+     "name": "Tostadas de res, pollo o pierna",
+     "uncertain": true
+    },
+    {
+     "name": "Tacos dorados",
+     "uncertain": true
+    },
+    {
+     "name": "Sopes de res, de pollo o de asado",
+     "uncertain": true
+    },
+    {
+     "name": "Chilaquiles rojos, suizos o verdes",
+     "uncertain": true
+    },
+    {
+     "name": "Chilaquiles oaxaqueños",
+     "uncertain": true
+    }
+   ]
+  },
+  "F07": {
+   "language": "en",
+   "photo": "printed A4 menu in a plastic sleeve held by a hand (fingers and thumb visible), two columns",
+   "source": {
+    "title": "File:Menu of Cafe Coho, Queens Road, Brighton (breakfast & brunch) 2024-03-06.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_Cafe_Coho,_Queens_Road,_Brighton_(breakfast_%26_brunch)_2024-03-06.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2024-03-06 14:21:23",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Eggs on Toast"
+    },
+    {
+     "name": "Smoked Salmon & Eggs"
+    },
+    {
+     "name": "Arabian Buttered Eggs"
+    },
+    {
+     "name": "Houmous & Avo Smash"
+    },
+    {
+     "name": "Smoked Salmon & Avo Smash"
+    },
+    {
+     "name": "Turkish Eggs"
+    },
+    {
+     "name": "Coho Hash"
+    },
+    {
+     "name": "Coho Breakfast"
+    },
+    {
+     "name": "Hearty Garden Plate"
+    },
+    {
+     "name": "Pancakes"
+    },
+    {
+     "name": "Eggs Benedict"
+    },
+    {
+     "name": "Benedict"
+    },
+    {
+     "name": "Royal"
+    },
+    {
+     "name": "Harissa"
+    },
+    {
+     "name": "Florentine"
+    },
+    {
+     "name": "Breakfast Rolls"
+    },
+    {
+     "name": "Veggie Roll"
+    },
+    {
+     "name": "Nutty Granola"
+    }
+   ]
+  },
+  "F08": {
+   "language": "zh-Hant+en",
+   "photo": "two paper notices behind a shop window with reflections; opening hours above, a bilingual Traditional Chinese and English bakery price list below",
+   "source": {
+    "title": "File:HK WC 灣仔 Wan Chai 春園街 Spring Garden Lane Kam Fung Cafe restaurant menu March 2024 R12S 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_WC_%E7%81%A3%E4%BB%94_Wan_Chai_%E6%98%A5%E5%9C%92%E8%A1%97_Spring_Garden_Lane_Kam_Fung_Cafe_restaurant_menu_March_2024_R12S_01.jpg",
+    "author": "BIANKINGTON Lams",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2024-03-18 17:30:48",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Chicken Pie",
+     "alt": "雞批"
+    },
+    {
+     "name": "Sausage Bun",
+     "alt": "腸仔包"
+    },
+    {
+     "name": "Ham & Egg Bun",
+     "alt": "腿蛋包"
+    },
+    {
+     "name": "Pineapple Bun with Butter",
+     "alt": "鮮油菠羅"
+    },
+    {
+     "name": "Sweet Bun with Butter",
+     "alt": "鮮油甜餐包"
+    },
+    {
+     "name": "Egg Tart",
+     "alt": "蛋撻"
+    },
+    {
+     "name": "Muffin",
+     "alt": "合桃杯"
+    },
+    {
+     "name": "Walnut slice",
+     "alt": "合桃片"
+    },
+    {
+     "name": "Raisin slice",
+     "alt": "提子片"
+    },
+    {
+     "name": "Swiss roll",
+     "alt": "卷蛋"
+    },
+    {
+     "name": "Coconut tart",
+     "alt": "椰撻"
+    },
+    {
+     "name": "Cup-cake",
+     "alt": "紙包蛋糕"
+    },
+    {
+     "name": "Pineapple Bun",
+     "alt": "菠羅包"
+    },
+    {
+     "name": "Sweet Bun",
+     "alt": "甜餐包"
+    },
+    {
+     "name": "Coconut Bun",
+     "alt": "雞尾包"
+    },
+    {
+     "name": "Raisin Bun",
+     "alt": "提子包"
+    }
+   ]
+  },
+  "F09": {
+   "language": "en+ja",
+   "photo": "two printed pages in a plastic folder, English with Japanese lines, strong glare on the right page",
+   "source": {
+    "title": "File:Menu (lunch sets and sushi sets) - Memo Walls Japanese Cuisine.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_(lunch_sets_and_sushi_sets)_-_Memo_Walls_Japanese_Cuisine.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2023-05-05 12:17:29",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Daily Set Lunch"
+    },
+    {
+     "name": "Chef Special Sushi Platter"
+    },
+    {
+     "name": "Seafood Sashimi Rice Bowl"
+    },
+    {
+     "name": "Unagi Don"
+    },
+    {
+     "name": "Katsu Curry Chicken Breast Rice Bowl"
+    },
+    {
+     "name": "Teriyaki Rice Bowl"
+    },
+    {
+     "name": "Omakase"
+    },
+    {
+     "name": "Chef Special Sushi Set"
+    },
+    {
+     "name": "Sushi Meal Set"
+    },
+    {
+     "name": "Unagi Sushi Set"
+    },
+    {
+     "name": "Maki Set"
+    },
+    {
+     "name": "Assorted Prawn Sushi Set"
+    },
+    {
+     "name": "Assorted Salmon Sushi Set"
+    },
+    {
+     "name": "Nigiri Platter"
+    },
+    {
+     "name": "Kids' Meal"
+    },
+    {
+     "name": "Salmon Sashimi Nigiri"
+    },
+    {
+     "name": "Amaebi Sashimi Nigiri"
+    },
+    {
+     "name": "New York Cheese Cake"
+    },
+    {
+     "name": "Dorayaki"
+    },
+    {
+     "name": "Ice Cream Mochi"
+    },
+    {
+     "name": "Mixed Fish Platter",
+     "uncertain": true
+    },
+    {
+     "name": "Macarons",
+     "uncertain": true
+    }
+   ]
+  },
+  "F10": {
+   "language": "fr",
+   "photo": "four black letter-board menus above a counter, white and yellow letters, plants hanging in front, photo from below",
+   "source": {
+    "title": "File:Menu of First Liberty 2025-03-22.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_First_Liberty_2025-03-22.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2025-03-22 08:47:47",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Mississippi"
+    },
+    {
+     "name": "Nevada"
+    },
+    {
+     "name": "Hudson"
+    },
+    {
+     "name": "Végétarien"
+    },
+    {
+     "name": "3 Fromage"
+    },
+    {
+     "name": "Chèvre"
+    },
+    {
+     "name": "Cheddar"
+    },
+    {
+     "name": "Chicken Cheddar"
+    },
+    {
+     "name": "Le Thon"
+    },
+    {
+     "name": "Hot Dog Classic"
+    },
+    {
+     "name": "Hot Dog Authentique"
+    },
+    {
+     "name": "Hot Dog Gratiné"
+    },
+    {
+     "name": "Menu Salade"
+    },
+    {
+     "name": "Galette jambon, emmental, crème, oeuf"
+    },
+    {
+     "name": "Galette saumon, emmental, crème"
+    },
+    {
+     "name": "Croque jambon, emmental, champignons, béchamel"
+    },
+    {
+     "name": "Galette poulet, emmental, crème, champignon",
+     "uncertain": true
+    },
+    {
+     "name": "Galette jambon sec, chèvre, miel, noix, crème",
+     "uncertain": true
+    },
+    {
+     "name": "Galette 3 fromages, emmental, crème, chèvre, cheddar",
+     "uncertain": true
+    },
+    {
+     "name": "Galette pomme de terre",
+     "uncertain": true
+    },
+    {
+     "name": "Croque poulet, emmental, champignons, béchamel",
+     "uncertain": true
+    },
+    {
+     "name": "Croque lardon, pomme de terre, fromage de Savoie, béchamel",
+     "uncertain": true
+    },
+    {
+     "name": "Crêpe sucre",
+     "uncertain": true
+    },
+    {
+     "name": "Crêpe confiture",
+     "uncertain": true
+    },
+    {
+     "name": "Crêpe caramel, nutella",
+     "uncertain": true
+    },
+    {
+     "name": "Pain au chocolat",
+     "uncertain": true
+    },
+    {
+     "name": "Croissant",
+     "uncertain": true
+    }
+   ]
+  },
+  "F11": {
+   "language": "zh-Hans",
+   "photo": "large lit wall board of a noodle shop, six red and white panels, about 130 small lines, photo taken from below at an angle, a head at the bottom right",
+   "source": {
+    "title": "File:SZ 深圳 Shenzhen 南山 Nanshan 贇創順 sidewalk shop 沙縣小食 Shaxian delicacies noodle food menu night September 2024 R12S.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E8%B4%87%E5%89%B5%E9%A0%86_sidewalk_shop_%E6%B2%99%E7%B8%A3%E5%B0%8F%E9%A3%9F_Shaxian_delicacies_noodle_food_menu_night_September_2024_R12S.jpg",
+    "author": "YHautai Laimsrp 662",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2024-09-13 19:12:30",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "手工蒸饺"
+    },
+    {
+     "name": "飘香拌面"
+    },
+    {
+     "name": "葱油拌面"
+    },
+    {
+     "name": "小笼包"
+    },
+    {
+     "name": "藤椒拌面"
+    },
+    {
+     "name": "藤椒拌粗粉"
+    },
+    {
+     "name": "葱油拌粗粉"
+    },
+    {
+     "name": "爽口云吞"
+    },
+    {
+     "name": "香炸饺"
+    },
+    {
+     "name": "肉丝拌面"
+    },
+    {
+     "name": "肉丝拌粗粉"
+    },
+    {
+     "name": "肉丝拌河粉"
+    },
+    {
+     "name": "香拌云吞"
+    },
+    {
+     "name": "香拌云吞面"
+    },
+    {
+     "name": "香炸云吞"
+    },
+    {
+     "name": "手工高汤水饺"
+    },
+    {
+     "name": "柳州螺蛳粉"
+    },
+    {
+     "name": "牛腩拌河粉"
+    },
+    {
+     "name": "牛腩拌面"
+    },
+    {
+     "name": "手工沙县芋饺"
+    },
+    {
+     "name": "牛腩云吞"
+    },
+    {
+     "name": "海带排骨汤"
+    },
+    {
+     "name": "花旗参乌鸡汤"
+    },
+    {
+     "name": "茶树菇排骨汤"
+    },
+    {
+     "name": "生地排骨汤"
+    },
+    {
+     "name": "玉竹老鸭汤"
+    },
+    {
+     "name": "枸杞猪心汤"
+    },
+    {
+     "name": "莲子猪肚汤"
+    },
+    {
+     "name": "天麻猪脑汤"
+    },
+    {
+     "name": "人参鸽子汤"
+    },
+    {
+     "name": "狮子头饭"
+    },
+    {
+     "name": "五香鸡腿饭"
+    },
+    {
+     "name": "五香鸭腿饭"
+    },
+    {
+     "name": "五香大排饭"
+    },
+    {
+     "name": "秘制牛腩饭"
+    },
+    {
+     "name": "乌鸡汤饭"
+    },
+    {
+     "name": "猪心汤饭"
+    },
+    {
+     "name": "排骨汤饭"
+    },
+    {
+     "name": "猪肚汤饭"
+    },
+    {
+     "name": "梅菜扣肉饭"
+    },
+    {
+     "name": "鸡腿饭+排骨汤"
+    },
+    {
+     "name": "鸡腿饭+乌鸡汤"
+    },
+    {
+     "name": "大排饭+排骨汤"
+    },
+    {
+     "name": "大排饭+乌鸡汤"
+    },
+    {
+     "name": "鸭腿饭+乌鸡汤"
+    },
+    {
+     "name": "鸭腿饭+排骨汤"
+    },
+    {
+     "name": "牛腩饭+乌鸡汤"
+    },
+    {
+     "name": "牛腩饭+排骨汤"
+    },
+    {
+     "name": "猪心汤云吞"
+    },
+    {
+     "name": "排骨汤云吞"
+    },
+    {
+     "name": "乌鸡汤云吞"
+    },
+    {
+     "name": "老鸭汤云吞"
+    },
+    {
+     "name": "猪肚汤云吞"
+    },
+    {
+     "name": "猪脑汤云吞"
+    },
+    {
+     "name": "酸菜面"
+    },
+    {
+     "name": "青菜面"
+    },
+    {
+     "name": "鸡蛋面"
+    },
+    {
+     "name": "肉丝面"
+    },
+    {
+     "name": "狮子头面"
+    },
+    {
+     "name": "云吞面"
+    },
+    {
+     "name": "酸辣粗粉"
+    },
+    {
+     "name": "西红柿鸡蛋汤面"
+    },
+    {
+     "name": "大排面"
+    },
+    {
+     "name": "牛腩面"
+    },
+    {
+     "name": "排骨面"
+    },
+    {
+     "name": "乌鸡面"
+    },
+    {
+     "name": "老鸭面"
+    },
+    {
+     "name": "猪肚面"
+    },
+    {
+     "name": "老北京炸酱面"
+    },
+    {
+     "name": "炸酱拌粗粉"
+    },
+    {
+     "name": "酸辣土豆丝"
+    },
+    {
+     "name": "西红柿炒蛋"
+    },
+    {
+     "name": "青椒炒鸡蛋"
+    },
+    {
+     "name": "黄瓜炒蛋"
+    },
+    {
+     "name": "洋葱炒蛋"
+    },
+    {
+     "name": "苦瓜炒蛋"
+    },
+    {
+     "name": "青椒回锅肉"
+    },
+    {
+     "name": "香干回锅肉"
+    },
+    {
+     "name": "腐竹炒牛腩"
+    },
+    {
+     "name": "啤酒鸭"
+    },
+    {
+     "name": "扬州炒饭"
+    },
+    {
+     "name": "蛋炒面"
+    },
+    {
+     "name": "鸡蛋炒米粉"
+    },
+    {
+     "name": "鸡蛋炒河粉"
+    },
+    {
+     "name": "香肠炒鸡蛋",
+     "uncertain": true
+    },
+    {
+     "name": "炒脱骨肉",
+     "uncertain": true
+    },
+    {
+     "name": "鱼香肉丝面",
+     "uncertain": true
+    },
+    {
+     "name": "党参猪心面",
+     "uncertain": true
+    },
+    {
+     "name": "香辣鸡杂汤面",
+     "uncertain": true
+    },
+    {
+     "name": "爽口云吞+飘香拌面",
+     "uncertain": true
+    },
+    {
+     "name": "炸酱面+牛腩",
+     "uncertain": true
+    }
+   ]
+  },
+  "F12": {
+   "language": "en",
+   "photo": "wall chalkboard, handwriting, white chalk on black, orange walls, a second board cut off at the left",
+   "source": {
+    "title": "File:Menu of No.16 2025-08-24.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menu_of_No.16_2025-08-24.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2025-08-24 15:27:15",
+    "credit": "Own work"
+   },
+   "dishes": [
+    {
+     "name": "Honey Roasted Root Vegetables"
+    },
+    {
+     "name": "Chargrilled Peppers & Feta"
+    },
+    {
+     "name": "Halloumi & Crispy Chickpeas"
+    },
+    {
+     "name": "Spinach & Egg Roti Roll"
+    },
+    {
+     "name": "Homemade Hummous"
+    },
+    {
+     "name": "Pan Fried Potatoes with aioli"
+    },
+    {
+     "name": "Halloumi Bites"
+    },
+    {
+     "name": "The Fish Finger Sandwich"
+    },
+    {
+     "name": "Loaded Hash Browns"
+    },
+    {
+     "name": "Bhaji Bap"
+    },
+    {
+     "name": "Croque Monsieur"
+    },
+    {
+     "name": "Homemade Burger"
+    },
+    {
+     "name": "Root Vegetable Bites with homemade Dips"
+    },
+    {
+     "name": "Cheese & Jalapeño Nachos"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "run": "phone-run.json",
+ "tot": {
+  "total": 60,
+  "br_tol": 60,
+  "br_str": 59,
+  "e2e_tol": 57,
+  "e2e_str": 56
+ },
+ "byLang": {
+  "en": {
+   "total": 6,
+   "br_tol": 6,
+   "br_str": 5,
+   "e2e_tol": 6,
+   "e2e_str": 6
+  },
+  "zh": {
+   "total": 43,
+   "br_tol": 43,
+   "br_str": 43,
+   "e2e_tol": 42,
+   "e2e_str": 42
+  },
+  "ja": {
+   "total": 11,
+   "br_tol": 11,
+   "br_str": 11,
+   "e2e_tol": 9,
+   "e2e_str": 8
+  }
+ },
+ "per": [
+  {
+   "id": "Q02",
+   "language": "en",
+   "total": 6,
+   "browser": {
+    "tolerant": 6,
+    "strict": 5,
+    "dishes": 11
+   },
+   "harness": {
+    "tolerant": 6,
+    "strict": 6,
+    "dishes": 11
+   },
+   "keyDishesOnlyBrowser": [],
+   "keyDishesOnlyHarness": [],
+   "sameKeyDishesTolerant": true,
+   "sameDishListExact": false,
+   "listsOnlyBrowser": [
+    "chocolate panna cotta"
+   ],
+   "listsOnlyHarness": [
+    "chocalate panna cotta"
+   ]
+  },
+  {
+   "id": "Q04",
+   "language": "zh",
+   "total": 43,
+   "browser": {
+    "tolerant": 43,
+    "strict": 43,
+    "dishes": 47
+   },
+   "harness": {
+    "tolerant": 42,
+    "strict": 42,
+    "dishes": 47
+   },
+   "keyDishesOnlyBrowser": [
+    "豆卜"
+   ],
+   "keyDishesOnlyHarness": [],
+   "sameKeyDishesTolerant": false,
+   "sameDishListExact": false,
+   "listsOnlyBrowser": [
+    "豆卜",
+    "魚卷",
+    "雪珍菇"
+   ],
+   "listsOnlyHarness": [
+    "無骹骨",
+    "豆小",
+    "腐皮"
+   ]
+  },
+  {
+   "id": "Q07",
+   "language": "ja",
+   "total": 11,
+   "browser": {
+    "tolerant": 11,
+    "strict": 11,
+    "dishes": 19
+   },
+   "harness": {
+    "tolerant": 9,
+    "strict": 8,
+    "dishes": 21
+   },
+   "keyDishesOnlyBrowser": [
+    "活姫アワビ",
+    "イワシ丸干し"
+   ],
+   "keyDishesOnlyHarness": [],
+   "sameKeyDishesTolerant": false,
+   "sameDishListExact": false,
+   "listsOnlyBrowser": [
+    "赤身刺",
+    "サバ一夜干し",
+    "地鶏塩焼",
+    "豚角煮",
+    "自家製野菜浅漬け",
+    "活姫アワビ",
+    "脂イワシ丸干し"
+   ],
+   "listsOnlyHarness": [
+    "赤身利",
+    "サバー夜干し",
+    "豚ツカがめ煮",
+    "地鶏 塩焼",
+    "豚",
+    "自家製野",
+    "黒毛和牛",
+    "活姫アワビ 23",
+    "本赤身刺"
+   ]
+  }
+ ]
+}

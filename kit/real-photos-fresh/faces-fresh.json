@@ -1,0 +1,138 @@
+{
+ "F01": {
+  "W": 1920,
+  "H": 2560,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 206,
+  "ms_faces": 532
+ },
+ "F02": {
+  "W": 1920,
+  "H": 1440,
+  "persons": [
+   {
+    "left": 0,
+    "top": 786,
+    "width": 191,
+    "height": 647
+   }
+  ],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 165,
+  "ms_faces": 355
+ },
+ "F03": {
+  "W": 1920,
+  "H": 2560,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 192,
+  "ms_faces": 594
+ },
+ "F04": {
+  "W": 1920,
+  "H": 1440,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 178,
+  "ms_faces": 355
+ },
+ "F05": {
+  "W": 1920,
+  "H": 2560,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 201,
+  "ms_faces": 625
+ },
+ "F06": {
+  "W": 1920,
+  "H": 1080,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 199,
+  "ms_faces": 251
+ },
+ "F07": {
+  "W": 1920,
+  "H": 2560,
+  "persons": [
+   {
+    "left": 1572,
+    "top": 953,
+    "width": 348,
+    "height": 1564
+   }
+  ],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 216,
+  "ms_faces": 706
+ },
+ "F08": {
+  "W": 1920,
+  "H": 2560,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 205,
+  "ms_faces": 572
+ },
+ "F09": {
+  "W": 1920,
+  "H": 1440,
+  "persons": [
+   {
+    "left": 588,
+    "top": 727,
+    "width": 338,
+    "height": 595
+   }
+  ],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 172,
+  "ms_faces": 366
+ },
+ "F10": {
+  "W": 1920,
+  "H": 2550,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 198,
+  "ms_faces": 619
+ },
+ "F11": {
+  "W": 1920,
+  "H": 1440,
+  "persons": [
+   {
+    "left": 1384,
+    "top": 1328,
+    "width": 221,
+    "height": 111
+   }
+  ],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 206,
+  "ms_faces": 416
+ },
+ "F12": {
+  "W": 1920,
+  "H": 1446,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 194,
+  "ms_faces": 338
+ }
+}

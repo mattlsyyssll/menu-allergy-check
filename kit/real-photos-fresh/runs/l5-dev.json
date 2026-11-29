@@ -1,0 +1,990 @@
+{
+ "R01": {
+  "dishes": [
+   "Dorade royale meunière",
+   "Brochettes d'onglet de bœuf",
+   "Gambas flambées à l'anis",
+   "Burger Steak 180gr, lard, reblochon\nCrème, Tomate, P.Terre"
+  ],
+  "english": [
+   "Sea bream meunière",
+   "Beef hanger steak skewers",
+   "Anise-flambéed prawns",
+   "180g Burger Steak, bacon, reblochon, cream, tomato, potato"
+  ],
+  "language": "fr",
+  "ms": 4444,
+  "usage": {
+   "promptTokenCount": 1426,
+   "candidatesTokenCount": 189,
+   "totalTokenCount": 1615,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 353
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1073
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "imageBytes": 939786,
+  "textChars": 306
+ },
+ "R02": {
+  "dishes": [
+   "ASSiETTE DU MARSEiUAiS",
+   "CARPACCO DE BOEUF",
+   "TARTARE DE BOEUF",
+   "GiGOT D'AGNEAU GRiLLE AUX HERBES DE PROVENCE",
+   "ENTRE COTE GRiLLEE",
+   "HAMBURGER CLASSIQUE",
+   "HAMBURGER XXL",
+   "RAViOLES GRATINEES DU DAUPHINE",
+   "TAGLIATEUES CARBONARA",
+   "TAGLIATEUES AUX CEPES",
+   "SALADE ARDECHOiSE",
+   "SALADE CESAR",
+   "SEiCHES A LA PLANCHA",
+   "FiSH & ChiPS"
+  ],
+  "english": [
+   "Marseille Plate",
+   "Beef Carpaccio",
+   "Beef Tartare",
+   "Grilled Leg of Lamb with Herbs of Provence",
+   "Grilled Ribeye Steak",
+   "Classic Hamburger",
+   "XXL Hamburger",
+   "Gratin Ravioli from Dauphiné",
+   "Carbonara Tagliatelle",
+   "Tagliatelle with Porcini Mushrooms",
+   "Ardèche Salad",
+   "Caesar Salad",
+   "Plancha-grilled Cuttlefish",
+   "Fish and Chips"
+  ],
+  "language": "fr",
+  "ms": 4454,
+  "usage": {
+   "promptTokenCount": 1773,
+   "candidatesTokenCount": 486,
+   "totalTokenCount": 2259,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 709
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1064
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "imageBytes": 1423929,
+  "textChars": 1050
+ },
+ "R03": {
+  "dishes": [
+   "Salade de Chèvre de Hoydans en Croûte d'amandes",
+   "Taboulé de petits épeautres",
+   "Tomates et Mazzarella di buffala",
+   "Lasagnes au four",
+   "Nids d'Hirondelle",
+   "Nids Verde",
+   "Pâtes fraîches aux champignons et jambon cru",
+   "Cannelloni",
+   "Menu enfant",
+   "Crème brûlée aux zestes d'agrumes",
+   "Panna Cotta à la vanille",
+   "Mousse au chocolat",
+   "Faisselle de brebis fermier",
+   "Glaces artisanales"
+  ],
+  "english": [
+   "Goat cheese salad from Hoydans in almond crust",
+   "Small spelt tabbouleh",
+   "Tomatoes and buffalo mozzarella",
+   "Baked lasagna",
+   "Swallow's nests pasta",
+   "Green nests pasta",
+   "Fresh pasta with mushrooms and cured ham",
+   "Cannelloni",
+   "Kids menu",
+   "Crème brûlée with citrus zest",
+   "Vanilla panna cotta",
+   "Chocolate mousse",
+   "Farmhouse sheep's milk faisselle cheese",
+   "Artisanal ice creams"
+  ],
+  "language": "fr",
+  "ms": 5716,
+  "usage": {
+   "promptTokenCount": 1887,
+   "candidatesTokenCount": 483,
+   "totalTokenCount": 2370,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 823
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1064
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "imageBytes": 1617360,
+  "textChars": 1311
+ },
+ "R04": {
+  "dishes": [
+   "Nems porc ou poulet x4",
+   "Beignets aux crevettes x3",
+   "Salade Rizpaï (Porc et Poulet)",
+   "Bì cuốn (Rouleaux frais au porc) x2",
+   "Bò Bún (crudités, vermicelles, nems, bœuf aux oignons)",
+   "Maxi Bò Bún (formule + 4€00)",
+   "Poulet croustillant (formule + 1€50)",
+   "Bún bí chay (Crudités, vermicelles de riz, tofu, pommes de terre, patates douces...)",
+   "Bò kho (bœuf mijoté aux carottes et aux 5 épices)"
+  ],
+  "english": [
+   "Pork or chicken spring rolls x4",
+   "Shrimp fritters x3",
+   "Rizpaï salad (pork and chicken)",
+   "Fresh pork spring rolls x2",
+   "Bo Bun (raw vegetables, vermicelli, spring rolls, beef with onions)",
+   "Maxi Bo Bun (formula + €4.00)",
+   "Crispy chicken (formula + €1.50)",
+   "Vegetarian Bo Bun (raw vegetables, rice vermicelli, tofu, potatoes, sweet potatoes...)",
+   "Bo kho (beef stewed with carrots and 5 spices)"
+  ],
+  "language": "fr",
+  "ms": 3715,
+  "usage": {
+   "promptTokenCount": 1770,
+   "candidatesTokenCount": 443,
+   "totalTokenCount": 2213,
+   "promptTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1064
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 706
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "imageBytes": 1157355,
+  "textChars": 1047
+ },
+ "R05": {
+  "dishes": [
+   "Cebiche de conchas negras",
+   "Cebiche de tollo",
+   "Cebiche clásico (conchas negras y tollo)",
+   "Cebiche mixto",
+   "Tirandito",
+   "Sudado de conchas negras",
+   "Sudado de pescado",
+   "Sudado Mixto (pescado, conchas negras y tollo)"
+  ],
+  "english": [
+   "Black clam ceviche",
+   "Dogfish ceviche",
+   "Classic ceviche (black clam and dogfish)",
+   "Mixed ceviche",
+   "Tiradito",
+   "Steamed black clam dish",
+   "Fish stew",
+   "Mixed fish stew (fish, black clam and dogfish)"
+  ],
+  "language": "es",
+  "ms": 2072,
+  "usage": {
+   "promptTokenCount": 1645,
+   "candidatesTokenCount": 288,
+   "totalTokenCount": 1933,
+   "promptTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1064
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 581
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "imageBytes": 359799,
+  "textChars": 637
+ },
+ "R06": {
+  "dishes": [
+   "Mofongo con Carrucho y Ensalada (Ajillo o Salsa)",
+   "Mofongo con Pulpo y Ensalada (Ajillo o Salsa)",
+   "Mofongo con Camarones y Ensalada (Ajillo o Salsa)",
+   "Chuleta con Mofongo",
+   "Tostones con Carrucho y Ensalada",
+   "Tostones con Pulpo y Ensalada",
+   "Tostones Rellenos",
+   "Camarones Empanados y Tostones",
+   "Arroz con Jueyes y Ensalada (Salmorejo)",
+   "Arroz, Habichuela y Pechuga Empanada",
+   "Arroz, Habichuela y Pollo",
+   "Arroz con Jueyes y Salmorejo",
+   "Guineo con Cuajo",
+   "Arepas Rellenas de Pulpo, Carrucho ó Camarones",
+   "Paella Marinera",
+   "Paella con Mariscos Xtra",
+   "Pescado Frito con Tostones ó Mofongo y Ensalada",
+   "Sierra Frita con Tostones y Ensalada",
+   "Chillo con Tostones o Mofongo",
+   "Taco (Pollo, Carne, Chapín, Jueyes, Camarones o Langosta)",
+   "Papa Rellena de Carne",
+   "Piononos",
+   "(Carne de Jueyes, Camarones, Chapín o Langosta) Hecho al momento",
+   "Canoa Rellena de Carne",
+   "Filete de Pescado en Salsa ó al Ajillo",
+   "Pechuga de Pollo al Ajillo (Criolla ó a la Plancha)",
+   "Churrasco Encebollado",
+   "Pollo Asado",
+   "Costillas de Cerdo",
+   "Pastelillos",
+   "•Carrucho, Pulpo, Langosta, Jueyes, Camarones, Chapín, Carne ó Pollo"
+  ],
+  "english": [
+   "Mofongo with Conch & Salad (Garlic or Sauce)",
+   "Mofongo with Octopus & Salad (Garlic or Sauce)",
+   "Mofongo with Shrimp & Salad (Garlic or Sauce)",
+   "Pork Chop with Mofongo",
+   "Tostones with Conch & Salad",
+   "Tostones with Octopus & Salad",
+   "Stuffed Tostones",
+   "Battered Shrimp & Tostones",
+   "Rice with Crabs & Salad (Stew)",
+   "Rice, Beans & Battered Chicken",
+   "Rice, Beans & Chicken",
+   "Rice with Crabs & Stew",
+   "Cuajo with Banana",
+   "Stuffed Arepas with Octopus, Conch or Shrimp",
+   "Paella Marinera",
+   "Paella with Xtra Seafood",
+   "Fried Fish with Tostones or Mofongo & Salad",
+   "Fried Sierra Fish with Tostones & Salad",
+   "Chillo Fish with Tostones or Mofongo",
+   "Taco (Chicken, Beef, Cowfish, Crabmeat, Shrimp or Lobster)",
+   "Stuffed Potato with Beef",
+   "Piononos",
+   "(Crabmeat, Shrimp, Cowfish or Lobster) Made when ordered",
+   "Stuffed Canoa with Beef",
+   "Fish Fillet in Sauce or with Garlic",
+   "Chicken Breast with Garlic (Creole or Grilled)",
+   "Skirt Steak with Onions",
+   "Roasted Chicken",
+   "Pork Ribs",
+   "Pastelillos",
+   "•Conch, Octopus, Lobster, Crab Meat, Shrimp, Cowfish, Beef or Chicken"
+  ],
+  "language": "es",
+  "ms": 5836,
+  "usage": {
+   "promptTokenCount": 2126,
+   "candidatesTokenCount": 1253,
+   "totalTokenCount": 3379,
+   "promptTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1064
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 1062
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "imageBytes": 1019190,
+  "textChars": 2777
+ },
+ "R07": {
+  "dishes": [
+   "Filter Coffee",
+   "Cappuccino",
+   "Latte",
+   "Expresso",
+   "Hot Chocolate",
+   "Pot of Tea for one",
+   "Tea Selection",
+   "Americano",
+   "Can",
+   "Bottle",
+   "Bottle of Water",
+   "Fruit Shoot",
+   "Glass of Milk",
+   "Orange Juice",
+   "Bottle of Beer",
+   "Bottle of Wine",
+   "2 Eggs on Toast",
+   "Bacon Sandwich or Roll",
+   "Sausage Sandwich or Roll",
+   "2 Eggs & Bacon",
+   "2 Eggs, Ham & Chips",
+   "Portion of Chips",
+   "Cheesy Chips",
+   "Black Pudding",
+   "Onion Rings",
+   "Toasted Ciabatta with",
+   "Cheese & Tomato",
+   "Ham & Cheese",
+   "Bacon, Lettuce & Tomato",
+   "Chicken Nuggets & Chips",
+   "Fish Fingers & Chips",
+   "Sausage & Chips",
+   "Fishcake, Chips & Beans",
+   "All Day Breakfast",
+   "Small Breakfast",
+   "Battered Cod Fillets & Chips",
+   "Scampi & Chips",
+   "Breaded Seafood Platter & Chips",
+   "Breaded Plaice & Chips",
+   "Breaded Haddock & Chips",
+   "Peas / Mushy Peas",
+   "Baked Beans",
+   "Bread & Butter",
+   "Roll & Butter",
+   "HAM SALAD",
+   "TUNA MAYO",
+   "BEANS, CHEESE, TUNA OR PRAWNS",
+   "PRAWN MAYO",
+   "SMOKED SALMON"
+  ],
+  "english": [
+   "Filter Coffee",
+   "Cappuccino",
+   "Latte",
+   "Espresso",
+   "Hot Chocolate",
+   "Pot of Tea for one",
+   "Tea Selection",
+   "Americano",
+   "Can",
+   "Bottle",
+   "Bottle of Water",
+   "Fruit Shoot",
+   "Glass of Milk",
+   "Orange Juice",
+   "Bottle of Beer",
+   "Bottle of Wine",
+   "2 Eggs on Toast",
+   "Bacon Sandwich or Roll",
+   "Sausage Sandwich or Roll",
+   "2 Eggs & Bacon",
+   "2 Eggs, Ham & Chips",
+   "Portion of Chips",
+   "Cheesy Chips",
+   "Black Pudding",
+   "Onion Rings",
+   "Toasted Ciabatta with",
+   "Cheese & Tomato",
+   "Ham & Cheese",
+   "Bacon, Lettuce & Tomato",
+   "Chicken Nuggets & Chips",
+   "Fish Fingers & Chips",
+   "Sausage & Chips",
+   "Fishcake, Chips & Beans",
+   "All Day Breakfast",
+   "Small Breakfast",
+   "Battered Cod Fillets & Chips",
+   "Scampi & Chips",
+   "Breaded Seafood Platter & Chips",
+   "Breaded Plaice & Chips",
+   "Breaded Haddock & Chips",
+   "Peas / Mushy Peas",
+   "Baked Beans",
+   "Bread & Butter",
+   "Roll & Butter",
+   "Ham Salad",
+   "Tuna Mayo",
+   "Beans, Cheese, Tuna or Prawns",
+   "Prawn Mayo",
+   "Smoked Salmon"
+  ],
+  "language": "en",
+  "ms": 5693,
+  "usage": {
+   "promptTokenCount": 2406,
+   "candidatesTokenCount": 1419,
+   "totalTokenCount": 3825,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1304
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1102
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "imageBytes": 690360,
+  "textChars": 2791
+ },
+ "R08": {
+  "dishes": [
+   "Chicken Satay",
+   "Thai Spring Rolls",
+   "Chicken Masaman Curry",
+   "Duck Ga-prao",
+   "Vegetable Stir Fry",
+   "Steamed Thai Jasmine Rice",
+   "Chicken Satay",
+   "Thai Spring Rolls",
+   "Chicken Green Curry",
+   "Pork Ga-prao",
+   "Vegetable Stir Fry",
+   "Steamed Thai Jasmine Rice",
+   "Mushroom Satay",
+   "Thai Spring Rolls",
+   "Red Curry Beancurd",
+   "Tao-hu Khing",
+   "Vegetable Stir Fry",
+   "Steamed Thai Jasmine Rice",
+   "Chicken Satay",
+   "Thai Spring Rolls",
+   "Duck Masaman Curry",
+   "Pork Gra-tiam",
+   "Prawn Ga-prao",
+   "Vegetable Stir Fry",
+   "Steamed Thai Jasmine Rice"
+  ],
+  "english": [
+   "Chicken Satay",
+   "Thai Spring Rolls",
+   "Chicken Masaman Curry",
+   "Duck Ga-prao",
+   "Vegetable Stir Fry",
+   "Steamed Thai Jasmine Rice",
+   "Chicken Satay",
+   "Thai Spring Rolls",
+   "Chicken Green Curry",
+   "Pork Ga-prao",
+   "Vegetable Stir Fry",
+   "Steamed Thai Jasmine Rice",
+   "Mushroom Satay",
+   "Thai Spring Rolls",
+   "Red Curry Beancurd",
+   "Tao-hu Khing",
+   "Vegetable Stir Fry",
+   "Steamed Thai Jasmine Rice",
+   "Chicken Satay",
+   "Thai Spring Rolls",
+   "Duck Masaman Curry",
+   "Pork Gra-tiam",
+   "Prawn Ga-prao",
+   "Vegetable Stir Fry",
+   "Steamed Thai Jasmine Rice"
+  ],
+  "language": "en",
+  "ms": 4134,
+  "usage": {
+   "promptTokenCount": 1715,
+   "candidatesTokenCount": 756,
+   "totalTokenCount": 2471,
+   "promptTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1102
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 613
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "imageBytes": 722544,
+  "textChars": 1461
+ },
+ "R09": {
+  "dishes": [
+   "MON SOLE",
+   "D HAKE",
+   "CRAB LINGUINE",
+   "CORNISH MACKEREL",
+   "OCEAN GRILL PAELLA FOR TWO",
+   "SWEET POTATO AND AUBERGINE CURRY",
+   "CORNISH 8OZ SIRLOIN STEAK"
+  ],
+  "english": [
+   "Lemon Sole",
+   "Hake",
+   "Crab Linguine",
+   "Cornish Mackerel",
+   "Ocean Grill Paella for Two",
+   "Sweet Potato and Aubergine Curry",
+   "Cornish 8oz Sirloin Steak"
+  ],
+  "language": "en",
+  "ms": 2144,
+  "usage": {
+   "promptTokenCount": 1652,
+   "candidatesTokenCount": 252,
+   "totalTokenCount": 1904,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 572
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1080
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "imageBytes": 260268,
+  "textChars": 903
+ },
+ "R10": {
+  "dishes": [
+   "海南雞飯",
+   "黃咖哩豬扒/牛腩/雞扒飯",
+   "豬頸肉飯",
+   "乾炒雞河",
+   "炒金邊粉",
+   "香草肉碎飯",
+   "泰式炒飯（淨雞肉）",
+   "青咖哩豬扒/牛腩/雞扒飯",
+   "豬手飯",
+   "香茅豬扒/雞扒飯",
+   "冬蔭功豬頸肉炒公仔麵",
+   "燒茄子",
+   "燒秋葵",
+   "燒牛油粟米",
+   "燒牛油扇貝",
+   "燒帶子",
+   "燒大蝦",
+   "燒生蠔",
+   "燒雞皮",
+   "燒韭菜",
+   "燒金菇菜",
+   "燒香菇",
+   "燒薯仔",
+   "燒蕃薯",
+   "燒米餅",
+   "燒雞軟骨",
+   "燒雞翼尖",
+   "串燒雞/豬/牛/豬頸肉",
+   "燒豬腩肉",
+   "燒豬肉丸/牛丸/魚蛋",
+   "燒魷魚鬚",
+   "燒糯米腸",
+   "燒泰國臘腸",
+   "燒扎肉",
+   "燒芝士腸",
+   "炸蝦片",
+   "燒雞腎"
+  ],
+  "english": [
+   "Hainanese Chicken rice",
+   "Yellow Curry with rice (Porkchop, Beef Stew, Chicken)",
+   "Grilled pork neck with rice",
+   "Stir fried fat noodle with chicken",
+   "Pad Thai w/ chicken",
+   "Stir fried minced with chili basil rice",
+   "Thai fried rice with chicken",
+   "Green curry with rice (Porkchop, Beef Stew, Chicken)",
+   "Stew pork leg with rice",
+   "Deep fried (Pork chop/Chicken) w/ rice",
+   "Thai Fried instant noodles with Pork Neck in Tum Yum Kun",
+   "Grilled Eggplant",
+   "Grilled Okra",
+   "Grilled Corn w/ Butter",
+   "Grilled Scallops With Butter",
+   "Grilled Taivagai Scallops",
+   "Grilled Tiger Prawn",
+   "Grilled Oysters",
+   "Grilled Chicken Skin",
+   "Grilled Chives",
+   "Grilled Enoki Mushroom",
+   "Grilled Shiitake Mushroom",
+   "Burnt Potatoes",
+   "Grilled Sweet Potatoes",
+   "Grilled Crispy Rice",
+   "Grilled Chicken Cartilage Joint",
+   "Grilled Chicken Wing Tip",
+   "Grilled Chicken/Pork/Beef/Pork Neck",
+   "Grilled Three Layers",
+   "Grilled Pork Balls/Beef Balls/Fish Balls",
+   "Grilled Squid Tentacles",
+   "Grilled Fermented Pork Sausage",
+   "Grilled Sweet Sausage",
+   "Grilled Meat Roll",
+   "Grilled Cheese Sausage",
+   "Fried Shrimp Chip",
+   "Grilled Chicken Gizzard"
+  ],
+  "language": "zh",
+  "ms": 4812,
+  "usage": {
+   "promptTokenCount": 2530,
+   "candidatesTokenCount": 1179,
+   "totalTokenCount": 3709,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1466
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1064
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "imageBytes": 670665,
+  "textChars": 2587
+ },
+ "R11": {
+  "dishes": [
+   "Viande fumée",
+   "Steak",
+   "Poulet Bacon",
+   "Pepperonata",
+   "Toute garnie",
+   "Végétariens",
+   "Saucisses italiennes",
+   "Spanokopita aux épinards",
+   "Artichauts",
+   "Feuilles de vigne (6 mcx)",
+   "Pikelia (hors d'oeuvres Grecque)",
+   "Olives Kalamata et fromage feta",
+   "Tzatziki",
+   "Pita Gyros (Bœuf)",
+   "Pita Gyros (Poulet)",
+   "Pita au porc souvlaki",
+   "Pita au poulet souvlaki",
+   "Pita végétarienne",
+   "Sauce tomates",
+   "Sauce à la viande",
+   "Boulettes",
+   "Viande fumée",
+   "Pepperoni",
+   "Saucisse Italienne",
+   "Spaghetti ou rigatoni gratiné",
+   "Lasagne au four",
+   "Spécial Roma gratiné",
+   "Pain à l'ail",
+   "Pain à l'ail gratiné",
+   "Souvlaki assiette de porc",
+   "Souvlaki assiette de poulet",
+   "Assiette filet de poulet",
+   "Brochette de poulet",
+   "Salade maison Grecque",
+   "Salade Grecque",
+   "Salade Grecque poulet grillé",
+   "Salade du chef",
+   "Salade du chef poulet grillé",
+   "César",
+   "César poulet grillé",
+   "PIZZA-GHETTI",
+   "PIZZA-CÉSAR"
+  ],
+  "english": [
+   "Smoked Meat",
+   "Steak",
+   "Chicken Bacon",
+   "Pepperonata",
+   "All Dressed",
+   "Vegetarian",
+   "Italian Sausage",
+   "Spinach Spanokopita",
+   "Artichokes",
+   "Stuffed Vine Leaves (6 pcs)",
+   "Pikelia (Greek hors d'oeuvre)",
+   "Kalamata Olives & Feta Cheese",
+   "Tzatziki",
+   "Gyros Pita (Beef)",
+   "Gyros Pita (Chicken)",
+   "Souvlaki Pork Pita",
+   "Souvlaki Chicken Pita",
+   "Vegetarian Pita",
+   "Tomato Sauce",
+   "Meat Sauce",
+   "Meatballs",
+   "Smoked Meat",
+   "Pepperoni",
+   "Italian Sausage",
+   "Spaghetti or Rigatoni au gratin",
+   "Baked Lasagna",
+   "Roma Special au gratin",
+   "Garlic Bread",
+   "Garlic Bread au gratin",
+   "Pork Platter",
+   "Souvlaki Chicken Platter",
+   "Chicken Filet platter",
+   "Chicken Brochette",
+   "Greek House Salad",
+   "Greek Salad",
+   "Grilled Chicken Greek Salad",
+   "Chef's Salad",
+   "Grilled Chicken Chef's Salad",
+   "Caesar",
+   "Grilled Chicken Caesar Salad",
+   "PIZZA-GHETTI",
+   "PIZZA-CÉSAR"
+  ],
+  "language": "fr",
+  "ms": 6142,
+  "usage": {
+   "promptTokenCount": 3488,
+   "candidatesTokenCount": 1314,
+   "totalTokenCount": 4802,
+   "promptTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1089
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 2399
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "imageBytes": 1074924,
+  "textChars": 5368
+ },
+ "R12": {
+  "dishes": [
+   "SARDONI IN SAOR",
+   "PEOCI DEL GOLFO IN ZUPPA",
+   "ANTIPASTO DI MARE CON POMODORINI E BASILICO",
+   "MINESTRA DE BOBICI CON O SENZA LUGANIGA",
+   "SPAGHETTI QUADRATI ALLA PESCATORA",
+   "SPAGHETTI QUADRATI CON LE SEPE",
+   "SPAGHETTI CON I PEOCI",
+   "SPAGHETTI QUADRATI CON SCAMPI IN BUSERA",
+   "GNOCCHI CON PEPERONATA",
+   "GNOCCHI CON ARROSTO DI SPALLA DI MAIALE",
+   "PASTA FREDDA D'ESTATE",
+   "MELANZANE ALLA PARMIGIANA",
+   "SEPE CON POLENTA",
+   "FRITTO MISTO",
+   "SARDONI FRITTI",
+   "SARDONI IMPANAI",
+   "CALAMARI FRITTI",
+   "CALAMARI AI FERRI",
+   "SPIEDO DI MANZO ALLA GRIGLIA",
+   "BISTECCA DI ROAST BEEF",
+   "SCALOPPINE AL VINO",
+   "PATATE IN TECIA",
+   "PATATE PREZZEMOLATE",
+   "RADICIO FASOI OVO DURO",
+   "INSALATE",
+   "INSALATONE"
+  ],
+  "english": [
+   "Sardines in saor style",
+   "Gulf mussels in soup",
+   "Seafood appetizer with cherry tomatoes and basil",
+   "Bobici soup with or without luganiga sausage",
+   "Square spaghetti fisherman's style",
+   "Square spaghetti with cuttlefish",
+   "Spaghetti with mussels",
+   "Square spaghetti with scampi in busera sauce",
+   "Gnocchi with bell pepper stew",
+   "Gnocchi with roasted pork shoulder",
+   "Summer cold pasta",
+   "Eggplant Parmigiana",
+   "Cuttlefish with polenta",
+   "Mixed fried seafood",
+   "Fried sardines",
+   "Breaded sardines",
+   "Fried squid",
+   "Grilled squid",
+   "Grilled beef skewer",
+   "Roast beef steak",
+   "Scaloppine in white wine",
+   "Pan-fried potatoes in local style",
+   "Parsley potatoes",
+   "Radicchio, beans and hard-boiled egg",
+   "Salads",
+   "Large mixed salad"
+  ],
+  "language": "it",
+  "ms": 5938,
+  "usage": {
+   "promptTokenCount": 1739,
+   "candidatesTokenCount": 928,
+   "totalTokenCount": 2667,
+   "promptTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1102
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 637
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "imageBytes": 1347249,
+  "textChars": 844
+ },
+ "R13": {
+  "dishes": [
+   "椒鹽豬扒飯",
+   "泰式炒飯",
+   "星州炒米",
+   "菜遠排骨炒河",
+   "紅燒豬軟骨飯",
+   "紅酒燴牛肋飯",
+   "黑椒牛仔粒飯",
+   "涼瓜排腩飯",
+   "林瓜雞柳飯",
+   "涼瓜火腩飯"
+  ],
+  "english": [
+   "Salt and Pepper Pork Chop Rice",
+   "Thai Style Fried Rice",
+   "Singapore Style Fried Rice Vermicelli",
+   "Fried Rice Noodles with Spare Ribs and Vegetables",
+   "Braised Pork Cartilage Rice",
+   "Beef Ribs in Red Wine Sauce Rice",
+   "Black Pepper Diced Beef Rice",
+   "Bitter Melon and Pork Belly Rice",
+   "Bitter Melon and Chicken Fillet Rice",
+   "Bitter Melon and Roast Pork Belly Rice"
+  ],
+  "language": "zh",
+  "ms": 2661,
+  "usage": {
+   "promptTokenCount": 1504,
+   "candidatesTokenCount": 349,
+   "totalTokenCount": 1853,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 412
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1092
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "imageBytes": 597921,
+  "textChars": 221
+ },
+ "R14": {
+  "dishes": [
+   "牛肉",
+   "羊肉",
+   "豬肉",
+   "雞肉",
+   "菲力牛排(醬燒/乾煎)",
+   "美國無骨牛小排(醬燒/乾煎)",
+   "松阪豬排(醬燒/乾煎)",
+   "無骨雞腿排(醬燒/乾煎/蜜汁)",
+   "鮮蚵",
+   "鮮蛤蠣",
+   "花枝",
+   "蝦肉",
+   "蝦仁",
+   "炒三鮮(花枝.蝦肉.蝦仁)",
+   "大蝦6隻(醬燒/胡椒/沙拉)",
+   "香煎干貝5顆",
+   "鱈魚(胡椒/奶油/紅燒/清蒸)",
+   "檸檬鮭魚",
+   "無刺沙巴魚",
+   "無刺虱目魚肚",
+   "鐵板豆腐(紅燒/乾煎)",
+   "香菇",
+   "杏鮑菇",
+   "現炒時蔬(限量單點)",
+   "洋蔥炒蛋",
+   "可樂/雪碧/芬達/蘋果汁",
+   "冰淇淋",
+   "白飯",
+   "荷包蛋(半熟/全熟)",
+   "蔥蛋/九層塔蛋/菜脯蛋",
+   "單人A餐 菲力/牛小排/松阪豬/雞腿排(四選一)+鱈魚/鮭魚/沙巴魚(三選一)",
+   "單人B餐 牛/羊/豬/雞(四選一)+花枝/蝦肉/蝦仁(三選一)",
+   "單人C餐 牛/羊/豬/雞(四選一)+香菇/杏鮑菇/豆腐(三選一)",
+   "雙人海陸 菲力/牛小排/松阪豬/雞腿排(四選一)+鱈魚/鮭魚/沙巴魚(三選一)+炒三鮮(花枝.蝦肉.蝦仁綜合海鮮)",
+   "頂級雙人海陸 菲力/牛小排/松阪豬/雞腿排(四選一)+蚵/蛤蠣(二選一)+鱈魚/鮭魚/沙巴魚(三選一)+炒三鮮(花枝.蝦肉.蝦仁綜合海鮮)",
+   "豪華三人全餐 菲力/牛小排/松阪豬/雞腿排(四選一)+牛/羊/豬/雞(四選一)+鱈魚/鮭魚/沙巴魚/虱目魚肚(四選一)+蚵/蛤蠣(二選一)+大草蝦六隻+干貝三顆+炒三鮮(花枝.蝦肉.蝦仁綜合海鮮)"
+  ],
+  "english": [
+   "Beef",
+   "Mutton",
+   "Pork",
+   "Chicken",
+   "Filet Mignon (Sauced/Pan-fried)",
+   "US Boneless Short Ribs (Sauced/Pan-fried)",
+   "Matsusaka Pork Chop (Sauced/Pan-fried)",
+   "Boneless Chicken Thigh (Sauced/Pan-fried/Honey)",
+   "Fresh Oysters",
+   "Fresh Clams",
+   "Squid",
+   "Shrimp Meat",
+   "Shrimp",
+   "Fried Three Delicacies (Squid, Shrimp Meat, Shrimp)",
+   "6 Large Prawns (Sauced/Pepper/Salad)",
+   "Pan-Fried Scallops 5 pcs",
+   "Cod (Pepper/Butter/Braised/Steamed)",
+   "Lemon Salmon",
+   "Boneless Saba Fish",
+   "Boneless Milkfish Belly",
+   "Teppanyaki Tofu (Braised/Pan-fried)",
+   "Mushrooms",
+   "King Oyster Mushrooms",
+   "Stir-fried Seasonal Vegetables (Limited A La Carte)",
+   "Fried Eggs with Onion",
+   "Coke/Sprite/Fanta/Apple Juice",
+   "Ice Cream",
+   "Rice",
+   "Sunny-Side Up/Hard-Boiled Egg",
+   "Scallion Egg/Basil Egg/Radish Omelet",
+   "Single Meal A: Filet/Short Ribs/Matsusaka Pork/Chicken Thigh (Choose 1) + Cod/Salmon/Saba Fish (Choose 1)",
+   "Single Meal B: Beef/Mutton/Pork/Chicken (Choose 1) + Squid/Shrimp Meat/Shrimp (Choose 1)",
+   "Single Meal C: Beef/Mutton/Pork/Chicken (Choose 1) + Mushroom/King Oyster Mushroom/Tofu (Choose 1)",
+   "Double Surf and Turf: Filet/Short Ribs/Matsusaka Pork/Chicken Thigh (Choose 1) + Cod/Salmon/Saba Fish (Choose 1) + Fried Three Delicacies",
+   "Deluxe Double Surf and Turf: Filet/Short Ribs/Matsusaka Pork/Chicken Thigh (Choose 1) + Oyster/Clam (Choose 1) + Cod/Salmon/Saba Fish (Choose 1) + Fried Three Delicacies",
+   "Luxury Triple Full Meal: Filet/Short Ribs/Matsusaka Pork/Chicken Thigh (Choose 1) + Beef/Mutton/Pork/Chicken (Choose 1) + Cod/Salmon/Saba Fish/Milkfish Belly (Choose 1) + Oyster/Clam (Choose 1) + 6 Large Tiger Prawns + 3 Scallops + Fried Three Delicacies"
+  ],
+  "language": "zh",
+  "ms": 5958,
+  "usage": {
+   "promptTokenCount": 3647,
+   "candidatesTokenCount": 1742,
+   "totalTokenCount": 5389,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2583
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1064
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "imageBytes": 789732,
+  "textChars": 2539
+ }
+}

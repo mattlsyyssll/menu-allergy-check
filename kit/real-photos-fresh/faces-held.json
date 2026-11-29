@@ -1,0 +1,298 @@
+{
+ "H01": {
+  "W": 1920,
+  "H": 1446,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 241,
+  "ms_faces": 354
+ },
+ "H02": {
+  "W": 1920,
+  "H": 2550,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 325,
+  "ms_faces": 689
+ },
+ "H03": {
+  "W": 1536,
+  "H": 2048,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 216,
+  "ms_faces": 318
+ },
+ "H04": {
+  "W": 1381,
+  "H": 2160,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 187,
+  "ms_faces": 384
+ },
+ "H05": {
+  "W": 1536,
+  "H": 2048,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 174,
+  "ms_faces": 345
+ },
+ "H06": {
+  "W": 1920,
+  "H": 2550,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 205,
+  "ms_faces": 583
+ },
+ "H07": {
+  "W": 1920,
+  "H": 2560,
+  "persons": [
+   {
+    "left": 0,
+    "top": 175,
+    "width": 188,
+    "height": 502
+   },
+   {
+    "left": 534,
+    "top": 159,
+    "width": 223,
+    "height": 304
+   },
+   {
+    "left": 401,
+    "top": 66,
+    "width": 118,
+    "height": 259
+   },
+   {
+    "left": 1230,
+    "top": 152,
+    "width": 77,
+    "height": 137
+   }
+  ],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 209,
+  "ms_faces": 691
+ },
+ "H08": {
+  "W": 1920,
+  "H": 2560,
+  "persons": [],
+  "faces": [
+   {
+    "left": 626,
+    "top": 2096,
+    "width": 30,
+    "height": 39
+   }
+  ],
+  "scores": [
+   0.57,
+   0.56
+  ],
+  "ms_persons": 217,
+  "ms_faces": 662
+ },
+ "H09": {
+  "W": 1920,
+  "H": 1440,
+  "persons": [
+   {
+    "left": 1383,
+    "top": 580,
+    "width": 93,
+    "height": 313
+   },
+   {
+    "left": 1736,
+    "top": 609,
+    "width": 70,
+    "height": 184
+   },
+   {
+    "left": 1660,
+    "top": 615,
+    "width": 61,
+    "height": 174
+   },
+   {
+    "left": 1618,
+    "top": 608,
+    "width": 47,
+    "height": 125
+   },
+   {
+    "left": 1554,
+    "top": 614,
+    "width": 64,
+    "height": 180
+   },
+   {
+    "left": 1472,
+    "top": 626,
+    "width": 76,
+    "height": 269
+   },
+   {
+    "left": 755,
+    "top": 538,
+    "width": 47,
+    "height": 49
+   },
+   {
+    "left": 1820,
+    "top": 616,
+    "width": 34,
+    "height": 91
+   },
+   {
+    "left": 1794,
+    "top": 615,
+    "width": 32,
+    "height": 94
+   },
+   {
+    "left": 1880,
+    "top": 630,
+    "width": 35,
+    "height": 77
+   },
+   {
+    "left": 1547,
+    "top": 613,
+    "width": 45,
+    "height": 163
+   },
+   {
+    "left": 1709,
+    "top": 604,
+    "width": 41,
+    "height": 132
+   },
+   {
+    "left": 1550,
+    "top": 613,
+    "width": 34,
+    "height": 101
+   },
+   {
+    "left": 706,
+    "top": 519,
+    "width": 37,
+    "height": 65
+   },
+   {
+    "left": 996,
+    "top": 555,
+    "width": 38,
+    "height": 34
+   },
+   {
+    "left": 1536,
+    "top": 615,
+    "width": 36,
+    "height": 110
+   }
+  ],
+  "faces": [
+   {
+    "left": 1568,
+    "top": 605,
+    "width": 28,
+    "height": 39
+   },
+   {
+    "left": 1385,
+    "top": 573,
+    "width": 40,
+    "height": 56
+   },
+   {
+    "left": 1478,
+    "top": 614,
+    "width": 34,
+    "height": 45
+   },
+   {
+    "left": 756,
+    "top": 549,
+    "width": 38,
+    "height": 48
+   },
+   {
+    "left": 1801,
+    "top": 612,
+    "width": 14,
+    "height": 18
+   },
+   {
+    "left": 429,
+    "top": 391,
+    "width": 68,
+    "height": 85
+   },
+   {
+    "left": 685,
+    "top": 544,
+    "width": 33,
+    "height": 45
+   },
+   {
+    "left": 1466,
+    "top": 607,
+    "width": 23,
+    "height": 30
+   },
+   {
+    "left": 1758,
+    "top": 616,
+    "width": 15,
+    "height": 19
+   },
+   {
+    "left": 1538,
+    "top": 599,
+    "width": 18,
+    "height": 22
+   }
+  ],
+  "scores": [
+   0.89,
+   0.89,
+   0.89,
+   0.89,
+   0.88,
+   0.88,
+   0.87,
+   0.87,
+   0.86,
+   0.86,
+   0.86,
+   0.86
+  ],
+  "ms_persons": 167,
+  "ms_faces": 368
+ },
+ "H10": {
+  "W": 1920,
+  "H": 1440,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 163,
+  "ms_faces": 347
+ }
+}

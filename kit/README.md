@@ -47,13 +47,16 @@ The saved scores are not edited by a re-run. A re-run writes to the path after `
 ## Results
 See `FINAL-1-RESULT.md` to `FINAL-5-RESULT.md` and the root `README.md` for the table, including every false-safe label. Do not read the `replay-sample` rows as results: those replies are hand-made to test the scorer.
 
+## Real photographs
+`real-photos/` (14 development photos) and `real-photos-heldout/` (10 held-out photos, run once) hold real menu photographs from Wikimedia Commons with author and licence (`SOURCES.md`), keys and key hashes, and the reports of every run (`REPORT-*.md`, `COMPARE.md`). `RUNS.md` has the run addresses, the choice rule fixed before the runs, and the final decision. Saved runs are in `runs/saved/` (`real-*`, `held-*`). Scoring needs Node (see `../app/README.md`): `npm test` in `app/` reads `kit/real-photos/keys.json`.
+
 ## What is simulated and what is not yet run
-Simulated:
+Simulated (sets 1 to 5):
 - The menu photos are rendered from text, then distorted (tilt, glare, blur, grain). They are not photos of real menus.
 - The answer keys are written from the menu text and public allergen pages (FDA, FARE, Allergy and Anaphylaxis Australia). Each fact carries its source; facts with no fetched page are marked UNVERIFIED in `ANSWER-KEYS.md`.
 
 Not run:
-- Any real restaurant photo, and any allergist review of the keys.
+- Any allergist review of the keys (the real-photo keys were also written by an AI from the photos).
 - The plain-chat baseline (defined in `baseline/ARM.md`).
 
 ## License

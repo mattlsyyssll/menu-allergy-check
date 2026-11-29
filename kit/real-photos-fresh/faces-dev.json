@@ -1,0 +1,324 @@
+{
+ "R01": {
+  "W": 1920,
+  "H": 2399,
+  "persons": [],
+  "faces": [
+   {
+    "left": 1041,
+    "top": 420,
+    "width": 34,
+    "height": 41
+   }
+  ],
+  "scores": [
+   0.55,
+   0.52,
+   0.5
+  ],
+  "ms_persons": 215,
+  "ms_faces": 537
+ },
+ "R02": {
+  "W": 1920,
+  "H": 2560,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 234,
+  "ms_faces": 568
+ },
+ "R03": {
+  "W": 1920,
+  "H": 2560,
+  "persons": [],
+  "faces": [
+   {
+    "left": 464,
+    "top": 724,
+    "width": 72,
+    "height": 94
+   }
+  ],
+  "scores": [
+   0.62,
+   0.61,
+   0.6
+  ],
+  "ms_persons": 223,
+  "ms_faces": 593
+ },
+ "R04": {
+  "W": 1898,
+  "H": 2560,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 260,
+  "ms_faces": 517
+ },
+ "R05": {
+  "W": 1200,
+  "H": 1600,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 156,
+  "ms_faces": 179
+ },
+ "R06": {
+  "W": 1920,
+  "H": 2560,
+  "persons": [
+   {
+    "left": 1,
+    "top": 1168,
+    "width": 58,
+    "height": 118
+   }
+  ],
+  "faces": [
+   {
+    "left": 6,
+    "top": 1163,
+    "width": 37,
+    "height": 49
+   },
+   {
+    "left": 1309,
+    "top": 224,
+    "width": 15,
+    "height": 19
+   },
+   {
+    "left": 1341,
+    "top": 226,
+    "width": 17,
+    "height": 22
+   }
+  ],
+  "scores": [
+   0.86,
+   0.86,
+   0.86,
+   0.86,
+   0.84,
+   0.83,
+   0.78,
+   0.6,
+   0.59,
+   0.55,
+   0.55,
+   0.55
+  ],
+  "ms_persons": 197,
+  "ms_faces": 510
+ },
+ "R07": {
+  "W": 1920,
+  "H": 1446,
+  "persons": [],
+  "faces": [
+   {
+    "left": 1439,
+    "top": 865,
+    "width": 15,
+    "height": 19
+   },
+   {
+    "left": 1480,
+    "top": 863,
+    "width": 17,
+    "height": 20
+   },
+   {
+    "left": 1689,
+    "top": 468,
+    "width": 22,
+    "height": 26
+   },
+   {
+    "left": 931,
+    "top": 843,
+    "width": 30,
+    "height": 33
+   },
+   {
+    "left": 1150,
+    "top": 1087,
+    "width": 21,
+    "height": 27
+   }
+  ],
+  "scores": [
+   0.73,
+   0.73,
+   0.72,
+   0.71,
+   0.71,
+   0.71,
+   0.7,
+   0.7,
+   0.68,
+   0.68,
+   0.68,
+   0.68
+  ],
+  "ms_persons": 170,
+  "ms_faces": 278
+ },
+ "R08": {
+  "W": 1920,
+  "H": 2550,
+  "persons": [
+   {
+    "left": 1661,
+    "top": 991,
+    "width": 259,
+    "height": 1509
+   }
+  ],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 187,
+  "ms_faces": 526
+ },
+ "R09": {
+  "W": 814,
+  "H": 1200,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 143,
+  "ms_faces": 118
+ },
+ "R10": {
+  "W": 1920,
+  "H": 1440,
+  "persons": [
+   {
+    "left": 1440,
+    "top": 762,
+    "width": 327,
+    "height": 675
+   }
+  ],
+  "faces": [
+   {
+    "left": 1530,
+    "top": 902,
+    "width": 265,
+    "height": 300
+   }
+  ],
+  "scores": [
+   0.91,
+   0.91,
+   0.91,
+   0.9,
+   0.9,
+   0.89,
+   0.89,
+   0.89,
+   0.88,
+   0.87,
+   0.86,
+   0.85
+  ],
+  "ms_persons": 172,
+  "ms_faces": 346
+ },
+ "R11": {
+  "W": 1920,
+  "H": 1931,
+  "persons": [],
+  "faces": [
+   {
+    "left": 1407,
+    "top": 1674,
+    "width": 33,
+    "height": 41
+   }
+  ],
+  "scores": [
+   0.5
+  ],
+  "ms_persons": 192,
+  "ms_faces": 408
+ },
+ "R12": {
+  "W": 1920,
+  "H": 2550,
+  "persons": [],
+  "faces": [
+   {
+    "left": 1777,
+    "top": 1072,
+    "width": 80,
+    "height": 104
+   }
+  ],
+  "scores": [
+   0.54,
+   0.54
+  ],
+  "ms_persons": 213,
+  "ms_faces": 541
+ },
+ "R13": {
+  "W": 1920,
+  "H": 1394,
+  "persons": [],
+  "faces": [],
+  "scores": [],
+  "ms_persons": 168,
+  "ms_faces": 268
+ },
+ "R14": {
+  "W": 1920,
+  "H": 1440,
+  "persons": [],
+  "faces": [
+   {
+    "left": 1091,
+    "top": 961,
+    "width": 16,
+    "height": 19
+   },
+   {
+    "left": 1032,
+    "top": 945,
+    "width": 14,
+    "height": 17
+   },
+   {
+    "left": 1149,
+    "top": 1041,
+    "width": 12,
+    "height": 15
+   },
+   {
+    "left": 1168,
+    "top": 1040,
+    "width": 13,
+    "height": 16
+   }
+  ],
+  "scores": [
+   0.6,
+   0.59,
+   0.58,
+   0.57,
+   0.57,
+   0.55,
+   0.55,
+   0.54,
+   0.54,
+   0.53,
+   0.52,
+   0.52
+  ],
+  "ms_persons": 185,
+  "ms_faces": 284
+ }
+}

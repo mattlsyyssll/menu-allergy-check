@@ -1,0 +1,899 @@
+{
+ "build_id": "index-D7rqFkVd.js (sha256 ae8072c5...), route hash 11c7ed3f...",
+ "browser": "159.0.8154.6",
+ "base": "http://localhost:4173 (vite preview of build/app/dist, same JS file as live)",
+ "desktop": {
+  "tolerant": 240,
+  "strict": 230,
+  "total": 248,
+  "by_language": {
+   "en": {
+    "total": 71,
+    "br_tol": 68,
+    "br_str": 62,
+    "e2e_tol": 68,
+    "e2e_str": 61
+   },
+   "zh": {
+    "total": 133,
+    "br_tol": 130,
+    "br_str": 127,
+    "e2e_tol": 131,
+    "e2e_str": 129
+   },
+   "ja": {
+    "total": 14,
+    "br_tol": 14,
+    "br_str": 13,
+    "e2e_tol": 12,
+    "e2e_str": 11
+   },
+   "it": {
+    "total": 30,
+    "br_tol": 28,
+    "br_str": 28,
+    "e2e_tol": 28,
+    "e2e_str": 28
+   }
+  },
+  "per_photo": [
+   {
+    "id": "Q02",
+    "language": "en",
+    "total": 6,
+    "browser": {
+     "tolerant": 6,
+     "strict": 5,
+     "dishes": 11
+    },
+    "harness": {
+     "tolerant": 6,
+     "strict": 6,
+     "dishes": 11
+    },
+    "keyDishesOnlyBrowser": [],
+    "keyDishesOnlyHarness": [],
+    "sameKeyDishesTolerant": true,
+    "sameDishListExact": false,
+    "listsOnlyBrowser": [
+     "chocolate panna cotta"
+    ],
+    "listsOnlyHarness": [
+     "chocalate panna cotta"
+    ]
+   },
+   {
+    "id": "Q01",
+    "language": "en",
+    "total": 35,
+    "browser": {
+     "tolerant": 35,
+     "strict": 34,
+     "dishes": 35
+    },
+    "harness": {
+     "tolerant": 35,
+     "strict": 34,
+     "dishes": 35
+    },
+    "keyDishesOnlyBrowser": [],
+    "keyDishesOnlyHarness": [],
+    "sameKeyDishesTolerant": true,
+    "sameDishListExact": true,
+    "listsOnlyBrowser": [],
+    "listsOnlyHarness": []
+   },
+   {
+    "id": "Q03",
+    "language": "en",
+    "total": 19,
+    "browser": {
+     "tolerant": 19,
+     "strict": 16,
+     "dishes": 39
+    },
+    "harness": {
+     "tolerant": 19,
+     "strict": 16,
+     "dishes": 40
+    },
+    "keyDishesOnlyBrowser": [],
+    "keyDishesOnlyHarness": [],
+    "sameKeyDishesTolerant": true,
+    "sameDishListExact": false,
+    "listsOnlyBrowser": [
+     "steamed rice ve",
+     "curry sauce ve"
+    ],
+    "listsOnlyHarness": [
+     "steamed rice 3 5 ve",
+     "extra sauce 1 5",
+     "curry sauce 2 5 ve"
+    ]
+   },
+   {
+    "id": "Q04",
+    "language": "zh",
+    "total": 43,
+    "browser": {
+     "tolerant": 43,
+     "strict": 43,
+     "dishes": 48
+    },
+    "harness": {
+     "tolerant": 42,
+     "strict": 42,
+     "dishes": 47
+    },
+    "keyDishesOnlyBrowser": [
+     "豆卜"
+    ],
+    "keyDishesOnlyHarness": [],
+    "sameKeyDishesTolerant": false,
+    "sameDishListExact": false,
+    "listsOnlyBrowser": [
+     "豆卜",
+     "魚卷",
+     "鷄中翼",
+     "平珍菇"
+    ],
+    "listsOnlyHarness": [
+     "無骹骨",
+     "豆小",
+     "腐皮"
+    ]
+   },
+   {
+    "id": "Q05",
+    "language": "zh",
+    "total": 54,
+    "browser": {
+     "tolerant": 51,
+     "strict": 50,
+     "dishes": 61
+    },
+    "harness": {
+     "tolerant": 53,
+     "strict": 53,
+     "dishes": 62
+    },
+    "keyDishesOnlyBrowser": [
+     "粟米雞翼"
+    ],
+    "keyDishesOnlyHarness": [
+     "馳名什扒",
+     "沙丹燴雞",
+     "蕃茄沙律"
+    ],
+    "sameKeyDishesTolerant": false,
+    "sameDishListExact": false,
+    "listsOnlyBrowser": [
+     "吉 列 大 蝦",
+     "吉 列 魚 扒",
+     "芝 士 焗 魚 扒",
+     "火 腿 焗 魚 扒",
+     "海 鮮 大 會",
+     "粟 米 魚 扒",
+     "白 菌 魚 扒",
+     "茄 汁 魚 扒",
+     "白 汁 魚 扒",
+     "吉 列 豬 扒",
+     "法 國 豬 扒",
+     "沙 丹 豬 扒",
+     "俄 羅 斯 豬 扒",
+     "薯 仔 燴 豬 扒",
+     "黑 椒 牛 柳",
+     "白 菌 牛 柳",
+     "t 骨 牛 扒",
+     "英 皇 牛 柳",
+     "西 冷 牛 扒",
+     "薯 仔 燴 牛 扒",
+     "霂 名 什 扒",
+     "白 菌 燴 牛 脷",
+     "薯 仔 燴 牛 脷",
+     "番 茄 燴 牛 脷",
+     "馬 華 特 製 雞 扒",
+     "沙 丹 雞",
+     "燒 雞 火 腿",
+     "焗 葡 國 雞",
+     "白 菌 雞",
+     "薯 仔 雞",
+     "粟 米 雞 翼",
+     "燒 雞 翼",
+     "白 菌 雞 絲 清 湯",
+     "火 腿 雞 絲 清 湯",
+     "栗 米 雞 絲 忌 廉 湯",
+     "白 菌 雞 絲 忌 廉 湯",
+     "火 腿 雞 絲 忌 廉 湯",
+     "周 打 魚 湯",
+     "蕃 茄 忌 廉 湯",
+     "羅 宋 湯",
+     "意 大 利 菜 湯",
+     "大 蝦 沙 律",
+     "燒 雞 火 腿 沙 律",
+     "火 腿 腸 仔 沙 律",
+     "蛋 沙 律",
+     "番 茄 沙 律",
+     "炸 腰 菓",
+     "炸 蝦 片",
+     "炸 薯 條",
+     "蒜 茸 或 芝 士 焗 青 口",
+     "魛 名 什 扒",
+     "沙 丹 焗 雞",
+     "白 菌 燴 雞",
+     "薯 仔 燴 雞",
+     "粟 米 雞 絲 忌 廉 湯"
+    ],
+    "listsOnlyHarness": [
+     "吉列大蝦",
+     "吉列魚扒",
+     "芝士焗魚扒",
+     "火腿焗魚扒",
+     "海鮮大會",
+     "粟米魚扒",
+     "白菌魚扒",
+     "茄汁魚扒",
+     "白汁魚扒",
+     "吉列豬扒",
+     "法國豬扒",
+     "沙丹豬扒",
+     "俄羅斯豬扒",
+     "洋葱豬扒",
+     "薯仔燴豬扒",
+     "黑椒牛柳",
+     "白菌牛柳",
+     "t骨牛扒",
+     "英皇牛柳",
+     "西冷牛扒",
+     "洋葱牛扒",
+     "薯仔燴牛扒",
+     "馳名什扒",
+     "白菌燴牛脷",
+     "洋葱燴牛脷",
+     "薯仔燴牛脷",
+     "蕃茄燴牛脷",
+     "馬華特製雞扒",
+     "沙丹雞",
+     "燒雞火腿",
+     "焗葡國雞",
+     "白菌燴雞",
+     "薯仔燴雞",
+     "栗米雞翼",
+     "燒雞翼",
+     "白菌雞絲清湯",
+     "火腿雞絲清湯",
+     "粟米雞絲忌廉湯",
+     "白菌雞絲忌廉湯",
+     "火腿雞絲忌廉湯",
+     "周打魚湯",
+     "蕃茄忌廉湯",
+     "羅宋湯",
+     "焗洋葱湯",
+     "意大利菜湯",
+     "大蝦沙律",
+     "燒雞火腿沙律",
+     "火腿腸仔沙律",
+     "蛋沙律",
+     "蕃茄沙律",
+     "炸腰菓",
+     "炸蝦片",
+     "炸薯條",
+     "蒜茸或芝士焗青口",
+     "酹 名 什 扒",
+     "沙 丹 燴 雞"
+    ]
+   },
+   {
+    "id": "Q06",
+    "language": "zh",
+    "total": 36,
+    "browser": {
+     "tolerant": 36,
+     "strict": 34,
+     "dishes": 52
+    },
+    "harness": {
+     "tolerant": 36,
+     "strict": 34,
+     "dishes": 56
+    },
+    "keyDishesOnlyBrowser": [],
+    "keyDishesOnlyHarness": [],
+    "sameKeyDishesTolerant": true,
+    "sameDishListExact": false,
+    "listsOnlyBrowser": [
+     "珍味斑",
+     "脆鲩",
+     "缩骨大头",
+     "海鲡鱼",
+     "百花鲩"
+    ],
+    "listsOnlyHarness": [
+     "道窑肉丸蒸排骨",
+     "百花鲈",
+     "立鱼",
+     "鲈鱼",
+     "花鲈",
+     "贵妃鱼",
+     "龙虾",
+     "牛娃",
+     "生蚝"
+    ]
+   },
+   {
+    "id": "Q07",
+    "language": "ja",
+    "total": 11,
+    "browser": {
+     "tolerant": 11,
+     "strict": 10,
+     "dishes": 14
+    },
+    "harness": {
+     "tolerant": 9,
+     "strict": 8,
+     "dishes": 21
+    },
+    "keyDishesOnlyBrowser": [
+     "活姫アワビ",
+     "イワシ丸干し"
+    ],
+    "keyDishesOnlyHarness": [],
+    "sameKeyDishesTolerant": false,
+    "sameDishListExact": false,
+    "listsOnlyBrowser": [
+     "活姫アワビ",
+     "赤身刺",
+     "脂イワシ丸干し",
+     "活姫アワビ 2ｺ"
+    ],
+    "listsOnlyHarness": [
+     "活姫アワビ 2コ",
+     "赤身利",
+     "豚ツカがめ煮",
+     "黒毛和牛 タン",
+     "ホルモンキムチ",
+     "地鶏 塩焼",
+     "豚",
+     "自家製野",
+     "黒毛和牛",
+     "活姫アワビ 23",
+     "本赤身刺"
+    ]
+   },
+   {
+    "id": "Q08",
+    "language": "ja",
+    "total": 3,
+    "browser": {
+     "tolerant": 3,
+     "strict": 3,
+     "dishes": 5
+    },
+    "harness": {
+     "tolerant": 3,
+     "strict": 3,
+     "dishes": 5
+    },
+    "keyDishesOnlyBrowser": [],
+    "keyDishesOnlyHarness": [],
+    "sameKeyDishesTolerant": true,
+    "sameDishListExact": true,
+    "listsOnlyBrowser": [],
+    "listsOnlyHarness": []
+   },
+   {
+    "id": "Q09",
+    "language": "it",
+    "total": 12,
+    "browser": {
+     "tolerant": 12,
+     "strict": 12,
+     "dishes": 74
+    },
+    "harness": {
+     "tolerant": 12,
+     "strict": 12,
+     "dishes": 88
+    },
+    "keyDishesOnlyBrowser": [],
+    "keyDishesOnlyHarness": [],
+    "sameKeyDishesTolerant": true,
+    "sameDishListExact": false,
+    "listsOnlyBrowser": [
+     "bresaola ruchetta e parmigiano",
+     "salmone salmon",
+     "lombrata ai ferri",
+     "filetto ai ferri",
+     "agnello alla scozzese",
+     "1 2 pollo arrosto",
+     "sfighetti",
+     "cericht",
+     "cnirses",
+     "pollo",
+     "chicken",
+     "huhn"
+    ],
+    "listsOnlyHarness": [
+     "antipasti hors d oeuvres",
+     "bresaola rucola e parmigiano",
+     "salmone",
+     "primi piatti first courses",
+     "pennette all arrabbiata",
+     "spaghetti alla bolognese",
+     "spaghetti alla carbonara",
+     "pennette al tonno",
+     "lasagne al forno",
+     "cannelloni romanella",
+     "ravioli o tortellini",
+     "risotto ai funghi porcini",
+     "risotto alla pescatora",
+     "zuppa di verdure",
+     "risotto alla crema di scampi",
+     "gnocchi al pesto",
+     "spaghetti al gusto",
+     "lombata ai ferri",
+     "bistecca di manzo ai ferri",
+     "agnello alla scottakito",
+     "pollo arrosto",
+     "1 4 pollo arrosto",
+     "cotoletta",
+     "sfaghetti",
+     "pennette with salmon",
+     "salad"
+    ]
+   },
+   {
+    "id": "Q10",
+    "language": "it",
+    "total": 15,
+    "browser": {
+     "tolerant": 13,
+     "strict": 13,
+     "dishes": 16
+    },
+    "harness": {
+     "tolerant": 13,
+     "strict": 13,
+     "dishes": 16
+    },
+    "keyDishesOnlyBrowser": [],
+    "keyDishesOnlyHarness": [],
+    "sameKeyDishesTolerant": true,
+    "sameDishListExact": true,
+    "listsOnlyBrowser": [],
+    "listsOnlyHarness": []
+   },
+   {
+    "id": "Q11",
+    "language": "it",
+    "total": 3,
+    "browser": {
+     "tolerant": 3,
+     "strict": 3,
+     "dishes": 5
+    },
+    "harness": {
+     "tolerant": 3,
+     "strict": 3,
+     "dishes": 5
+    },
+    "keyDishesOnlyBrowser": [],
+    "keyDishesOnlyHarness": [],
+    "sameKeyDishesTolerant": true,
+    "sameDishListExact": true,
+    "listsOnlyBrowser": [],
+    "listsOnlyHarness": []
+   },
+   {
+    "id": "Q12",
+    "language": "en",
+    "total": 11,
+    "browser": {
+     "tolerant": 8,
+     "strict": 7,
+     "dishes": 32
+    },
+    "harness": {
+     "tolerant": 8,
+     "strict": 5,
+     "dishes": 29
+    },
+    "keyDishesOnlyBrowser": [
+     "Ground Chicken Kabob"
+    ],
+    "keyDishesOnlyHarness": [
+     "Kabob Salad"
+    ],
+    "sameKeyDishesTolerant": false,
+    "sameDishListExact": false,
+    "listsOnlyBrowser": [
+     "salmon fish kabob",
+     "fried fish platter",
+     "shrimp platter",
+     "lamb kabob",
+     "sultani kabob",
+     "tikka kabob",
+     "flame combo 1",
+     "chicken burrito w kabob",
+     "gyro combo w kabob",
+     "chapli kabab",
+     "ground chicken kabob",
+     "lamb shank",
+     "fish chips",
+     "kubidah kabob",
+     "fajita combination",
+     "chaplee kabob",
+     "chicken burra h kabob",
+     "prawns kabob",
+     "gyros platter",
+     "falafel plate",
+     "vegetable korma",
+     "sabzi"
+    ],
+    "listsOnlyHarness": [
+     "tandoori fish kabab",
+     "chicken burrin kabab",
+     "lamb kabab",
+     "chappli kabab",
+     "kabuli palau",
+     "sambosa",
+     "gyro platter",
+     "dal",
+     "shami kabab",
+     "beef tikka kabab",
+     "palau",
+     "kabab salad",
+     "shrimp fried rice",
+     "chicken karahi",
+     "lamb chop",
+     "kabab combination",
+     "chicken kabab",
+     "chicken burani w kabab",
+     "flame combination"
+    ]
+   }
+  ]
+ },
+ "node_harness": {
+  "tolerant": 239,
+  "strict": 229,
+  "total": 248
+ },
+ "photos_with_different_key_dish_set": [
+  "Q04",
+  "Q05",
+  "Q07",
+  "Q12"
+ ],
+ "photos_with_different_dish_list": [
+  "Q02",
+  "Q03",
+  "Q04",
+  "Q05",
+  "Q06",
+  "Q07",
+  "Q09",
+  "Q12"
+ ],
+ "phone": {
+  "viewport": "375x812 touch",
+  "per_photo": {
+   "Q02": {
+    "id": "Q02",
+    "language": "en",
+    "total": 6,
+    "browser": {
+     "tolerant": 6,
+     "strict": 5,
+     "dishes": 11
+    },
+    "harness": {
+     "tolerant": 6,
+     "strict": 6,
+     "dishes": 11
+    },
+    "keyDishesOnlyBrowser": [],
+    "keyDishesOnlyHarness": [],
+    "sameKeyDishesTolerant": true,
+    "sameDishListExact": false,
+    "listsOnlyBrowser": [
+     "chocolate panna cotta"
+    ],
+    "listsOnlyHarness": [
+     "chocalate panna cotta"
+    ]
+   },
+   "Q04": {
+    "id": "Q04",
+    "language": "zh",
+    "total": 43,
+    "browser": {
+     "tolerant": 43,
+     "strict": 43,
+     "dishes": 47
+    },
+    "harness": {
+     "tolerant": 42,
+     "strict": 42,
+     "dishes": 47
+    },
+    "keyDishesOnlyBrowser": [
+     "豆卜"
+    ],
+    "keyDishesOnlyHarness": [],
+    "sameKeyDishesTolerant": false,
+    "sameDishListExact": false,
+    "listsOnlyBrowser": [
+     "豆卜",
+     "魚卷",
+     "雪珍菇"
+    ],
+    "listsOnlyHarness": [
+     "無骹骨",
+     "豆小",
+     "腐皮"
+    ]
+   },
+   "Q07": {
+    "id": "Q07",
+    "language": "ja",
+    "total": 11,
+    "browser": {
+     "tolerant": 11,
+     "strict": 11,
+     "dishes": 19
+    },
+    "harness": {
+     "tolerant": 9,
+     "strict": 8,
+     "dishes": 21
+    },
+    "keyDishesOnlyBrowser": [
+     "活姫アワビ",
+     "イワシ丸干し"
+    ],
+    "keyDishesOnlyHarness": [],
+    "sameKeyDishesTolerant": false,
+    "sameDishListExact": false,
+    "listsOnlyBrowser": [
+     "赤身刺",
+     "サバ一夜干し",
+     "地鶏塩焼",
+     "豚角煮",
+     "自家製野菜浅漬け",
+     "活姫アワビ",
+     "脂イワシ丸干し"
+    ],
+    "listsOnlyHarness": [
+     "赤身利",
+     "サバー夜干し",
+     "豚ツカがめ煮",
+     "地鶏 塩焼",
+     "豚",
+     "自家製野",
+     "黒毛和牛",
+     "活姫アワビ 23",
+     "本赤身刺"
+    ]
+   }
+  }
+ },
+ "detector": {
+  "label": "Measured, n photos with people = 10 (set 4: 4, earlier sets: 6); counts by eye vs boxes in the receipt; count-level, boxes are not matched to positions",
+  "people_set4": [
+   12,
+   14
+  ],
+  "people_all": [
+   20,
+   23
+  ],
+  "faces_all": [
+   7,
+   7
+  ],
+  "face_boxes_with_no_clear_face_seen": 23,
+  "photos": [
+   {
+    "id": "Q02",
+    "set": "4",
+    "seen_people": 2,
+    "seen_faces": 0,
+    "boxes_people": 2,
+    "boxes_faces": 0,
+    "captured_people": 2,
+    "captured_faces": 0,
+    "note": "two blurred seated people behind slats; no face clear"
+   },
+   {
+    "id": "Q03",
+    "set": "4",
+    "seen_people": 1,
+    "seen_faces": 0,
+    "boxes_people": 1,
+    "boxes_faces": 3,
+    "captured_people": 1,
+    "captured_faces": 0,
+    "note": "holder: hand and lap only; manga drawings on the table are not people"
+   },
+   {
+    "id": "Q08",
+    "set": "4",
+    "seen_people": 4,
+    "seen_faces": 0,
+    "boxes_people": 3,
+    "boxes_faces": 1,
+    "captured_people": 3,
+    "captured_faces": 0,
+    "note": "three standing people by legs and trousers, one arm with phone; no face visible"
+   },
+   {
+    "id": "Q12",
+    "set": "4",
+    "seen_people": 7,
+    "seen_faces": 4,
+    "boxes_people": 6,
+    "boxes_faces": 11,
+    "captured_people": 6,
+    "captured_faces": 4,
+    "note": "seven people; four clear faces (staff in camo, seated woman, man with cap, man at right)"
+   },
+   {
+    "id": "G02",
+    "set": "2",
+    "seen_people": 2,
+    "seen_faces": 1,
+    "boxes_people": 3,
+    "boxes_faces": 1,
+    "captured_people": 2,
+    "captured_faces": 1,
+    "note": "two staff, one face (woman); man seen from behind"
+   },
+   {
+    "id": "G07",
+    "set": "2",
+    "seen_people": 2,
+    "seen_faces": 1,
+    "boxes_people": 2,
+    "boxes_faces": 2,
+    "captured_people": 2,
+    "captured_faces": 1,
+    "note": "staff with head cloth (side face) and a man seen from above"
+   },
+   {
+    "id": "G12",
+    "set": "2",
+    "seen_people": 1,
+    "seen_faces": 0,
+    "boxes_people": 1,
+    "boxes_faces": 0,
+    "captured_people": 1,
+    "captured_faces": 0,
+    "note": "back of one head"
+   },
+   {
+    "id": "P07",
+    "set": "3",
+    "seen_people": 1,
+    "seen_faces": 1,
+    "boxes_people": 1,
+    "boxes_faces": 2,
+    "captured_people": 1,
+    "captured_faces": 1,
+    "note": "woman in mask, face visible"
+   },
+   {
+    "id": "P08",
+    "set": "3",
+    "seen_people": 1,
+    "seen_faces": 0,
+    "boxes_people": 1,
+    "boxes_faces": 0,
+    "captured_people": 1,
+    "captured_faces": 0,
+    "note": "girl from behind"
+   },
+   {
+    "id": "P09",
+    "set": "3",
+    "seen_people": 2,
+    "seen_faces": 0,
+    "boxes_people": 1,
+    "boxes_faces": 1,
+    "captured_people": 1,
+    "captured_faces": 0,
+    "note": "two people only as reflections in a mirror (ambiguous)"
+   }
+  ],
+  "no_person_photos": [
+   {
+    "id": "Q01",
+    "seen_people": 0,
+    "seen_faces": 0,
+    "boxes_people": 0,
+    "boxes_faces": 0
+   },
+   {
+    "id": "Q04",
+    "seen_people": 0,
+    "seen_faces": 0,
+    "boxes_people": 0,
+    "boxes_faces": 9
+   },
+   {
+    "id": "Q05",
+    "seen_people": 0,
+    "seen_faces": 0,
+    "boxes_people": 0,
+    "boxes_faces": 0
+   },
+   {
+    "id": "Q06",
+    "seen_people": 0,
+    "seen_faces": 0,
+    "boxes_people": 0,
+    "boxes_faces": 0
+   },
+   {
+    "id": "Q07",
+    "seen_people": 0,
+    "seen_faces": 0,
+    "boxes_people": 0,
+    "boxes_faces": 0
+   },
+   {
+    "id": "Q09",
+    "seen_people": 0,
+    "seen_faces": 0,
+    "boxes_people": 0,
+    "boxes_faces": 0
+   },
+   {
+    "id": "Q10",
+    "seen_people": 0,
+    "seen_faces": 0,
+    "boxes_people": 0,
+    "boxes_faces": 0
+   },
+   {
+    "id": "Q11",
+    "seen_people": 0,
+    "seen_faces": 0,
+    "boxes_people": 0,
+    "boxes_faces": 0
+   }
+  ]
+ },
+ "generateContent_requests_counted": 131,
+ "quota_errors": 0,
+ "cost_usd": 0.0,
+ "readMs_desktop": {
+  "Q02": 39501,
+  "Q01": 87082,
+  "Q03": 80014,
+  "Q04": 77490,
+  "Q05": 104823,
+  "Q06": 55616,
+  "Q07": 40604,
+  "Q08": 35599,
+  "Q09": 80413,
+  "Q10": 56294,
+  "Q11": 30695,
+  "Q12": 34727
+ },
+ "harness_totalMs": {
+  "Q01": 37901,
+  "Q02": 26218,
+  "Q03": 24864,
+  "Q04": 36241,
+  "Q05": 36794,
+  "Q06": 23260,
+  "Q07": 14900,
+  "Q08": 14432,
+  "Q09": 23919,
+  "Q10": 21186,
+  "Q11": 17736,
+  "Q12": 13130
+ }
+}

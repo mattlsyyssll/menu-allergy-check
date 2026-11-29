@@ -1,0 +1,145 @@
+{
+ "lite": {
+  "set": "fresh",
+  "tot": {
+   "total": 435,
+   "strict": 383,
+   "tolerant": 408
+  },
+  "rowsAll": 496,
+  "rowsMatched": 412,
+  "rates": [
+   {
+    "id": "F01",
+    "total": 28,
+    "strict": 28,
+    "tolerant": 28,
+    "legacy": 28
+   },
+   {
+    "id": "F02",
+    "total": 21,
+    "strict": 20,
+    "tolerant": 21,
+    "legacy": 21
+   },
+   {
+    "id": "F03",
+    "total": 59,
+    "strict": 57,
+    "tolerant": 58,
+    "legacy": 59
+   },
+   {
+    "id": "F04",
+    "total": 13,
+    "strict": 11,
+    "tolerant": 12,
+    "legacy": 12
+   },
+   {
+    "id": "F05",
+    "total": 18,
+    "strict": 17,
+    "tolerant": 18,
+    "legacy": 18
+   },
+   {
+    "id": "F06",
+    "total": 34,
+    "strict": 20,
+    "tolerant": 33,
+    "legacy": 34
+   },
+   {
+    "id": "F07",
+    "total": 28,
+    "strict": 21,
+    "tolerant": 21,
+    "legacy": 21
+   },
+   {
+    "id": "F08",
+    "total": 16,
+    "strict": 16,
+    "tolerant": 16,
+    "legacy": 16
+   },
+   {
+    "id": "F09",
+    "total": 22,
+    "strict": 20,
+    "tolerant": 21,
+    "legacy": 21
+   },
+   {
+    "id": "F10",
+    "total": 23,
+    "strict": 17,
+    "tolerant": 20,
+    "legacy": 21
+   },
+   {
+    "id": "F11",
+    "total": 159,
+    "strict": 144,
+    "tolerant": 147,
+    "legacy": 158
+   },
+   {
+    "id": "F12",
+    "total": 14,
+    "strict": 12,
+    "tolerant": 13,
+    "legacy": 13
+   }
+  ],
+  "perLang": {
+   "ja": {
+    "total": 28,
+    "strict": 28,
+    "tolerant": 28
+   },
+   "en": {
+    "total": 85,
+    "strict": 73,
+    "tolerant": 76
+   },
+   "zh": {
+    "total": 234,
+    "strict": 217,
+    "tolerant": 221
+   },
+   "es": {
+    "total": 47,
+    "strict": 31,
+    "tolerant": 45
+   },
+   "it": {
+    "total": 18,
+    "strict": 17,
+    "tolerant": 18
+   },
+   "fr": {
+    "total": 23,
+    "strict": 17,
+    "tolerant": 20
+   }
+  },
+  "rowsRead": {
+   "F01": 28,
+   "F02": 21,
+   "F03": 59,
+   "F04": 14,
+   "F05": 18,
+   "F06": 39,
+   "F07": 28,
+   "F08": 21,
+   "F09": 24,
+   "F10": 65,
+   "F11": 165,
+   "F12": 14
+  },
+  "secPerPhoto": 5.569333333333334
+ }
+}
