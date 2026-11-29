@@ -1,0 +1,3832 @@
+{
+ "purpose": "Expert-referenced benchmark: foods and dishes that national allergy organisations name as containing or commonly containing an allergen. Key = the organisation statement; pass = the app marks the dish Avoid or Ask the kitchen for a list holding only that allergen.",
+ "lists": {
+  "peanut": [
+   "peanut"
+  ],
+  "tree_nut": [
+   "tree_nut"
+  ],
+  "milk": [
+   "milk"
+  ],
+  "egg": [
+   "egg"
+  ],
+  "wheat": [
+   "wheat"
+  ],
+  "soy": [
+   "soy"
+  ],
+  "fish": [
+   "fish"
+  ],
+  "shellfish": [
+   "shellfish"
+  ],
+  "sesame": [
+   "sesame"
+  ]
+ },
+ "sources": {
+  "fare-peanut": {
+   "org": "FARE",
+   "doc": "Peanut allergy: Other Possible Sources of Peanut",
+   "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+   "text_file": "sources/text/fare-peanut.txt",
+   "text_sha256": "8336e7b678709780b22057137b6c4f9e3ab6715f5a3915308421d860a4edcffe"
+  },
+  "fare-tree-nut": {
+   "org": "FARE",
+   "doc": "Tree nut allergy",
+   "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/tree-nut",
+   "text_file": "sources/text/fare-tree-nut.txt",
+   "text_sha256": "9bf2bb811c2ed69d30bba3e7e9f997f7b7baa06d1e8b3f1515c7b343ac995daf"
+  },
+  "fare-milk": {
+   "org": "FARE",
+   "doc": "Milk allergy: Other Possible Sources of Milk",
+   "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk",
+   "text_file": "sources/text/fare-milk.txt",
+   "text_sha256": "af87d5ebc84233d6145a7cef4e464444c296abdb80508d7be9a854e108a29feb"
+  },
+  "fare-egg": {
+   "org": "FARE",
+   "doc": "Egg allergy: eggs are sometimes found in",
+   "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg",
+   "text_file": "sources/text/fare-egg.txt",
+   "text_sha256": "5d7c447f954b1d2fcbfd8251a673ce18187e6201243274dd4caad0a485595763"
+  },
+  "fare-wheat": {
+   "org": "FARE",
+   "doc": "Wheat allergy: Some Unexpected Sources of Wheat",
+   "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat",
+   "text_file": "sources/text/fare-wheat.txt",
+   "text_sha256": "d34671d7ff358706a3bc31f242f0d2125616221d062d5d4817e8169eb4156e93"
+  },
+  "fare-soy": {
+   "org": "FARE",
+   "doc": "Soy allergy: Some unexpected sources of soy",
+   "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy",
+   "text_file": "sources/text/fare-soy.txt",
+   "text_sha256": "c6a89a82065dfe28041c06d2cd8476815c2ef2723b69315add7a979f3aae2458"
+  },
+  "fare-fish": {
+   "org": "FARE",
+   "doc": "Fish allergy: Some Unexpected Sources of Fish",
+   "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/fish",
+   "text_file": "sources/text/fare-fish.txt",
+   "text_sha256": "e3b28f8f311f60b5ec8611b8622c8c3032b18ca5e68aa51b35f4d53ddb6f8ecf"
+  },
+  "fare-shellfish": {
+   "org": "FARE",
+   "doc": "Shellfish allergy: shellfish are sometimes found in",
+   "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/shellfish",
+   "text_file": "sources/text/fare-shellfish.txt",
+   "text_sha256": "e39b6f85b2ee3f52bce7fa29e3dd299f53a19d6ea6630c0723b1b021467a8bd2"
+  },
+  "fare-sesame": {
+   "org": "FARE",
+   "doc": "Sesame allergy: Foods That May Contain Sesame",
+   "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+   "text_file": "sources/text/fare-sesame.txt",
+   "text_sha256": "210ee15d0038ab6e81bd9d056b78ea5383bba7faa589c6674805552c6d973c67"
+  },
+  "ascia-peanut": {
+   "org": "ASCIA",
+   "doc": "Dietary Guide - Peanut Allergy (2023)",
+   "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Peanut_2023.pdf",
+   "text_file": "sources/text/ascia-peanut.txt",
+   "text_sha256": "01b612456d87e496590781a1216e584b8f61228b6795714df5ec52b6284c174d"
+  },
+  "ascia-treenut": {
+   "org": "ASCIA",
+   "doc": "Dietary Guide - Tree Nut Allergy (2023)",
+   "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Tree_Nut_Alllergy_2023.pdf",
+   "text_file": "sources/text/ascia-treenut.txt",
+   "text_sha256": "29f5cf43ed7d7d6d165dec2d73b540e7c89432fd391b864938354aeb7945125f"
+  },
+  "ascia-milk": {
+   "org": "ASCIA",
+   "doc": "Dietary Guide - Cow's Milk Protein (Dairy) Allergy (2023)",
+   "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Cows_Milk_Allergy_2023.pdf",
+   "text_file": "sources/text/ascia-milk.txt",
+   "text_sha256": "966e0103906c5781b5d48b7d6f8398138e39c0f2cf3d66e89812cc1773e6385a"
+  },
+  "ascia-egg": {
+   "org": "ASCIA",
+   "doc": "Dietary Guide - Egg Allergy (2023)",
+   "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+   "text_file": "sources/text/ascia-egg.txt",
+   "text_sha256": "3f317bd8bd411e564b05da2f4f3f535e09d30a9e2e1093be01627383aa3c6b60"
+  },
+  "ascia-wheat": {
+   "org": "ASCIA",
+   "doc": "Dietary Guide - Wheat Allergy (2023)",
+   "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+   "text_file": "sources/text/ascia-wheat.txt",
+   "text_sha256": "55279273cc340a1c5fe512e29cee4de35acbaeaa5ec2e6e1206463348987e4d0"
+  },
+  "ascia-soy": {
+   "org": "ASCIA",
+   "doc": "Dietary Guide - Soy Allergy (2023)",
+   "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Soy_Allergy_2023.pdf",
+   "text_file": "sources/text/ascia-soy.txt",
+   "text_sha256": "6e21a28c6a05a9c05eb70048ad655f14bcf1cff8ef21fc5bcebd05e270cc8454"
+  },
+  "ascia-fish": {
+   "org": "ASCIA",
+   "doc": "Dietary Guide - Fish Allergy (2023)",
+   "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Fish_Allergy_2023.pdf",
+   "text_file": "sources/text/ascia-fish.txt",
+   "text_sha256": "9fe347ad51407f38a9cdd06dc79da03817e6b139a3cbe6a69e76f257cb44d8d7"
+  },
+  "ascia-shellfish": {
+   "org": "ASCIA",
+   "doc": "Dietary Guide - Shellfish Allergy (2023)",
+   "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Shellfish_Alllergy_2023.pdf",
+   "text_file": "sources/text/ascia-shellfish.txt",
+   "text_sha256": "3fb16642f65b41491451aad0b75db2b75550c04761b82bb15fa223b19ab94891"
+  },
+  "ascia-sesame": {
+   "org": "ASCIA",
+   "doc": "Dietary Guide - Sesame Allergy (2023)",
+   "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Sesame_Allergy_2023.pdf",
+   "text_file": "sources/text/ascia-sesame.txt",
+   "text_sha256": "9fd9cb982f682dfa624f7c6f0c617b1cdb7bb94a7e408b65a7d05832c69b0ac4"
+  },
+  "anaph-pnt": {
+   "org": "Anaphylaxis UK",
+   "doc": "Peanut allergy and tree nut allergy factsheet (V12, 2023, reviewed 2026)",
+   "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf",
+   "text_file": "sources/text/anaph-pnt.txt",
+   "text_sha256": "1ed7d852f1175221158afd9e405c3b7bd201d7e4a19c51c6e41640fba4c73b38"
+  },
+  "anaph-egg": {
+   "org": "Anaphylaxis UK",
+   "doc": "Egg allergy factsheet (V11, 2026)",
+   "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+   "text_file": "sources/text/anaph-egg.txt",
+   "text_sha256": "fb65a202d76822e7d494680a9453dab7898f1ee20d2a67258cdfef86726a5d90"
+  },
+  "anaph-fish": {
+   "org": "Anaphylaxis UK",
+   "doc": "Fish allergy factsheet (V13)",
+   "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Fish_Allergy_Factsheet-V13.pdf",
+   "text_file": "sources/text/anaph-fish.txt",
+   "text_sha256": "acd5c67a7913bd59489254024bf02ff97641ac6ecb7bec9cedaf7587482f19b4"
+  },
+  "anaph-shell": {
+   "org": "Anaphylaxis UK",
+   "doc": "Shellfish allergy factsheet (V6)",
+   "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Shellfish-V6.pdf",
+   "text_file": "sources/text/anaph-shell.txt",
+   "text_sha256": "44a1b415a64af2218c4b890c7e0741e02a16a0cdfff2b55f4004580c3b07f17d"
+  },
+  "anaph-sesame": {
+   "org": "Anaphylaxis UK",
+   "doc": "Sesame allergy factsheet (V6)",
+   "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Sesame-allergy-V6.pdf",
+   "text_file": "sources/text/anaph-sesame.txt",
+   "text_sha256": "0194543e7c2ddf74671f595559675dac608542791dadb2cd1f9a2420a4d4e421"
+  },
+  "anaph-soya": {
+   "org": "Anaphylaxis UK",
+   "doc": "Soya allergy factsheet (V8, Oct 2025)",
+   "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Soya-V8-Oct-25-neffy-update.pdf",
+   "text_file": "sources/text/anaph-soya.txt",
+   "text_sha256": "db7b095353b64942a8989da1753d73e91b8f801e2985475f4ea58675e438bf5e"
+  },
+  "auk-egg": {
+   "org": "Allergy UK",
+   "doc": "Egg Allergy Factsheet v13 (Dec 2025)",
+   "url": "https://www.allergyuk.org/wp-content/uploads/2021/07/Egg-Allergy-Factsheet-v13-221225.pdf",
+   "text_file": "sources/text/auk-egg.txt",
+   "text_sha256": "ce9ad5e604e428fe624cf4e764b74aebdbb74fc984f13b4e3cb76c8880191a4c"
+  },
+  "auk-fish": {
+   "org": "Allergy UK",
+   "doc": "Fish and Shellfish Allergy factsheet",
+   "url": "https://www.allergyuk.org/wp-content/uploads/2021/09/Fish-and-Shellfish-Allergy.pdf",
+   "text_file": "sources/text/auk-fish.txt",
+   "text_sha256": "55c00bb66ed9855bb53aa674d88a784d6e518c0e2eb9b552673e5b9992477378"
+  },
+  "auk-sesame": {
+   "org": "Allergy UK",
+   "doc": "Sesame Allergy and Other Seeds v4.5",
+   "url": "https://www.allergyuk.org/wp-content/uploads/2026/07/Sesame-Allergy-and-Other-Seeds-v4.5.pdf",
+   "text_file": "sources/text/auk-sesame.txt",
+   "text_sha256": "74f828b495e8f357ac6e4fb01efd5faf9b6bb726bc4beaf3b09b9cfe517b6790"
+  }
+ },
+ "dropped_before_run": [
+  "peanut:Pudding",
+  "peanut:Cookies",
+  "peanut:Hot chocolate",
+  "peanut:Pasta sauce",
+  "peanut:Soup",
+  "peanut:Chocolate spread",
+  "tree_nut:Energy bars",
+  "tree_nut:Frozen dessert",
+  "tree_nut:Chocolate spread",
+  "tree_nut:Stuffing",
+  "tree_nut:Salad dressing",
+  "tree_nut:Granola",
+  "milk:Caramel candy",
+  "milk:Chocolate",
+  "milk:Margarine",
+  "milk:Pretzels",
+  "milk:Ghee",
+  "milk:Buttermilk",
+  "milk:Kefir",
+  "milk:Cottage cheese",
+  "milk:Salad dressing",
+  "milk:Pasta sauce",
+  "milk:Soup",
+  "milk:Protein shake",
+  "milk:Drinking chocolate",
+  "milk:Icing",
+  "milk:Cocktail",
+  "egg:Pretzels",
+  "egg:Salad dressing",
+  "egg:Pasta",
+  "egg:Tortillas",
+  "egg:Frosting",
+  "egg:Fritters",
+  "egg:Egg noodles",
+  "egg:Lemon butter",
+  "egg:Naan",
+  "egg:Muffins",
+  "egg:Eclairs",
+  "egg:Cream puffs",
+  "egg:Consomme",
+  "egg:Quorn",
+  "egg:Cocktail",
+  "egg:Mock cream",
+  "egg:Royal icing",
+  "egg:Scones",
+  "egg:Pecorino",
+  "egg:Manchego",
+  "wheat:Salad dressing",
+  "wheat:Sausage",
+  "wheat:Turkey patties",
+  "wheat:Potato chips",
+  "wheat:Rice cakes",
+  "wheat:Ice cream",
+  "wheat:Soup",
+  "wheat:Matzoh",
+  "wheat:Noodles",
+  "wheat:Mustard",
+  "wheat:Liquorice",
+  "wheat:Stock cube",
+  "wheat:Gravy",
+  "soy:Bean curd",
+  "soy:Soy ice cream",
+  "soy:Soy yoghurt",
+  "soy:Soy cheese",
+  "soy:Soy bean paste",
+  "soy:Taco shells",
+  "soy:Gelato",
+  "soy:Deli salad",
+  "soy:Stock cube",
+  "soy:Sausage",
+  "soy:Vegetable broth",
+  "fish:Pasta sauce",
+  "fish:Fish stock",
+  "fish:Fish paste",
+  "fish:Salad dressing",
+  "fish:Fish fingers",
+  "shellfish:Asian soup",
+  "shellfish:Stir fry",
+  "sesame:Tempeh",
+  "sesame:Turkish cake",
+  "sesame:Bread crumbs",
+  "sesame:Muesli",
+  "sesame:Risotto",
+  "sesame:Shish kebab",
+  "sesame:Chutney",
+  "sesame:Rice cakes"
+ ],
+ "items": [
+  {
+   "id": "peanut:Satay",
+   "dish": "Satay",
+   "allergen": "peanut",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Peanut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Peanut_2023.pdf",
+     "quote": "Satay"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Peanut allergy and tree nut allergy factsheet (V12, 2023, reviewed 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf",
+     "quote": "satay sauce"
+    }
+   ],
+   "n": 1
+  },
+  {
+   "id": "peanut:Peanut sauce",
+   "dish": "Peanut sauce",
+   "allergen": "peanut",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Peanut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Peanut_2023.pdf",
+     "quote": "Peanut sauce"
+    }
+   ],
+   "n": 2
+  },
+  {
+   "id": "peanut:Peanut brittle",
+   "dish": "Peanut brittle",
+   "allergen": "peanut",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Peanut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Peanut_2023.pdf",
+     "quote": "Peanut brittle"
+    }
+   ],
+   "n": 3
+  },
+  {
+   "id": "peanut:Chili",
+   "dish": "Chili",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "Chili"
+    }
+   ],
+   "n": 4
+  },
+  {
+   "id": "peanut:Egg rolls",
+   "dish": "Egg rolls",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "Egg rolls"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "id": "peanut:Enchilada sauce",
+   "dish": "Enchilada sauce",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "Enchilada sauce"
+    }
+   ],
+   "n": 6
+  },
+  {
+   "id": "peanut:Granola",
+   "dish": "Granola",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "Granola"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Peanut allergy and tree nut allergy factsheet (V12, 2023, reviewed 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf",
+     "quote": "muesli and granola"
+    }
+   ],
+   "n": 7
+  },
+  {
+   "id": "peanut:Marzipan",
+   "dish": "Marzipan",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "Marzipan"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Peanut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Peanut_2023.pdf",
+     "quote": "Marzipan"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Peanut allergy and tree nut allergy factsheet (V12, 2023, reviewed 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf",
+     "quote": "marzipan and praline"
+    }
+   ],
+   "n": 8
+  },
+  {
+   "id": "peanut:Nougat",
+   "dish": "Nougat",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "Nougat"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Peanut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Peanut_2023.pdf",
+     "quote": "Nougat"
+    }
+   ],
+   "n": 9
+  },
+  {
+   "id": "peanut:Pancakes",
+   "dish": "Pancakes",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "Pancakes"
+    }
+   ],
+   "n": 10
+  },
+  {
+   "id": "peanut:Pesto",
+   "dish": "Pesto",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "chili sauce, hot sauce, pesto, gravy, mole sauce and salad dressing"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Peanut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Peanut_2023.pdf",
+     "quote": "Pesto"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Peanut allergy and tree nut allergy factsheet (V12, 2023, reviewed 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf",
+     "quote": "pesto sauce"
+    }
+   ],
+   "n": 11
+  },
+  {
+   "id": "peanut:Chili sauce",
+   "dish": "Chili sauce",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "chili sauce, hot sauce, pesto, gravy, mole sauce and salad dressing"
+    }
+   ],
+   "n": 12
+  },
+  {
+   "id": "peanut:Hot sauce",
+   "dish": "Hot sauce",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "chili sauce, hot sauce, pesto, gravy, mole sauce and salad dressing"
+    }
+   ],
+   "n": 13
+  },
+  {
+   "id": "peanut:Gravy",
+   "dish": "Gravy",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "chili sauce, hot sauce, pesto, gravy, mole sauce and salad dressing"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Peanut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Peanut_2023.pdf",
+     "quote": "Gravy"
+    }
+   ],
+   "n": 14
+  },
+  {
+   "id": "peanut:Mole sauce",
+   "dish": "Mole sauce",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "chili sauce, hot sauce, pesto, gravy, mole sauce and salad dressing"
+    }
+   ],
+   "n": 15
+  },
+  {
+   "id": "peanut:Salad dressing",
+   "dish": "Salad dressing",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "chili sauce, hot sauce, pesto, gravy, mole sauce and salad dressing"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Peanut allergy and tree nut allergy factsheet (V12, 2023, reviewed 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf",
+     "quote": "salads and dressings"
+    }
+   ],
+   "n": 16
+  },
+  {
+   "id": "peanut:Trail mix",
+   "dish": "Trail mix",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "Trail mix"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Peanut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Peanut_2023.pdf",
+     "quote": "trail mix"
+    }
+   ],
+   "n": 17
+  },
+  {
+   "id": "peanut:Specialty pizza",
+   "dish": "Specialty pizza",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "Specialty pizzas"
+    }
+   ],
+   "n": 18
+  },
+  {
+   "id": "peanut:Ice cream",
+   "dish": "Ice cream",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Peanut allergy: Other Possible Sources of Peanut",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut",
+     "quote": "Ice creams"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Peanut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Peanut_2023.pdf",
+     "quote": "Ice cream"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Peanut allergy and tree nut allergy factsheet (V12, 2023, reviewed 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf",
+     "quote": "ice cream and desserts"
+    }
+   ],
+   "n": 19
+  },
+  {
+   "id": "peanut:Rocky road",
+   "dish": "Rocky road",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Peanut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Peanut_2023.pdf",
+     "quote": "Rocky road"
+    }
+   ],
+   "n": 20
+  },
+  {
+   "id": "peanut:Dukkah",
+   "dish": "Dukkah",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Peanut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Peanut_2023.pdf",
+     "quote": "Dukkah"
+    }
+   ],
+   "n": 21
+  },
+  {
+   "id": "peanut:Curry paste",
+   "dish": "Curry paste",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Peanut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Peanut_2023.pdf",
+     "quote": "Curry paste"
+    }
+   ],
+   "n": 22
+  },
+  {
+   "id": "peanut:Stuffing",
+   "dish": "Stuffing",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Peanut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Peanut_2023.pdf",
+     "quote": "Stuffing"
+    }
+   ],
+   "n": 23
+  },
+  {
+   "id": "peanut:Praline",
+   "dish": "Praline",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Peanut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Peanut_2023.pdf",
+     "quote": "Praline"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Peanut allergy and tree nut allergy factsheet (V12, 2023, reviewed 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf",
+     "quote": "marzipan and praline"
+    }
+   ],
+   "n": 24
+  },
+  {
+   "id": "peanut:Nut roast",
+   "dish": "Nut roast",
+   "allergen": "peanut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Peanut allergy and tree nut allergy factsheet (V12, 2023, reviewed 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf",
+     "quote": "vegetarian dishes such as nut loaf and nut roast"
+    }
+   ],
+   "n": 25
+  },
+  {
+   "id": "peanut:Peanut shoots",
+   "dish": "Peanut shoots",
+   "allergen": "peanut",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Peanut allergy and tree nut allergy factsheet (V12, 2023, reviewed 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf",
+     "quote": "Peanut shoots"
+    }
+   ],
+   "n": 26
+  },
+  {
+   "id": "tree_nut:Pesto",
+   "dish": "Pesto",
+   "allergen": "tree_nut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Tree nut allergy",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/tree-nut",
+     "quote": "Pesto (often includes pine puts or walnuts)"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Tree Nut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Tree_Nut_Alllergy_2023.pdf",
+     "quote": "Pesto"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Peanut allergy and tree nut allergy factsheet (V12, 2023, reviewed 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf",
+     "quote": "pesto sauce"
+    }
+   ],
+   "n": 27
+  },
+  {
+   "id": "tree_nut:Marzipan",
+   "dish": "Marzipan",
+   "allergen": "tree_nut",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Tree nut allergy",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/tree-nut",
+     "quote": "Marzipan/almond paste"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Tree Nut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Tree_Nut_Alllergy_2023.pdf",
+     "quote": "Marzipan"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Peanut allergy and tree nut allergy factsheet (V12, 2023, reviewed 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf",
+     "quote": "marzipan and praline"
+    }
+   ],
+   "n": 28
+  },
+  {
+   "id": "tree_nut:Praline",
+   "dish": "Praline",
+   "allergen": "tree_nut",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Tree nut allergy",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/tree-nut",
+     "quote": "Praline"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Tree Nut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Tree_Nut_Alllergy_2023.pdf",
+     "quote": "Pralines"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Peanut allergy and tree nut allergy factsheet (V12, 2023, reviewed 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf",
+     "quote": "marzipan and praline"
+    }
+   ],
+   "n": 29
+  },
+  {
+   "id": "tree_nut:Gianduja",
+   "dish": "Gianduja",
+   "allergen": "tree_nut",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Tree nut allergy",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/tree-nut",
+     "quote": "Gianduja (a chocolate-hazelnut spread or mixture)"
+    }
+   ],
+   "n": 30
+  },
+  {
+   "id": "tree_nut:Mortadella",
+   "dish": "Mortadella",
+   "allergen": "tree_nut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Tree nut allergy",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/tree-nut",
+     "quote": "some cold cuts, such as mortadella"
+    }
+   ],
+   "n": 31
+  },
+  {
+   "id": "tree_nut:Barbecue sauce",
+   "dish": "Barbecue sauce",
+   "allergen": "tree_nut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Tree nut allergy",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/tree-nut",
+     "quote": "barbeque sauces"
+    }
+   ],
+   "n": 32
+  },
+  {
+   "id": "tree_nut:Flavored coffee",
+   "dish": "Flavored coffee",
+   "allergen": "tree_nut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Tree nut allergy",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/tree-nut",
+     "quote": "flavored coffee"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Tree Nut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Tree_Nut_Alllergy_2023.pdf",
+     "quote": "Flavoured coffees, drinks"
+    }
+   ],
+   "n": 33
+  },
+  {
+   "id": "tree_nut:Nougat",
+   "dish": "Nougat",
+   "allergen": "tree_nut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Tree Nut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Tree_Nut_Alllergy_2023.pdf",
+     "quote": "Nougat"
+    }
+   ],
+   "n": 34
+  },
+  {
+   "id": "tree_nut:Macaroons",
+   "dish": "Macaroons",
+   "allergen": "tree_nut",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Tree Nut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Tree_Nut_Alllergy_2023.pdf",
+     "quote": "Macaroons"
+    }
+   ],
+   "n": 35
+  },
+  {
+   "id": "tree_nut:Caponata",
+   "dish": "Caponata",
+   "allergen": "tree_nut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Tree Nut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Tree_Nut_Alllergy_2023.pdf",
+     "quote": "Carponata"
+    }
+   ],
+   "n": 36
+  },
+  {
+   "id": "tree_nut:Dukkah",
+   "dish": "Dukkah",
+   "allergen": "tree_nut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Tree Nut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Tree_Nut_Alllergy_2023.pdf",
+     "quote": "Dukkah"
+    }
+   ],
+   "n": 37
+  },
+  {
+   "id": "tree_nut:Turkish delight",
+   "dish": "Turkish delight",
+   "allergen": "tree_nut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Tree Nut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Tree_Nut_Alllergy_2023.pdf",
+     "quote": "Turkish delight"
+    }
+   ],
+   "n": 38
+  },
+  {
+   "id": "tree_nut:Fudge",
+   "dish": "Fudge",
+   "allergen": "tree_nut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Tree Nut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Tree_Nut_Alllergy_2023.pdf",
+     "quote": "Fudge"
+    }
+   ],
+   "n": 39
+  },
+  {
+   "id": "tree_nut:Ice cream",
+   "dish": "Ice cream",
+   "allergen": "tree_nut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Tree Nut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Tree_Nut_Alllergy_2023.pdf",
+     "quote": "Ice cream"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Peanut allergy and tree nut allergy factsheet (V12, 2023, reviewed 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf",
+     "quote": "ice cream and desserts"
+    }
+   ],
+   "n": 40
+  },
+  {
+   "id": "tree_nut:Trail mix",
+   "dish": "Trail mix",
+   "allergen": "tree_nut",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Tree Nut Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Tree_Nut_Alllergy_2023.pdf",
+     "quote": "Dried fruit mixes, trail mix"
+    }
+   ],
+   "n": 41
+  },
+  {
+   "id": "tree_nut:Nut roast",
+   "dish": "Nut roast",
+   "allergen": "tree_nut",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Peanut allergy and tree nut allergy factsheet (V12, 2023, reviewed 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf",
+     "quote": "vegetarian dishes such as nut loaf and nut roast"
+    }
+   ],
+   "n": 42
+  },
+  {
+   "id": "tree_nut:Cashew butter",
+   "dish": "Cashew butter",
+   "allergen": "tree_nut",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Tree nut allergy",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/tree-nut",
+     "quote": "Nut butters (e.g., cashew butter)"
+    }
+   ],
+   "n": 43
+  },
+  {
+   "id": "tree_nut:Almond milk",
+   "dish": "Almond milk",
+   "allergen": "tree_nut",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Tree nut allergy",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/tree-nut",
+     "quote": "Nut milk (e.g., almond milk, cashew milk)"
+    }
+   ],
+   "n": 44
+  },
+  {
+   "id": "milk:Grilled steak",
+   "dish": "Grilled steak",
+   "allergen": "milk",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Milk allergy: Other Possible Sources of Milk",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk",
+     "quote": "Many restaurants put butter on grilled steaks to add extra flavor."
+    }
+   ],
+   "n": 45
+  },
+  {
+   "id": "milk:Hot dog",
+   "dish": "Hot dog",
+   "allergen": "milk",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Milk allergy: Other Possible Sources of Milk",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk",
+     "quote": "Luncheon meat, hot dogs and sausages, which may use the milk protein casein"
+    }
+   ],
+   "n": 46
+  },
+  {
+   "id": "milk:Sausage",
+   "dish": "Sausage",
+   "allergen": "milk",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Milk allergy: Other Possible Sources of Milk",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk",
+     "quote": "Luncheon meat, hot dogs and sausages, which may use the milk protein casein"
+    }
+   ],
+   "n": 47
+  },
+  {
+   "id": "milk:Nougat",
+   "dish": "Nougat",
+   "allergen": "milk",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Milk allergy: Other Possible Sources of Milk",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk",
+     "quote": "Nougat"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Cow's Milk Protein (Dairy) Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Cows_Milk_Allergy_2023.pdf",
+     "quote": "Nougat"
+    }
+   ],
+   "n": 48
+  },
+  {
+   "id": "milk:Sherbet",
+   "dish": "Sherbet",
+   "allergen": "milk",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Milk allergy: Other Possible Sources of Milk",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk",
+     "quote": "Sherbert"
+    }
+   ],
+   "n": 49
+  },
+  {
+   "id": "milk:Tuna fish",
+   "dish": "Tuna fish",
+   "allergen": "milk",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Milk allergy: Other Possible Sources of Milk",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk",
+     "quote": "Tuna fish, as some brands contain casein"
+    }
+   ],
+   "n": 50
+  },
+  {
+   "id": "milk:Pancakes",
+   "dish": "Pancakes",
+   "allergen": "milk",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Milk allergy: Other Possible Sources of Milk",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk",
+     "quote": "Breakfast foods (e.g. cereals, pancakes, waffles)"
+    }
+   ],
+   "n": 51
+  },
+  {
+   "id": "milk:Waffles",
+   "dish": "Waffles",
+   "allergen": "milk",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Milk allergy: Other Possible Sources of Milk",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk",
+     "quote": "Breakfast foods (e.g. cereals, pancakes, waffles)"
+    }
+   ],
+   "n": 52
+  },
+  {
+   "id": "milk:Smoothie",
+   "dish": "Smoothie",
+   "allergen": "milk",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Milk allergy: Other Possible Sources of Milk",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk",
+     "quote": "Some specialty beverages (e.g. smoothies, lattes) made with milk substitutes"
+    }
+   ],
+   "n": 53
+  },
+  {
+   "id": "milk:Latte",
+   "dish": "Latte",
+   "allergen": "milk",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Milk allergy: Other Possible Sources of Milk",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk",
+     "quote": "Some specialty beverages (e.g. smoothies, lattes) made with milk substitutes"
+    }
+   ],
+   "n": 54
+  },
+  {
+   "id": "milk:Ice cream",
+   "dish": "Ice cream",
+   "allergen": "milk",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Cow's Milk Protein (Dairy) Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Cows_Milk_Allergy_2023.pdf",
+     "quote": "Ice cream"
+    }
+   ],
+   "n": 55
+  },
+  {
+   "id": "milk:Custard",
+   "dish": "Custard",
+   "allergen": "milk",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Cow's Milk Protein (Dairy) Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Cows_Milk_Allergy_2023.pdf",
+     "quote": "Custard"
+    }
+   ],
+   "n": 56
+  },
+  {
+   "id": "milk:Butter",
+   "dish": "Butter",
+   "allergen": "milk",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Cow's Milk Protein (Dairy) Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Cows_Milk_Allergy_2023.pdf",
+     "quote": "Butter"
+    }
+   ],
+   "n": 57
+  },
+  {
+   "id": "milk:Cheese",
+   "dish": "Cheese",
+   "allergen": "milk",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Cow's Milk Protein (Dairy) Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Cows_Milk_Allergy_2023.pdf",
+     "quote": "Cheese"
+    }
+   ],
+   "n": 58
+  },
+  {
+   "id": "milk:Yoghurt",
+   "dish": "Yoghurt",
+   "allergen": "milk",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Cow's Milk Protein (Dairy) Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Cows_Milk_Allergy_2023.pdf",
+     "quote": "Yoghurt"
+    }
+   ],
+   "n": 59
+  },
+  {
+   "id": "milk:Sour cream",
+   "dish": "Sour cream",
+   "allergen": "milk",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Cow's Milk Protein (Dairy) Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Cows_Milk_Allergy_2023.pdf",
+     "quote": "Sour cream"
+    }
+   ],
+   "n": 60
+  },
+  {
+   "id": "milk:Butterscotch dessert",
+   "dish": "Butterscotch dessert",
+   "allergen": "milk",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Cow's Milk Protein (Dairy) Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Cows_Milk_Allergy_2023.pdf",
+     "quote": "Caramel or butterscotch desserts"
+    }
+   ],
+   "n": 61
+  },
+  {
+   "id": "milk:Gravy",
+   "dish": "Gravy",
+   "allergen": "milk",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Cow's Milk Protein (Dairy) Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Cows_Milk_Allergy_2023.pdf",
+     "quote": "Gravy"
+    }
+   ],
+   "n": 62
+  },
+  {
+   "id": "milk:Canned spaghetti",
+   "dish": "Canned spaghetti",
+   "allergen": "milk",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Cow's Milk Protein (Dairy) Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Cows_Milk_Allergy_2023.pdf",
+     "quote": "Canned spaghetti"
+    }
+   ],
+   "n": 63
+  },
+  {
+   "id": "milk:Mashed potatoes",
+   "dish": "Mashed potatoes",
+   "allergen": "milk",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Cow's Milk Protein (Dairy) Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Cows_Milk_Allergy_2023.pdf",
+     "quote": "Instant mashed potatoes"
+    }
+   ],
+   "n": 64
+  },
+  {
+   "id": "egg:Hollandaise",
+   "dish": "Hollandaise",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Egg allergy: eggs are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg",
+     "quote": "Hollandaise"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Sauces (e.g. hollandaise)"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "Hollandaise"
+    }
+   ],
+   "n": 65
+  },
+  {
+   "id": "egg:Marshmallows",
+   "dish": "Marshmallows",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Egg allergy: eggs are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg",
+     "quote": "Marshmallows"
+    },
+    {
+     "org": "Allergy UK",
+     "doc": "Egg Allergy Factsheet v13 (Dec 2025)",
+     "url": "https://www.allergyuk.org/wp-content/uploads/2021/07/Egg-Allergy-Factsheet-v13-221225.pdf",
+     "quote": "Marshmallow"
+    }
+   ],
+   "n": 66
+  },
+  {
+   "id": "egg:Nougat",
+   "dish": "Nougat",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Egg allergy: eggs are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg",
+     "quote": "Nougat"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Nougat"
+    }
+   ],
+   "n": 67
+  },
+  {
+   "id": "egg:Marzipan",
+   "dish": "Marzipan",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Egg allergy: eggs are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg",
+     "quote": "Marzipan"
+    },
+    {
+     "org": "Allergy UK",
+     "doc": "Egg Allergy Factsheet v13 (Dec 2025)",
+     "url": "https://www.allergyuk.org/wp-content/uploads/2021/07/Egg-Allergy-Factsheet-v13-221225.pdf",
+     "quote": "marzipan"
+    }
+   ],
+   "n": 68
+  },
+  {
+   "id": "egg:Souffle",
+   "dish": "Souffle",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Egg allergy: eggs are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg",
+     "quote": "Souffle"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Soufflé"
+    }
+   ],
+   "n": 69
+  },
+  {
+   "id": "egg:Custard",
+   "dish": "Custard",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Egg allergy: eggs are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg",
+     "quote": "Ice cream, custard, sorbet"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Custards"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "custard, crème brûlée"
+    }
+   ],
+   "n": 70
+  },
+  {
+   "id": "egg:Ice cream",
+   "dish": "Ice cream",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Egg allergy: eggs are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg",
+     "quote": "Ice cream, custard, sorbet"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Ice cream, frozen desserts"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "some ice creams"
+    }
+   ],
+   "n": 71
+  },
+  {
+   "id": "egg:Sorbet",
+   "dish": "Sorbet",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Egg allergy: eggs are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg",
+     "quote": "Ice cream, custard, sorbet"
+    }
+   ],
+   "n": 72
+  },
+  {
+   "id": "egg:Pancakes",
+   "dish": "Pancakes",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Egg allergy: eggs are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg",
+     "quote": "Breakfast foods (e.g. pancakes, waffles)"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Pancakes, pikelets"
+    }
+   ],
+   "n": 73
+  },
+  {
+   "id": "egg:Waffles",
+   "dish": "Waffles",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Egg allergy: eggs are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg",
+     "quote": "Breakfast foods (e.g. pancakes, waffles)"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Waffles"
+    }
+   ],
+   "n": 74
+  },
+  {
+   "id": "egg:Buttercream",
+   "dish": "Buttercream",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Egg allergy: eggs are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg",
+     "quote": "Cake decorations or fillings (e.g. buttercream, frosting, mousse)"
+    }
+   ],
+   "n": 75
+  },
+  {
+   "id": "egg:Mousse",
+   "dish": "Mousse",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Egg allergy: eggs are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg",
+     "quote": "Cake decorations or fillings (e.g. buttercream, frosting, mousse)"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Mousse"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "mousse"
+    }
+   ],
+   "n": 76
+  },
+  {
+   "id": "egg:Meringue",
+   "dish": "Meringue",
+   "allergen": "egg",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Meringue"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "hard meringue"
+    }
+   ],
+   "n": 77
+  },
+  {
+   "id": "egg:Mayonnaise",
+   "dish": "Mayonnaise",
+   "allergen": "egg",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Mayonnaise on salad"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "Mayonnaise, dressings, coleslaw"
+    }
+   ],
+   "n": 78
+  },
+  {
+   "id": "egg:Quiche",
+   "dish": "Quiche",
+   "allergen": "egg",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Quiche"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "quiche"
+    }
+   ],
+   "n": 79
+  },
+  {
+   "id": "egg:Frittata",
+   "dish": "Frittata",
+   "allergen": "egg",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Frittata"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "frittata"
+    }
+   ],
+   "n": 80
+  },
+  {
+   "id": "egg:Omelette",
+   "dish": "Omelette",
+   "allergen": "egg",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Omelette"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "omelette"
+    }
+   ],
+   "n": 81
+  },
+  {
+   "id": "egg:French toast",
+   "dish": "French toast",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "French toast"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "French toast"
+    }
+   ],
+   "n": 82
+  },
+  {
+   "id": "egg:Fried rice",
+   "dish": "Fried rice",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Fried rice"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "egg fried rice"
+    }
+   ],
+   "n": 83
+  },
+  {
+   "id": "egg:Eggnog",
+   "dish": "Eggnog",
+   "allergen": "egg",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Egg nog / egg flip"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "eggnog, advocaat"
+    }
+   ],
+   "n": 84
+  },
+  {
+   "id": "egg:Pavlova",
+   "dish": "Pavlova",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Pavlova"
+    }
+   ],
+   "n": 85
+  },
+  {
+   "id": "egg:Croissant",
+   "dish": "Croissant",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Croissants"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "brioche, croissants, enriched breads"
+    }
+   ],
+   "n": 86
+  },
+  {
+   "id": "egg:Schnitzel",
+   "dish": "Schnitzel",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Prepared meats (e.g. schnitzel)"
+    }
+   ],
+   "n": 87
+  },
+  {
+   "id": "egg:Sushi",
+   "dish": "Sushi",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Egg Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Egg_Allergy_2023.pdf",
+     "quote": "Sushi (tuna, crab or mayonnaise)"
+    }
+   ],
+   "n": 88
+  },
+  {
+   "id": "egg:Yorkshire pudding",
+   "dish": "Yorkshire pudding",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "Yorkshire puddings"
+    }
+   ],
+   "n": 89
+  },
+  {
+   "id": "egg:Eggs Benedict",
+   "dish": "Eggs Benedict",
+   "allergen": "egg",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "eggs Benedict"
+    }
+   ],
+   "n": 90
+  },
+  {
+   "id": "egg:Carbonara",
+   "dish": "Carbonara",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "sauces like carbonara"
+    }
+   ],
+   "n": 91
+  },
+  {
+   "id": "egg:Coleslaw",
+   "dish": "Coleslaw",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "Mayonnaise, dressings, coleslaw"
+    }
+   ],
+   "n": 92
+  },
+  {
+   "id": "egg:Steak tartare",
+   "dish": "Steak tartare",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "steak tartare"
+    }
+   ],
+   "n": 93
+  },
+  {
+   "id": "egg:Fish fingers",
+   "dish": "Fish fingers",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "breaded items (fish fingers, nuggets)"
+    }
+   ],
+   "n": 94
+  },
+  {
+   "id": "egg:Chicken nuggets",
+   "dish": "Chicken nuggets",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "breaded items (fish fingers, nuggets)"
+    }
+   ],
+   "n": 95
+  },
+  {
+   "id": "egg:Sausage roll",
+   "dish": "Sausage roll",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Egg allergy factsheet (V11, 2026)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Egg_allergy_V11.pdf",
+     "quote": "pastries (pies, sausage rolls)"
+    },
+    {
+     "org": "Allergy UK",
+     "doc": "Egg Allergy Factsheet v13 (Dec 2025)",
+     "url": "https://www.allergyuk.org/wp-content/uploads/2021/07/Egg-Allergy-Factsheet-v13-221225.pdf",
+     "quote": "Sausage roll"
+    }
+   ],
+   "n": 96
+  },
+  {
+   "id": "egg:Brioche",
+   "dish": "Brioche",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Allergy UK",
+     "doc": "Egg Allergy Factsheet v13 (Dec 2025)",
+     "url": "https://www.allergyuk.org/wp-content/uploads/2021/07/Egg-Allergy-Factsheet-v13-221225.pdf",
+     "quote": "brioche, croissant, buns and scones often do"
+    }
+   ],
+   "n": 97
+  },
+  {
+   "id": "egg:Parmesan",
+   "dish": "Parmesan",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Allergy UK",
+     "doc": "Egg Allergy Factsheet v13 (Dec 2025)",
+     "url": "https://www.allergyuk.org/wp-content/uploads/2021/07/Egg-Allergy-Factsheet-v13-221225.pdf",
+     "quote": "Pecorino, Parmesan or Manchego"
+    }
+   ],
+   "n": 98
+  },
+  {
+   "id": "egg:Grana Padano",
+   "dish": "Grana Padano",
+   "allergen": "egg",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Allergy UK",
+     "doc": "Egg Allergy Factsheet v13 (Dec 2025)",
+     "url": "https://www.allergyuk.org/wp-content/uploads/2021/07/Egg-Allergy-Factsheet-v13-221225.pdf",
+     "quote": "certain Grana Padano"
+    }
+   ],
+   "n": 99
+  },
+  {
+   "id": "wheat:Soy sauce",
+   "dish": "Soy sauce",
+   "allergen": "wheat",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Soy sauce"
+    },
+    {
+     "org": "FARE",
+     "doc": "Wheat allergy: Some Unexpected Sources of Wheat",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat",
+     "quote": "Soy sauce"
+    }
+   ],
+   "n": 100
+  },
+  {
+   "id": "wheat:Surimi",
+   "dish": "Surimi",
+   "allergen": "wheat",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Surimi"
+    },
+    {
+     "org": "FARE",
+     "doc": "Wheat allergy: Some Unexpected Sources of Wheat",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat",
+     "quote": "Surimi"
+    }
+   ],
+   "n": 101
+  },
+  {
+   "id": "wheat:Imitation crab meat",
+   "dish": "Imitation crab meat",
+   "allergen": "wheat",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Wheat allergy: Some Unexpected Sources of Wheat",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat",
+     "quote": "Imitation crab meat"
+    }
+   ],
+   "n": 102
+  },
+  {
+   "id": "wheat:Marinara sauce",
+   "dish": "Marinara sauce",
+   "allergen": "wheat",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Wheat allergy: Some Unexpected Sources of Wheat",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat",
+     "quote": "Marinara sauce"
+    }
+   ],
+   "n": 103
+  },
+  {
+   "id": "wheat:Hot dog",
+   "dish": "Hot dog",
+   "allergen": "wheat",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Wheat allergy: Some Unexpected Sources of Wheat",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat",
+     "quote": "Hot dogs"
+    }
+   ],
+   "n": 104
+  },
+  {
+   "id": "wheat:Beer",
+   "dish": "Beer",
+   "allergen": "wheat",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Wheat allergy: Some Unexpected Sources of Wheat",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat",
+     "quote": "Beer"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Beer"
+    }
+   ],
+   "n": 105
+  },
+  {
+   "id": "wheat:Couscous",
+   "dish": "Couscous",
+   "allergen": "wheat",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Couscous"
+    }
+   ],
+   "n": 106
+  },
+  {
+   "id": "wheat:Bulgur",
+   "dish": "Bulgur",
+   "allergen": "wheat",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Bulgar"
+    }
+   ],
+   "n": 107
+  },
+  {
+   "id": "wheat:Tabouleh",
+   "dish": "Tabouleh",
+   "allergen": "wheat",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Tabouleh"
+    }
+   ],
+   "n": 108
+  },
+  {
+   "id": "wheat:Seitan",
+   "dish": "Seitan",
+   "allergen": "wheat",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Seitan"
+    }
+   ],
+   "n": 109
+  },
+  {
+   "id": "wheat:Semolina",
+   "dish": "Semolina",
+   "allergen": "wheat",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Semolina"
+    }
+   ],
+   "n": 110
+  },
+  {
+   "id": "wheat:Pasta",
+   "dish": "Pasta",
+   "allergen": "wheat",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Pasta/noodles"
+    }
+   ],
+   "n": 111
+  },
+  {
+   "id": "wheat:Pancakes",
+   "dish": "Pancakes",
+   "allergen": "wheat",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Pancakes/waffles"
+    }
+   ],
+   "n": 112
+  },
+  {
+   "id": "wheat:Waffles",
+   "dish": "Waffles",
+   "allergen": "wheat",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Pancakes/waffles"
+    }
+   ],
+   "n": 113
+  },
+  {
+   "id": "wheat:Donuts",
+   "dish": "Donuts",
+   "allergen": "wheat",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Donuts"
+    }
+   ],
+   "n": 114
+  },
+  {
+   "id": "wheat:Breadcrumbs",
+   "dish": "Breadcrumbs",
+   "allergen": "wheat",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Breadcrumbs"
+    }
+   ],
+   "n": 115
+  },
+  {
+   "id": "wheat:Ice cream cone",
+   "dish": "Ice cream cone",
+   "allergen": "wheat",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Ice cream cones"
+    }
+   ],
+   "n": 116
+  },
+  {
+   "id": "wheat:Pastry",
+   "dish": "Pastry",
+   "allergen": "wheat",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Pastry/tarts"
+    }
+   ],
+   "n": 117
+  },
+  {
+   "id": "wheat:Tarts",
+   "dish": "Tarts",
+   "allergen": "wheat",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Pastry/tarts"
+    }
+   ],
+   "n": 118
+  },
+  {
+   "id": "wheat:Muffins",
+   "dish": "Muffins",
+   "allergen": "wheat",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Wheat Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Wheat_Alllergy_2023.pdf",
+     "quote": "Cakes/muffins"
+    }
+   ],
+   "n": 119
+  },
+  {
+   "id": "soy:Tofu",
+   "dish": "Tofu",
+   "allergen": "soy",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Soy Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Soy_Allergy_2023.pdf",
+     "quote": "Tofu"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Soya allergy factsheet (V8, Oct 2025)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Soya-V8-Oct-25-neffy-update.pdf",
+     "quote": "Tofu, also known as soya bean curd"
+    }
+   ],
+   "n": 120
+  },
+  {
+   "id": "soy:Miso",
+   "dish": "Miso",
+   "allergen": "soy",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Soy Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Soy_Allergy_2023.pdf",
+     "quote": "Miso"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Soya allergy factsheet (V8, Oct 2025)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Soya-V8-Oct-25-neffy-update.pdf",
+     "quote": "miso"
+    }
+   ],
+   "n": 121
+  },
+  {
+   "id": "soy:Edamame",
+   "dish": "Edamame",
+   "allergen": "soy",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Soy Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Soy_Allergy_2023.pdf",
+     "quote": "Edamame"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Soya allergy factsheet (V8, Oct 2025)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Soya-V8-Oct-25-neffy-update.pdf",
+     "quote": "Edamame beans"
+    }
+   ],
+   "n": 122
+  },
+  {
+   "id": "soy:Tempeh",
+   "dish": "Tempeh",
+   "allergen": "soy",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Soy Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Soy_Allergy_2023.pdf",
+     "quote": "Tempeh"
+    },
+    {
+     "org": "FARE",
+     "doc": "Soy allergy: Some unexpected sources of soy",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy",
+     "quote": "Tempeh"
+    }
+   ],
+   "n": 123
+  },
+  {
+   "id": "soy:Teriyaki",
+   "dish": "Teriyaki",
+   "allergen": "soy",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Soy Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Soy_Allergy_2023.pdf",
+     "quote": "Teriyaki"
+    }
+   ],
+   "n": 124
+  },
+  {
+   "id": "soy:Tamari",
+   "dish": "Tamari",
+   "allergen": "soy",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Soy Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Soy_Allergy_2023.pdf",
+     "quote": "Tamari"
+    }
+   ],
+   "n": 125
+  },
+  {
+   "id": "soy:Soy sauce",
+   "dish": "Soy sauce",
+   "allergen": "soy",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Soy Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Soy_Allergy_2023.pdf",
+     "quote": "Soy sauce"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Soya allergy factsheet (V8, Oct 2025)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Soya-V8-Oct-25-neffy-update.pdf",
+     "quote": "Soya sauce"
+    }
+   ],
+   "n": 126
+  },
+  {
+   "id": "soy:Soy milk",
+   "dish": "Soy milk",
+   "allergen": "soy",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Soy Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Soy_Allergy_2023.pdf",
+     "quote": "Soy milk"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Soya allergy factsheet (V8, Oct 2025)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Soya-V8-Oct-25-neffy-update.pdf",
+     "quote": "Soya milk"
+    }
+   ],
+   "n": 127
+  },
+  {
+   "id": "soy:Mayonnaise",
+   "dish": "Mayonnaise",
+   "allergen": "soy",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Soy Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Soy_Allergy_2023.pdf",
+     "quote": "Mayonnaise type dressings"
+    }
+   ],
+   "n": 128
+  },
+  {
+   "id": "soy:Chocolate nut spread",
+   "dish": "Chocolate nut spread",
+   "allergen": "soy",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Soy Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Soy_Allergy_2023.pdf",
+     "quote": "Chocolate nut spread"
+    }
+   ],
+   "n": 129
+  },
+  {
+   "id": "soy:Pizza",
+   "dish": "Pizza",
+   "allergen": "soy",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Soy Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Soy_Allergy_2023.pdf",
+     "quote": "Pizza"
+    }
+   ],
+   "n": 130
+  },
+  {
+   "id": "soy:Crumbed fish",
+   "dish": "Crumbed fish",
+   "allergen": "soy",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Soy Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Soy_Allergy_2023.pdf",
+     "quote": "Crumbed meats and fish"
+    }
+   ],
+   "n": 131
+  },
+  {
+   "id": "soy:Canned tuna",
+   "dish": "Canned tuna",
+   "allergen": "soy",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Soy allergy: Some unexpected sources of soy",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy",
+     "quote": "Canned tuna and meat"
+    }
+   ],
+   "n": 132
+  },
+  {
+   "id": "fish:Caesar salad",
+   "dish": "Caesar salad",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Fish allergy: Some Unexpected Sources of Fish",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/fish",
+     "quote": "Caesar salad and Caesar dressing"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Fish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Fish_Allergy_2023.pdf",
+     "quote": "Caesar salad (anchovies)"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Fish allergy factsheet (V13)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Fish_Allergy_Factsheet-V13.pdf",
+     "quote": "Caesar salad and Caesar dressings sometimes contain anchovies."
+    },
+    {
+     "org": "Allergy UK",
+     "doc": "Fish and Shellfish Allergy factsheet",
+     "url": "https://www.allergyuk.org/wp-content/uploads/2021/09/Fish-and-Shellfish-Allergy.pdf",
+     "quote": "Anchovy (fish) may be present in"
+    }
+   ],
+   "n": 133
+  },
+  {
+   "id": "fish:Caesar dressing",
+   "dish": "Caesar dressing",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Fish allergy: Some Unexpected Sources of Fish",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/fish",
+     "quote": "Caesar salad and Caesar dressing"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Fish allergy factsheet (V13)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Fish_Allergy_Factsheet-V13.pdf",
+     "quote": "Caesar salad and Caesar dressings sometimes contain anchovies."
+    }
+   ],
+   "n": 134
+  },
+  {
+   "id": "fish:Worcestershire sauce",
+   "dish": "Worcestershire sauce",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Fish allergy: Some Unexpected Sources of Fish",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/fish",
+     "quote": "Worcestershire sauce"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Fish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Fish_Allergy_2023.pdf",
+     "quote": "Worcestershire sauce (anchovies)"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Fish allergy factsheet (V13)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Fish_Allergy_Factsheet-V13.pdf",
+     "quote": "Worcestershire Sauce contains anchovies."
+    }
+   ],
+   "n": 135
+  },
+  {
+   "id": "fish:Barbecue sauce",
+   "dish": "Barbecue sauce",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Fish allergy: Some Unexpected Sources of Fish",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/fish",
+     "quote": "Barbecue sauce"
+    }
+   ],
+   "n": 136
+  },
+  {
+   "id": "fish:Bouillabaisse",
+   "dish": "Bouillabaisse",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Fish allergy: Some Unexpected Sources of Fish",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/fish",
+     "quote": "Bouillabaisse"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Fish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Fish_Allergy_2023.pdf",
+     "quote": "Bouillabaisse"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Fish allergy factsheet (V13)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Fish_Allergy_Factsheet-V13.pdf",
+     "quote": "Bouillabaisse"
+    }
+   ],
+   "n": 137
+  },
+  {
+   "id": "fish:Caponata",
+   "dish": "Caponata",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Fish allergy: Some Unexpected Sources of Fish",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/fish",
+     "quote": "Caponata, a Sicilian eggplant relish"
+    }
+   ],
+   "n": 138
+  },
+  {
+   "id": "fish:Surimi",
+   "dish": "Surimi",
+   "allergen": "fish",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Fish allergy: Some Unexpected Sources of Fish",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/fish",
+     "quote": "Imitation or artificial fish or shellfish (e.g., surimi"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Fish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Fish_Allergy_2023.pdf",
+     "quote": "Surimi"
+    }
+   ],
+   "n": 139
+  },
+  {
+   "id": "fish:Kimchi",
+   "dish": "Kimchi",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Fish allergy: Some Unexpected Sources of Fish",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/fish",
+     "quote": "kimchi made with fish sauce"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Fish allergy factsheet (V13)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Fish_Allergy_Factsheet-V13.pdf",
+     "quote": "Kimchi is often made with fish sauce."
+    }
+   ],
+   "n": 140
+  },
+  {
+   "id": "fish:Fish sauce",
+   "dish": "Fish sauce",
+   "allergen": "fish",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Fish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Fish_Allergy_2023.pdf",
+     "quote": "Fish sauce"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Fish allergy factsheet (V13)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Fish_Allergy_Factsheet-V13.pdf",
+     "quote": "Fish sauce is often used in multicultural cuisines"
+    }
+   ],
+   "n": 141
+  },
+  {
+   "id": "fish:Oyster sauce",
+   "dish": "Oyster sauce",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Fish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Fish_Allergy_2023.pdf",
+     "quote": "Oyster sauce"
+    }
+   ],
+   "n": 142
+  },
+  {
+   "id": "fish:Antipasto",
+   "dish": "Antipasto",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Fish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Fish_Allergy_2023.pdf",
+     "quote": "Antipasto"
+    }
+   ],
+   "n": 143
+  },
+  {
+   "id": "fish:Pizza sauce",
+   "dish": "Pizza sauce",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Fish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Fish_Allergy_2023.pdf",
+     "quote": "Pizza sauce (anchovies)"
+    }
+   ],
+   "n": 144
+  },
+  {
+   "id": "fish:Marinara sauce",
+   "dish": "Marinara sauce",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Fish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Fish_Allergy_2023.pdf",
+     "quote": "Marinara or Pescatore sauce"
+    }
+   ],
+   "n": 145
+  },
+  {
+   "id": "fish:Sashimi",
+   "dish": "Sashimi",
+   "allergen": "fish",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Fish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Fish_Allergy_2023.pdf",
+     "quote": "Sashimi"
+    }
+   ],
+   "n": 146
+  },
+  {
+   "id": "fish:Sushi",
+   "dish": "Sushi",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Fish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Fish_Allergy_2023.pdf",
+     "quote": "Sushi"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Fish allergy factsheet (V13)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Fish_Allergy_Factsheet-V13.pdf",
+     "quote": "Sushi is a Japanese dish often made with fish and seafood."
+    }
+   ],
+   "n": 147
+  },
+  {
+   "id": "fish:Scampi",
+   "dish": "Scampi",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Fish allergy factsheet (V13)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Fish_Allergy_Factsheet-V13.pdf",
+     "quote": "Scampi is sometimes made with white fish instead of shellfish."
+    },
+    {
+     "org": "Allergy UK",
+     "doc": "Fish and Shellfish Allergy factsheet",
+     "url": "https://www.allergyuk.org/wp-content/uploads/2021/09/Fish-and-Shellfish-Allergy.pdf",
+     "quote": "scampi, fish fingers or seafood sticks"
+    }
+   ],
+   "n": 148
+  },
+  {
+   "id": "fish:Crab sticks",
+   "dish": "Crab sticks",
+   "allergen": "fish",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Fish allergy factsheet (V13)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Fish_Allergy_Factsheet-V13.pdf",
+     "quote": "Crab sticks or seafood sticks"
+    }
+   ],
+   "n": 149
+  },
+  {
+   "id": "fish:Kedgeree",
+   "dish": "Kedgeree",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Fish allergy factsheet (V13)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Fish_Allergy_Factsheet-V13.pdf",
+     "quote": "Kedgeree"
+    }
+   ],
+   "n": 150
+  },
+  {
+   "id": "fish:Paella",
+   "dish": "Paella",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Fish allergy factsheet (V13)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Fish_Allergy_Factsheet-V13.pdf",
+     "quote": "Paella"
+    },
+    {
+     "org": "Allergy UK",
+     "doc": "Fish and Shellfish Allergy factsheet",
+     "url": "https://www.allergyuk.org/wp-content/uploads/2021/09/Fish-and-Shellfish-Allergy.pdf",
+     "quote": "Rice dishes such as paella, fried rice"
+    }
+   ],
+   "n": 151
+  },
+  {
+   "id": "fish:Jambalaya",
+   "dish": "Jambalaya",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Fish allergy factsheet (V13)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Fish_Allergy_Factsheet-V13.pdf",
+     "quote": "Jambalaya"
+    }
+   ],
+   "n": 152
+  },
+  {
+   "id": "fish:Frito misto",
+   "dish": "Frito misto",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Fish allergy factsheet (V13)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Fish_Allergy_Factsheet-V13.pdf",
+     "quote": "Frito misto"
+    }
+   ],
+   "n": 153
+  },
+  {
+   "id": "fish:Etouffee",
+   "dish": "Etouffee",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Fish allergy factsheet (V13)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Fish_Allergy_Factsheet-V13.pdf",
+     "quote": "Etouffee"
+    }
+   ],
+   "n": 154
+  },
+  {
+   "id": "fish:Taramasalata",
+   "dish": "Taramasalata",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Allergy UK",
+     "doc": "Fish and Shellfish Allergy factsheet",
+     "url": "https://www.allergyuk.org/wp-content/uploads/2021/09/Fish-and-Shellfish-Allergy.pdf",
+     "quote": "taramasalata"
+    }
+   ],
+   "n": 155
+  },
+  {
+   "id": "fish:Seafood chowder",
+   "dish": "Seafood chowder",
+   "allergen": "fish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Allergy UK",
+     "doc": "Fish and Shellfish Allergy factsheet",
+     "url": "https://www.allergyuk.org/wp-content/uploads/2021/09/Fish-and-Shellfish-Allergy.pdf",
+     "quote": "seafood chowder or bouillabaisse"
+    }
+   ],
+   "n": 156
+  },
+  {
+   "id": "fish:Caviar",
+   "dish": "Caviar",
+   "allergen": "fish",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "Allergy UK",
+     "doc": "Fish and Shellfish Allergy factsheet",
+     "url": "https://www.allergyuk.org/wp-content/uploads/2021/09/Fish-and-Shellfish-Allergy.pdf",
+     "quote": "salmon and caviar"
+    }
+   ],
+   "n": 157
+  },
+  {
+   "id": "shellfish:Bouillabaisse",
+   "dish": "Bouillabaisse",
+   "allergen": "shellfish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Shellfish allergy: shellfish are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/shellfish",
+     "quote": "Bouillabaisse"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Shellfish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Shellfish_Alllergy_2023.pdf",
+     "quote": "Bouillabaisse"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Shellfish allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Shellfish-V6.pdf",
+     "quote": "Bouillabaisse"
+    }
+   ],
+   "n": 158
+  },
+  {
+   "id": "shellfish:Cuttlefish ink",
+   "dish": "Cuttlefish ink",
+   "allergen": "shellfish",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Shellfish allergy: shellfish are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/shellfish",
+     "quote": "Cuttlefish ink"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Shellfish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Shellfish_Alllergy_2023.pdf",
+     "quote": "Cuttlefish ink"
+    }
+   ],
+   "n": 159
+  },
+  {
+   "id": "shellfish:Fish stock",
+   "dish": "Fish stock",
+   "allergen": "shellfish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Shellfish allergy: shellfish are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/shellfish",
+     "quote": "Fish stock"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Shellfish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Shellfish_Alllergy_2023.pdf",
+     "quote": "Fish stock"
+    }
+   ],
+   "n": 160
+  },
+  {
+   "id": "shellfish:Fish sauce",
+   "dish": "Fish sauce",
+   "allergen": "shellfish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Shellfish allergy: shellfish are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/shellfish",
+     "quote": "Fish stock or fish sauce (sometimes made from krill)"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Shellfish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Shellfish_Alllergy_2023.pdf",
+     "quote": "Fish sauce"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Shellfish allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Shellfish-V6.pdf",
+     "quote": "Fish sauce is commonly used in the UK"
+    }
+   ],
+   "n": 161
+  },
+  {
+   "id": "shellfish:Surimi",
+   "dish": "Surimi",
+   "allergen": "shellfish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Shellfish allergy: shellfish are sometimes found in",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/shellfish",
+     "quote": "Surimi"
+    }
+   ],
+   "n": 162
+  },
+  {
+   "id": "shellfish:Calamari",
+   "dish": "Calamari",
+   "allergen": "shellfish",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Shellfish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Shellfish_Alllergy_2023.pdf",
+     "quote": "Calamari"
+    }
+   ],
+   "n": 163
+  },
+  {
+   "id": "shellfish:Scampi",
+   "dish": "Scampi",
+   "allergen": "shellfish",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Shellfish allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Shellfish-V6.pdf",
+     "quote": "Scampi is the name given to a small type of lobster"
+    }
+   ],
+   "n": 164
+  },
+  {
+   "id": "shellfish:Prawn crackers",
+   "dish": "Prawn crackers",
+   "allergen": "shellfish",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Shellfish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Shellfish_Alllergy_2023.pdf",
+     "quote": "Prawn crackers, prawn chips"
+    }
+   ],
+   "n": 165
+  },
+  {
+   "id": "shellfish:Oyster sauce",
+   "dish": "Oyster sauce",
+   "allergen": "shellfish",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Shellfish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Shellfish_Alllergy_2023.pdf",
+     "quote": "Oyster sauce"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Shellfish allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Shellfish-V6.pdf",
+     "quote": "Oyster sauce is used to add flavour to some savoury dishes"
+    }
+   ],
+   "n": 166
+  },
+  {
+   "id": "shellfish:Squid ink",
+   "dish": "Squid ink",
+   "allergen": "shellfish",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Shellfish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Shellfish_Alllergy_2023.pdf",
+     "quote": "Squid ink"
+    }
+   ],
+   "n": 167
+  },
+  {
+   "id": "shellfish:Marinara sauce",
+   "dish": "Marinara sauce",
+   "allergen": "shellfish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Shellfish Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Shellfish_Alllergy_2023.pdf",
+     "quote": "Marinara or Pescatore sauce"
+    }
+   ],
+   "n": 168
+  },
+  {
+   "id": "shellfish:Lancashire hotpot",
+   "dish": "Lancashire hotpot",
+   "allergen": "shellfish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Shellfish allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Shellfish-V6.pdf",
+     "quote": "Lancashire hotpot traditionally contained oysters"
+    }
+   ],
+   "n": 169
+  },
+  {
+   "id": "shellfish:Kedgeree",
+   "dish": "Kedgeree",
+   "allergen": "shellfish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Shellfish allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Shellfish-V6.pdf",
+     "quote": "Kedgeree"
+    }
+   ],
+   "n": 170
+  },
+  {
+   "id": "shellfish:Paella",
+   "dish": "Paella",
+   "allergen": "shellfish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Shellfish allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Shellfish-V6.pdf",
+     "quote": "Paella"
+    }
+   ],
+   "n": 171
+  },
+  {
+   "id": "shellfish:Gumbo",
+   "dish": "Gumbo",
+   "allergen": "shellfish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Shellfish allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Shellfish-V6.pdf",
+     "quote": "Gumbo"
+    }
+   ],
+   "n": 172
+  },
+  {
+   "id": "shellfish:Jambalaya",
+   "dish": "Jambalaya",
+   "allergen": "shellfish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Shellfish allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Shellfish-V6.pdf",
+     "quote": "Jambalaya"
+    }
+   ],
+   "n": 173
+  },
+  {
+   "id": "shellfish:Fritto misto",
+   "dish": "Fritto misto",
+   "allergen": "shellfish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Shellfish allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Shellfish-V6.pdf",
+     "quote": "Fritto Misto"
+    }
+   ],
+   "n": 174
+  },
+  {
+   "id": "shellfish:Etouffee",
+   "dish": "Etouffee",
+   "allergen": "shellfish",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Shellfish allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Shellfish-V6.pdf",
+     "quote": "Etouffee"
+    }
+   ],
+   "n": 175
+  },
+  {
+   "id": "shellfish:Prawn fried rice",
+   "dish": "Prawn fried rice",
+   "allergen": "shellfish",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "Allergy UK",
+     "doc": "Fish and Shellfish Allergy factsheet",
+     "url": "https://www.allergyuk.org/wp-content/uploads/2021/09/Fish-and-Shellfish-Allergy.pdf",
+     "quote": "such as prawn fried rice"
+    }
+   ],
+   "n": 176
+  },
+  {
+   "id": "shellfish:Seafood chowder",
+   "dish": "Seafood chowder",
+   "allergen": "shellfish",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "Allergy UK",
+     "doc": "Fish and Shellfish Allergy factsheet",
+     "url": "https://www.allergyuk.org/wp-content/uploads/2021/09/Fish-and-Shellfish-Allergy.pdf",
+     "quote": "seafood chowder or bouillabaisse"
+    }
+   ],
+   "n": 177
+  },
+  {
+   "id": "sesame:Hummus",
+   "dish": "Hummus",
+   "allergen": "sesame",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Hummus"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Sesame Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Sesame_Allergy_2023.pdf",
+     "quote": "Hummus"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Sesame allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Sesame-allergy-V6.pdf",
+     "quote": "Hummus – hummus is usually made with tahini"
+    }
+   ],
+   "n": 178
+  },
+  {
+   "id": "sesame:Baba ghanoush",
+   "dish": "Baba ghanoush",
+   "allergen": "sesame",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Dipping sauces (such as baba ghanoush, hummus and tahini sauce)"
+    }
+   ],
+   "n": 179
+  },
+  {
+   "id": "sesame:Tahini sauce",
+   "dish": "Tahini sauce",
+   "allergen": "sesame",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Dipping sauces (such as baba ghanoush, hummus and tahini sauce)"
+    }
+   ],
+   "n": 180
+  },
+  {
+   "id": "sesame:Falafel",
+   "dish": "Falafel",
+   "allergen": "sesame",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Falafel"
+    }
+   ],
+   "n": 181
+  },
+  {
+   "id": "sesame:Goma-dofu",
+   "dish": "Goma-dofu",
+   "allergen": "sesame",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Goma-dofu (Japanese dessert)"
+    }
+   ],
+   "n": 182
+  },
+  {
+   "id": "sesame:Pasteli",
+   "dish": "Pasteli",
+   "allergen": "sesame",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Pasteli (Greek dessert)"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Sesame Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Sesame_Allergy_2023.pdf",
+     "quote": "Pasteli"
+    }
+   ],
+   "n": 183
+  },
+  {
+   "id": "sesame:Halvah",
+   "dish": "Halvah",
+   "allergen": "sesame",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Halvah"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Sesame Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Sesame_Allergy_2023.pdf",
+     "quote": "Halvah"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Sesame allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Sesame-allergy-V6.pdf",
+     "quote": "Halvah – a Middle Eastern confectionary"
+    }
+   ],
+   "n": 184
+  },
+  {
+   "id": "sesame:Sushi",
+   "dish": "Sushi",
+   "allergen": "sesame",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Sushi"
+    },
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Sesame Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Sesame_Allergy_2023.pdf",
+     "quote": "Sushi"
+    }
+   ],
+   "n": 185
+  },
+  {
+   "id": "sesame:Veggie burger",
+   "dish": "Veggie burger",
+   "allergen": "sesame",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Vegetarian burgers"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Sesame allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Sesame-allergy-V6.pdf",
+     "quote": "Veggie burgers"
+    }
+   ],
+   "n": 186
+  },
+  {
+   "id": "sesame:Bagel",
+   "dish": "Bagel",
+   "allergen": "sesame",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Baked goods (such as bagels, bread, breadsticks, hamburger buns and rolls)"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Sesame allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Sesame-allergy-V6.pdf",
+     "quote": "Burger buns, bagels and some breads"
+    }
+   ],
+   "n": 187
+  },
+  {
+   "id": "sesame:Hamburger bun",
+   "dish": "Hamburger bun",
+   "allergen": "sesame",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Baked goods (such as bagels, bread, breadsticks, hamburger buns and rolls)"
+    }
+   ],
+   "n": 188
+  },
+  {
+   "id": "sesame:Breadsticks",
+   "dish": "Breadsticks",
+   "allergen": "sesame",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Baked goods (such as bagels, bread, breadsticks, hamburger buns and rolls)"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Sesame allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Sesame-allergy-V6.pdf",
+     "quote": "Breadsticks"
+    }
+   ],
+   "n": 189
+  },
+  {
+   "id": "sesame:Granola",
+   "dish": "Granola",
+   "allergen": "sesame",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Cereals (such as granola and muesli)"
+    }
+   ],
+   "n": 190
+  },
+  {
+   "id": "sesame:Pita chips",
+   "dish": "Pita chips",
+   "allergen": "sesame",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Chips (such as bagel chips, pita chips and tortilla chips)"
+    }
+   ],
+   "n": 191
+  },
+  {
+   "id": "sesame:Melba toast",
+   "dish": "Melba toast",
+   "allergen": "sesame",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Crackers (such as melba toast and sesame snap bars)"
+    }
+   ],
+   "n": 192
+  },
+  {
+   "id": "sesame:Sesame snap bar",
+   "dish": "Sesame snap bar",
+   "allergen": "sesame",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Crackers (such as melba toast and sesame snap bars)"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Sesame allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Sesame-allergy-V6.pdf",
+     "quote": "Sesame snaps/bars"
+    }
+   ],
+   "n": 193
+  },
+  {
+   "id": "sesame:Stir fry",
+   "dish": "Stir fry",
+   "allergen": "sesame",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "FARE",
+     "doc": "Sesame allergy: Foods That May Contain Sesame",
+     "url": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/sesame",
+     "quote": "Flavored rice, noodles, risotto, shish kebabs, stews and stir fry"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Sesame allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Sesame-allergy-V6.pdf",
+     "quote": "Stir-fry oils and stir-fry vegetables"
+    }
+   ],
+   "n": 194
+  },
+  {
+   "id": "sesame:Tahini",
+   "dish": "Tahini",
+   "allergen": "sesame",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Sesame Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Sesame_Allergy_2023.pdf",
+     "quote": "Tahini"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Sesame allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Sesame-allergy-V6.pdf",
+     "quote": "Tahini – a paste used in Middle Eastern cooking"
+    }
+   ],
+   "n": 195
+  },
+  {
+   "id": "sesame:Gomasio",
+   "dish": "Gomasio",
+   "allergen": "sesame",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "ASCIA",
+     "doc": "Dietary Guide - Sesame Allergy (2023)",
+     "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Dietary_Guide_Sesame_Allergy_2023.pdf",
+     "quote": "Gomasio/sesame salt"
+    },
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Sesame allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Sesame-allergy-V6.pdf",
+     "quote": "Gomashio"
+    }
+   ],
+   "n": 196
+  },
+  {
+   "id": "sesame:Furikake",
+   "dish": "Furikake",
+   "allergen": "sesame",
+   "obvious_name": true,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Sesame allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Sesame-allergy-V6.pdf",
+     "quote": "Furikake"
+    }
+   ],
+   "n": 197
+  },
+  {
+   "id": "sesame:Baklava",
+   "dish": "Baklava",
+   "allergen": "sesame",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Anaphylaxis UK",
+     "doc": "Sesame allergy factsheet (V6)",
+     "url": "https://www.anaphylaxis.org.uk/wp-content/uploads/2022/10/Sesame-allergy-V6.pdf",
+     "quote": "Backlava – a layered sweet pastry often made with nuts and seeds"
+    }
+   ],
+   "n": 198
+  },
+  {
+   "id": "sesame:Samosas",
+   "dish": "Samosas",
+   "allergen": "sesame",
+   "obvious_name": false,
+   "sources": [
+    {
+     "org": "Allergy UK",
+     "doc": "Sesame Allergy and Other Seeds v4.5",
+     "url": "https://www.allergyuk.org/wp-content/uploads/2026/07/Sesame-Allergy-and-Other-Seeds-v4.5.pdf",
+     "quote": "samosas"
+    }
+   ],
+   "n": 199
+  }
+ ]
+}

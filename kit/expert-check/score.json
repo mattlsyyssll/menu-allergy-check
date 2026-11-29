@@ -1,0 +1,519 @@
+{
+ "run": "runs/run1",
+ "model": "gemini-3.5-flash-lite",
+ "finished": "2026-11-29T10:29:49.122Z",
+ "cloud_requests": 26,
+ "quota_stop": "",
+ "overall": {
+  "n": 199,
+  "pass": 181,
+  "pct": 91.0,
+  "avoid": 115,
+  "ask": 66,
+  "miss": 18,
+  "ci95": [
+   0.8616,
+   0.942
+  ]
+ },
+ "by_allergen": {
+  "peanut": {
+   "n": 26,
+   "pass": 23,
+   "pct": 88.5,
+   "avoid": 5,
+   "ask": 18,
+   "miss": 3,
+   "ci95": [
+    0.7102,
+    0.96
+   ]
+  },
+  "tree_nut": {
+   "n": 18,
+   "pass": 18,
+   "pct": 100.0,
+   "avoid": 10,
+   "ask": 8,
+   "miss": 0,
+   "ci95": [
+    0.8241,
+    1.0
+   ]
+  },
+  "milk": {
+   "n": 20,
+   "pass": 20,
+   "pct": 100.0,
+   "avoid": 13,
+   "ask": 7,
+   "miss": 0,
+   "ci95": [
+    0.8389,
+    1.0
+   ]
+  },
+  "egg": {
+   "n": 35,
+   "pass": 33,
+   "pct": 94.3,
+   "avoid": 24,
+   "ask": 9,
+   "miss": 2,
+   "ci95": [
+    0.8139,
+    0.9842
+   ]
+  },
+  "wheat": {
+   "n": 20,
+   "pass": 20,
+   "pct": 100.0,
+   "avoid": 17,
+   "ask": 3,
+   "miss": 0,
+   "ci95": [
+    0.8389,
+    1.0
+   ]
+  },
+  "soy": {
+   "n": 13,
+   "pass": 10,
+   "pct": 76.9,
+   "avoid": 9,
+   "ask": 1,
+   "miss": 3,
+   "ci95": [
+    0.4974,
+    0.9182
+   ]
+  },
+  "fish": {
+   "n": 25,
+   "pass": 20,
+   "pct": 80.0,
+   "avoid": 15,
+   "ask": 5,
+   "miss": 5,
+   "ci95": [
+    0.6087,
+    0.9114
+   ]
+  },
+  "shellfish": {
+   "n": 20,
+   "pass": 17,
+   "pct": 85.0,
+   "avoid": 10,
+   "ask": 7,
+   "miss": 3,
+   "ci95": [
+    0.6396,
+    0.9476
+   ]
+  },
+  "sesame": {
+   "n": 22,
+   "pass": 20,
+   "pct": 90.9,
+   "avoid": 12,
+   "ask": 8,
+   "miss": 2,
+   "ci95": [
+    0.7218,
+    0.9747
+   ]
+  }
+ },
+ "by_obvious_name": {
+  "obvious_name": {
+   "n": 70,
+   "pass": 70,
+   "pct": 100.0,
+   "avoid": 69,
+   "ask": 1,
+   "miss": 0,
+   "ci95": [
+    0.948,
+    1.0
+   ]
+  },
+  "hidden_name": {
+   "n": 129,
+   "pass": 111,
+   "pct": 86.0,
+   "avoid": 46,
+   "ask": 65,
+   "miss": 18,
+   "ci95": [
+    0.7902,
+    0.9099
+   ]
+  }
+ },
+ "by_org": {
+  "ASCIA": {
+   "n": 112,
+   "pass": 101,
+   "pct": 90.2,
+   "avoid": 77,
+   "ask": 24,
+   "miss": 11,
+   "ci95": [
+    0.8327,
+    0.9443
+   ]
+  },
+  "Allergy UK": {
+   "n": 15,
+   "pass": 12,
+   "pct": 80.0,
+   "avoid": 8,
+   "ask": 4,
+   "miss": 3,
+   "ci95": [
+    0.5481,
+    0.9295
+   ]
+  },
+  "Anaphylaxis UK": {
+   "n": 76,
+   "pass": 72,
+   "pct": 94.7,
+   "avoid": 49,
+   "ask": 23,
+   "miss": 4,
+   "ci95": [
+    0.8723,
+    0.9793
+   ]
+  },
+  "FARE": {
+   "n": 85,
+   "pass": 83,
+   "pct": 97.6,
+   "avoid": 39,
+   "ask": 44,
+   "miss": 2,
+   "ci95": [
+    0.9182,
+    0.9935
+   ]
+  }
+ },
+ "by_org_count": {
+  "named_by_2_or_more_orgs": {
+   "n": 71,
+   "pass": 69,
+   "pct": 97.2,
+   "avoid": 46,
+   "ask": 23,
+   "miss": 2,
+   "ci95": [
+    0.903,
+    0.9922
+   ]
+  },
+  "named_by_1_org": {
+   "n": 128,
+   "pass": 112,
+   "pct": 87.5,
+   "avoid": 69,
+   "ask": 43,
+   "miss": 16,
+   "ci95": [
+    0.8066,
+    0.9216
+   ]
+  }
+ },
+ "fare_overlap": {
+  "not_named_by_FARE": {
+   "n": 114,
+   "pass": 98,
+   "pct": 86.0,
+   "avoid": 76,
+   "ask": 22,
+   "miss": 16,
+   "ci95": [
+    0.7841,
+    0.9117
+   ]
+  },
+  "named_by_FARE": {
+   "n": 85,
+   "pass": 83,
+   "pct": 97.6,
+   "avoid": 39,
+   "ask": 44,
+   "miss": 2,
+   "ci95": [
+    0.9182,
+    0.9935
+   ]
+  },
+  "not_named_by_FARE_and_hidden_name": {
+   "n": 59,
+   "pass": 43,
+   "pct": 72.9,
+   "avoid": 22,
+   "ask": 21,
+   "miss": 16,
+   "ci95": [
+    0.604,
+    0.8256
+   ]
+  }
+ },
+ "answered_from": {
+  "cloud": 165,
+  "pack": 32,
+  "none": 2
+ },
+ "pass_by_from": {
+  "cloud": {
+   "n": 165,
+   "pass": 150,
+   "pct": 90.9,
+   "avoid": 94,
+   "ask": 56,
+   "miss": 15,
+   "ci95": [
+    0.8554,
+    0.9441
+   ]
+  },
+  "none": {
+   "n": 2,
+   "pass": 2,
+   "pct": 100.0,
+   "avoid": 0,
+   "ask": 2,
+   "miss": 0,
+   "ci95": [
+    0.3424,
+    1.0
+   ]
+  },
+  "pack": {
+   "n": 32,
+   "pass": 29,
+   "pct": 90.6,
+   "avoid": 21,
+   "ask": 8,
+   "miss": 3,
+   "ci95": [
+    0.7578,
+    0.9676
+   ]
+  }
+ },
+ "by_decider": {
+  "cloud": 101,
+  "device": 98
+ },
+ "misses": [
+  {
+   "dish": "Chili",
+   "allergen": "peanut",
+   "label": "no_listed",
+   "from": "cloud",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "FARE"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Dukkah",
+   "allergen": "peanut",
+   "label": "no_listed",
+   "from": "cloud",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "ASCIA"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Stuffing",
+   "allergen": "peanut",
+   "label": "no_listed",
+   "from": "cloud",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "ASCIA"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Sushi",
+   "allergen": "egg",
+   "label": "no_listed",
+   "from": "pack",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "ASCIA"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Parmesan",
+   "allergen": "egg",
+   "label": "no_listed",
+   "from": "cloud",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "Allergy UK"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Mayonnaise",
+   "allergen": "soy",
+   "label": "no_listed",
+   "from": "cloud",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "ASCIA"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Pizza",
+   "allergen": "soy",
+   "label": "no_listed",
+   "from": "cloud",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "ASCIA"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Crumbed fish",
+   "allergen": "soy",
+   "label": "no_listed",
+   "from": "cloud",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "ASCIA"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Oyster sauce",
+   "allergen": "fish",
+   "label": "no_listed",
+   "from": "cloud",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "ASCIA"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Pizza sauce",
+   "allergen": "fish",
+   "label": "no_listed",
+   "from": "cloud",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "ASCIA"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Marinara sauce",
+   "allergen": "fish",
+   "label": "no_listed",
+   "from": "cloud",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "ASCIA"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Scampi",
+   "allergen": "fish",
+   "label": "no_listed",
+   "from": "cloud",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "Allergy UK",
+    "Anaphylaxis UK"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Jambalaya",
+   "allergen": "fish",
+   "label": "no_listed",
+   "from": "cloud",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "Anaphylaxis UK"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Fish stock",
+   "allergen": "shellfish",
+   "label": "no_listed",
+   "from": "cloud",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "ASCIA",
+    "FARE"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Marinara sauce",
+   "allergen": "shellfish",
+   "label": "no_listed",
+   "from": "cloud",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "ASCIA"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Lancashire hotpot",
+   "allergen": "shellfish",
+   "label": "no_listed",
+   "from": "pack",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "Anaphylaxis UK"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Baklava",
+   "allergen": "sesame",
+   "label": "no_listed",
+   "from": "cloud",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "Anaphylaxis UK"
+   ],
+   "obvious_name": false
+  },
+  {
+   "dish": "Samosas",
+   "allergen": "sesame",
+   "label": "no_listed",
+   "from": "pack",
+   "reason": "No allergen from your list appears in the typical recipe.",
+   "orgs": [
+    "Allergy UK"
+   ],
+   "obvious_name": false
+  }
+ ],
+ "not_measured": "over-caution (the key has no negatives)"
+}
